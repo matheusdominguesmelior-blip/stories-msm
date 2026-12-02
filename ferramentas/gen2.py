@@ -23,7 +23,7 @@ h1{font-family:"Noto Serif CJK SC",serif;font-weight:700;font-size:104px;line-he
 .art{margin-top:50px}.f{position:absolute;left:96px;top:1500px;display:flex;align-items:center;gap:28px;font-weight:600;font-size:40px}.f img{width:130px;height:130px}.d{position:absolute;left:96px;top:1660px;font-size:28px;color:#8f94c0}'''
 import base64
 LOGO='data:image/png;base64,'+base64.b64encode(open('logo-melior.png','rb').read()).decode()
-def page(k,h,body,disc): return f'<html><style>{CSS}</style><body><div class="k">{k}</div><h1>{h}</h1>{body}<div class="f"><img src="{LOGO}">@msm.domingues</div>{"<div class=d>Condições conforme contrato da administradora.</div>" if disc else ""}</body></html>'
+def page(k,h,body,disc): return f'<html><style>{CSS}</style><body><div class="k">{k}</div><h1>{h}</h1>{body}<div class="f"><img src="{LOGO}">@msm.domingues</div></body></html>'
 half=lambda: f'<g {st()}><circle cx="50" cy="50" r="34"/><path d="M50 16 A34 34 0 0 1 50 84 Z" fill="{G}"/></g>'
 steps=[(coins,"Sem taxa de adesão."),(half,"Pague somente meia parcela do seu consórcio."),(house,"Créditos de R$&nbsp;100&nbsp;mil a R$&nbsp;2&nbsp;milhões, para veículo ou imóvel.")]
 P=[("story-1",page("1 / 3","Consórcio: o jeito planejado de comprar.",'<p class="b">Hoje eu explico, sem enrolação, como ele funciona. Acompanha os próximos stories.</p><div class="art">'+art1+'</div>',False)),
