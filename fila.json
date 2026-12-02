@@ -8,21 +8,24 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-02/01.jpg",
       "tema": "Consorcio: o jeito planejado de comprar",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "17970530829210317"
     },
     {
       "data": "2026-12-02",
       "hora": "06:30",
       "arquivo": "fila/2026-12-02/02.jpg",
       "tema": "Mais leve do que parece: sem taxa de adesao, meia parcela, creditos 100 mil a 2 milhoes",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "17974192199961133"
     },
     {
       "data": "2026-12-02",
       "hora": "06:30",
       "arquivo": "fila/2026-12-02/03.jpg",
       "tema": "Objecao demora: planeje, nao tenha pressa, meia parcela cabe no mes",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18455359900121977"
     },
     {
       "data": "2026-12-03",
