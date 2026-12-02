@@ -1,6 +1,6 @@
 {
   "conta": "msm.domingues",
-  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. Itens tipo 'feed' usam create_image_post (4:5, com legenda); sem tipo = story. Horarios do teste: 12:30 e 19:30 alternados.",
+  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios: 06:30 todo dia; 12:30 e 19:30 em dias alternados.",
   "base_url": "https://raw.githubusercontent.com/matheusdominguesmelior-blip/stories-msm/main/",
   "itens": [
     {
@@ -61,13 +61,12 @@
       "estilo": "A"
     },
     {
-      "tipo": "feed",
       "data": "2026-12-03",
       "hora": "19:30",
-      "arquivo": "fila/feed/2026-12-03-1930.jpg",
-      "tema": "Feed: Qual o prazo certo pra ti? (veiculo 36-140 meses, imovel 180-240 meses)",
+      "arquivo": "fila/feed/2026-12-03-1930-story.jpg",
+      "tema": "Qual o prazo certo pra ti? (veiculo 36-140 meses, imovel 180-240 meses)",
       "legenda": "Qual o prazo certo pra ti?\n\nVeículo: de 36 a 140 meses.\nImóvel: de 180 a 240 meses.\n\nO prazo se adapta ao teu objetivo, e a gente monta isso junto. Me chama no WhatsApp: (53) 99945-8225",
-      "status": "aprovado",
+      "status": "aguardando_aprovacao",
       "estilo": "C"
     }
   ]
