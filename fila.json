@@ -3,11 +3,47 @@
   "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui.",
   "base_url": "https://raw.githubusercontent.com/matheusdominguesmelior-blip/stories-msm/main/",
   "itens": [
-    {"data":"2026-12-02","hora":"06:30","arquivo":"fila/2026-12-02/01.jpg","tema":"Consorcio: o jeito planejado de comprar","status":"aprovado"},
-    {"data":"2026-12-02","hora":"06:30","arquivo":"fila/2026-12-02/02.jpg","tema":"Mais leve do que parece: sem taxa de adesao, meia parcela, creditos 100 mil a 2 milhoes","status":"aprovado"},
-    {"data":"2026-12-02","hora":"06:30","arquivo":"fila/2026-12-02/03.jpg","tema":"Objecao demora: planeje, nao tenha pressa, meia parcela cabe no mes","status":"aprovado"},
-    {"data":"2026-12-03","hora":"06:30","arquivo":"fila/2026-12-03/01.jpg","tema":"Para onde vai a parcela: fundo comum, taxa de administracao, fundo de reserva","status":"aguardando_aprovacao"},
-    {"data":"2026-12-03","hora":"06:30","arquivo":"fila/2026-12-03/02.jpg","tema":"Caixinha de perguntas sobre consorcio","status":"aguardando_aprovacao"},
-    {"data":"2026-12-03","hora":"06:30","arquivo":"fila/2026-12-03/03.jpg","tema":"Convite para simulacao via WhatsApp (53) 99945-8225","status":"aguardando_aprovacao"}
+    {
+      "data": "2026-12-02",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-02/01.jpg",
+      "tema": "Consorcio: o jeito planejado de comprar",
+      "status": "aprovado"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-02/02.jpg",
+      "tema": "Mais leve do que parece: sem taxa de adesao, meia parcela, creditos 100 mil a 2 milhoes",
+      "status": "aprovado"
+    },
+    {
+      "data": "2026-12-02",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-02/03.jpg",
+      "tema": "Objecao demora: planeje, nao tenha pressa, meia parcela cabe no mes",
+      "status": "aprovado"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-03/01.jpg",
+      "tema": "Para onde vai a parcela: fundo comum, taxa de administracao, fundo de reserva",
+      "status": "aguardando_aprovacao"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-03/02.jpg",
+      "tema": "Duvidas sobre consorcio via WhatsApp (53) 99945-8225 (sem caixinha, a API nao publica figurinhas)",
+      "status": "aguardando_aprovacao"
+    },
+    {
+      "data": "2026-12-03",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-03/03.jpg",
+      "tema": "Convite para simulacao via WhatsApp (53) 99945-8225",
+      "status": "aguardando_aprovacao"
+    }
   ]
 }

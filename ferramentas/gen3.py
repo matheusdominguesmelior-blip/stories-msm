@@ -8,10 +8,10 @@ def parts():
     rows=[(coins,"Fundo comum","É o valor do bem que tu quer. É o teu crédito."),(half,"Taxa de administração","Valor destinado à administradora."),(pie,"Fundo de reserva","Cobre eventuais gastos do grupo e volta para o cliente no final do prazo do grupo.")]
     return ''.join(f'<div class="s">{badge(f)}<span class="t"><b>{a}</b><br><span style="color:#c5c9ee;font-size:38px">{b}</span></span></div>' for f,a,b in rows)
 half=lambda: f'<g {st()}><circle cx="50" cy="50" r="34"/><path d="M50 16 A34 34 0 0 1 50 84 Z" fill="{G}"/></g>'
-art5=f'<svg width="888" height="420" viewBox="0 0 888 420"><rect x="94" y="40" width="700" height="300" rx="36" fill="{G}" opacity=".10" stroke="{G}" stroke-width="4"/><text x="444" y="150" text-anchor="middle" font-family="Inter" font-size="46" fill="#e9ebfb" font-weight="600">Escreve aqui a tua dúvida</text><path d="M120 250 H768" stroke="{G}" stroke-width="3" stroke-dasharray="4 14"/>{ic(qm,384,230,1.2)}</svg>'
+art5=f'<svg width="888" height="420" viewBox="0 0 888 420"><rect x="94" y="40" width="700" height="240" rx="36" fill="{G}" opacity=".10" stroke="{G}" stroke-width="4"/>{ic(chat,124,128,1.3)}<text x="272" y="160" font-family="Inter" font-size="34" fill="#c5c9ee">WhatsApp Business</text><text x="272" y="235" font-family="Inter" font-size="52" font-weight="700" fill="#e9ebfb">(53) 99945-8225</text></svg>'
 art6=f'<svg width="888" height="360" viewBox="0 0 888 360"><circle cx="444" cy="180" r="150" fill="{G}" opacity=".07"/>{ic(chat,344,60,3)}{ic(house,70,110,1.7)}{ic(car,660,120,2)}</svg>'
 P2=[("story-4",page("1 / 3","Para onde vai a tua parcela?",parts(),True)),
-("story-5",page("2 / 3","Qual a tua dúvida sobre consórcio?",'<p class="b">Manda na caixinha. Eu respondo aqui, sem enrolação.</p><div class="art">'+art5+'</div>',False)),
+("story-5",page("2 / 3","Qual a tua dúvida sobre consórcio?",'<p class="b">Manda no WhatsApp. Eu respondo, sem enrolação.</p><div class="art">'+art5+'</div>',False)),
 ("story-6",page("3 / 3","Quer saber quanto fica pra ti?",'<p class="b">Sem taxa de adesão, meia parcela e créditos de R$&nbsp;100&nbsp;mil a R$&nbsp;2&nbsp;milhões. Me chama no WhatsApp: (53)&nbsp;99945-8225.</p><div class="art">'+art6+'</div>',True))]
 async def main():
     async with async_playwright() as p:
