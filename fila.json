@@ -49,16 +49,14 @@
       "status": "aprovado"
     },
     {
-      "tipo": "feed",
       "data": "2026-12-02",
       "hora": "12:30",
-      "arquivo": "fila/feed/2026-12-02-1230.jpg",
+      "arquivo": "fila/feed/2026-12-02-1230-story.jpg",
       "tema": "Feed: Uma carta, varios caminhos (imovel urbano/rural, veiculo, construcao/reforma, quitar financiamento)",
       "legenda": "Uma carta de crédito, vários caminhos.\n\nDá para usar em imóvel (urbano ou rural), veículo (inclusive náutico e linha amarela), construção e reforma com liberação antecipada e até para quitar financiamento de imóvel.\n\nQuer entender qual caminho cabe no teu plano? Me chama no WhatsApp: (53) 99945-8225",
       "status": "publicado",
-      "media_id": "18585016129073817",
-      "story_media_id": "18476528050140375",
-      "estilo": "A"
+      "estilo": "A",
+      "media_id": "18170199979524236"
     },
     {
       "data": "2026-12-03",
@@ -66,7 +64,7 @@
       "arquivo": "fila/feed/2026-12-03-1930-story.jpg",
       "tema": "Qual o prazo certo pra ti? (veiculo 36-140 meses, imovel 180-240 meses)",
       "legenda": "Qual o prazo certo pra ti?\n\nVeículo: de 36 a 140 meses.\nImóvel: de 180 a 240 meses.\n\nO prazo se adapta ao teu objetivo, e a gente monta isso junto. Me chama no WhatsApp: (53) 99945-8225",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "C"
     }
   ]
