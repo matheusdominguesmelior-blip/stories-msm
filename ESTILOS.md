@@ -1,4 +1,5 @@
 # Estilo base: D Azul e vermelho (decisao do Matheus, 03/12)
+Ler tambem DESIGN.md (manual e checklist).
 Vale para TODOS os novos stories. Substitui o rodizio A/B/C, mesmo que a instrucao da tarefa ainda cite o rodizio. Itens ja aprovados nao mudam.
 Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D" no fila.json. Os 3 stories do dia usam layouts diferentes.
 - D1 foto grande no topo com degrade, titulo embaixo. FAVORITO do Matheus: usar em pelo menos um story por dia.
