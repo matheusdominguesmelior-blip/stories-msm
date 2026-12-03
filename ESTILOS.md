@@ -1,13 +1,17 @@
-# Estilos visuais (rodizio obrigatorio, stories e feed)
-Referencia de codigo: ferramentas/gen5-estilos.py (feed 1080x1350) e gen2/gen3/gen4.py (marca, logo, rodape).
-- A Claro: fundo creme #F4EEE1, texto azul-marinho #0B1240, acento dourado #A8820C, titulo serifado, lista numerada com linhas finas, logo azul (ferramentas/logo-melior-azul.png).
-- B Dourado: fundo #E8C547, texto azul-marinho, titulo enorme serifado, itens em blocos escuros arredondados, logo azul.
-- C Poster: fundo #070b24, numero gigante em contorno dourado, titulo claro, itens com barra dourada lateral, logo branco (ferramentas/logo-melior.png).
-Regras: (1) cada story/post usa estilo diferente do anterior; os 3 stories do dia usam A, B e C em ordem rotativa (o proximo dia comeca pelo estilo seguinte); (2) variar tambem o layout dentro do estilo (nao repetir lista de icones em circulo); (3) sempre logo Melior + @msm.domingues; (4) sem rodape de condicoes; (5) registrar "estilo" em cada item do fila.json. Itens ja aprovados antes desta regra (02/12 e 03/12) ficam como estao (estilo navy original).
+# Estilo base: D Azul e vermelho (decisao do Matheus, 03/12)
+Vale para TODOS os novos stories. Substitui o rodizio A/B/C, mesmo que a instrucao da tarefa ainda cite o rodizio. Itens ja aprovados nao mudam.
+Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D" no fila.json. Os 3 stories do dia usam layouts diferentes.
+- D1 foto grande no topo com degrade, titulo embaixo.
+- D2 titulo, faixa de foto, dados grandes em colunas.
+- D3 titulo com muito respiro e objeto em destaque.
 
-## D Azul e vermelho (aprovado em 04/12 12:30; referencia: ferramentas/gen10-estiloD.py)
-Fundo azul-marinho #0a1f4d, vermelho #d5101f, logo branco grande centralizado no topo, titulo sem serifa muito pesado com a segunda linha em faixa vermelha inclinada, foto realista no meio com bordas em degrade, icones brancos lado a lado com divisorias vermelhas, botao vermelho arredondado com WhatsApp, @msm.domingues, cantos vermelhos.
-Ainda NAO decidido se D substitui A/B/C ou entra no rodizio: perguntar ao Matheus; ate la o rodizio segue como acima.
+## Regras de design
+- Area segura: logo, texto e botao entre y=250 e y=1670.
+- Cores: marinho #0a1f4d, vermelho #d5101f (destaque no texto #ff3b47), branco, apoio #c9d3ee.
+- Uma ideia por story. Hierarquia: titulo (~108px, peso 900) > apoio (~40px) > botao. No maximo uma palavra ou frase curta em vermelho.
+- Margem lateral 96px, alinhamento a esquerda, bastante respiro; vermelho usado com parcimonia.
+- Uma foto boa por arte; conferir recorte e resolucao. Fotos em ferramentas/fotos/ (variar entre os dias; pedir novas ao Matheus).
+- Conferir sempre: sobreposicao, contraste, portugues.
 
 ## Aprendizados do Matheus (03/12)
 - Prefere foto realista a desenho. Usar so fotos dele ou das artes dele (ferramentas/fotos/); nunca apresentar como obra ou cliente real.
