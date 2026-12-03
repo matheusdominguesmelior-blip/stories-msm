@@ -107,7 +107,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-05/01.jpg",
       "tema": "Quitar financiamento de imovel com a carta de credito",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -115,7 +115,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-05/02.jpg",
       "tema": "Veiculo alem do carro: nautico e linha amarela",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -123,7 +123,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-05/03.jpg",
       "tema": "Teu objetivo tem qual prazo: curto, medio ou longo",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     }
   ]
