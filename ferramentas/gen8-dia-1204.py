@@ -13,7 +13,7 @@ def page(css,body,img):
 cards=''.join(f'<rect x="{184+i*44}" y="{30+i*34}" width="388" height="220" rx="24" fill="{"#0B1240" if i==4 else "#F4EEE1"}" stroke="#0B1240" stroke-width="4"/>' for i in range(5))
 art=f'<svg width="888" height="330" viewBox="0 0 888 400">{cards}<rect x="400" y="212" width="72" height="52" rx="8" fill="#A8820C"/></svg>'
 A=page('''body{background:#F4EEE1;color:#0B1240}.k{font-size:30px;letter-spacing:.3em;font-weight:700;color:#A8820C;margin-bottom:40px}
-h1{font-weight:700;font-size:100px;line-height:1.1;margin-bottom:36px}.sub{font-size:44px;line-height:1.4;margin-bottom:44px}
+h1{font-weight:700;font-size:100px;line-height:1.2;margin-bottom:36px}.sub{font-size:44px;line-height:1.4;margin-bottom:44px}
 .g{display:flex;border-top:3px solid #0B1240;border-bottom:3px solid #0B1240;margin-top:30px}.col{flex:1;text-align:center;padding:30px 0 40px}.col+.col{border-left:3px solid #0B1240}
 .col small{display:block;font-size:34px;font-weight:600}.col b{display:block;font-size:170px;line-height:1.15;color:#A8820C;font-weight:700}''',
 f'''<div class=k>1 / 3</div><h1 class=s>Uma carta<br>é pouco?<br>Dá para juntar.</h1><div class=sub>A junção de cartas soma créditos para o teu objetivo.</div>{art}
