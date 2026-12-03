@@ -32,21 +32,24 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-03/01.jpg",
       "tema": "Para onde vai a parcela: fundo comum, taxa de administracao, fundo de reserva",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18136586266745794"
     },
     {
       "data": "2026-12-03",
       "hora": "06:30",
       "arquivo": "fila/2026-12-03/02.jpg",
       "tema": "Duvidas sobre consorcio via WhatsApp (53) 99945-8225 (sem caixinha, a API nao publica figurinhas)",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18457798102126023"
     },
     {
       "data": "2026-12-03",
       "hora": "06:30",
       "arquivo": "fila/2026-12-03/03.jpg",
       "tema": "Convite para simulacao via WhatsApp (53) 99945-8225",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18157200646534336"
     },
     {
       "data": "2026-12-02",
