@@ -93,6 +93,14 @@
       "tema": "Objecao juros: sem juros, ha taxa de administracao e fundo de reserva",
       "status": "aprovado",
       "estilo": "C"
+    },
+    {
+      "data": "2026-12-04",
+      "hora": "12:30",
+      "arquivo": "fila/2026-12-04/04.jpg",
+      "tema": "Objecao 'o consorcio aumenta': reajuste da parcela e do credito",
+      "status": "aguardando_aprovacao",
+      "estilo": "A"
     }
   ]
 }
