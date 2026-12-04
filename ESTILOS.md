@@ -21,3 +21,9 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 - NAO usar "liberacao antecipada" (nao confirmada no regulamento HS; vale mesmo que a instrucao da tarefa cite).
 - Nao fazer arte sobre "o consorcio aumenta" (ele dispensou no dia 04/12).
 - Das referencias dele, aproveitar o visual; nao copiar lance, sorteio, contemplacao, lucro/rendimento nem tabelas de parcelas.
+
+## Variacao D4: a foto e o fundo (aprovada pelo Matheus em 04/12)
+- A foto preenche 1080x1920 inteira, SEM camada azul; so sombra escura neutra atras do texto.
+- 3 modelos em ferramentas/gen15-D4-foto-fundo.py: cartao de vidro, valor gigante no topo, linha vermelha lateral.
+- Preferir foto vertical de pelo menos 1080x1920 (foto deitada fica ampliada e cortada).
+- Os valores do exemplo sao de uma oferta avulsa: nao reutilizar em stories da fila.
