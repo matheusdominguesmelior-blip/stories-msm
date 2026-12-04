@@ -9,7 +9,7 @@ S='.s{left:96px;width:888px;font-size:40px;line-height:1.4;color:#c9d3ee}'
 A=page(S+'''.ph{top:0;left:0;width:1080px;height:1060px;object-fit:cover;object-position:66% 50%}.g{left:0;top:0;width:1080px;height:1070px;background:linear-gradient(rgba(10,31,77,.9),rgba(10,31,77,.35) 34%,rgba(10,31,77,0) 52%,rgba(10,31,77,0) 70%,#0a1f4d)}''',
 f'<img class=ph src="{b("fotos/casa-rural.jpg")}"><div class=g></div>{num(1,995)}<p class=s style="top:1040px;color:#fff;font-weight:600">“Consórcio de imóvel é só na cidade.”</p><h1 style="top:1125px;font-size:150px"><em>Mito.</em></h1><p class=s style="top:1330px;font-size:52px;font-weight:800;color:#fff;line-height:1.28">A carta de crédito também<br>vale para imóvel rural.</p>')
 B=page(S+'''.ph{top:1000px;left:0;width:1080px;height:470px;object-fit:cover;-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 86%,transparent)}''',
-f'{num(2,470)}<h1 style="top:525px">E se vier um<br><em>imprevisto?</em></h1><p class=s style="top:800px">Conhece o <b style="color:#fff">seguro prestamista</b>: uma proteção para o saldo do plano nas situações que ele cobre.</p><img class=ph src="{b("fotos/chaves.jpg")}">')
+f'{num(2,470)}<h1 style="top:525px">Teu plano<br>com <em>proteção.</em></h1><p class=s style="top:810px;font-size:48px;line-height:1.35"><b style="color:#fff">Seguro prestamista.</b><br>Me pergunta o que ele cobre.</p><img class=ph src="{b("fotos/chaves.jpg")}">')
 rows=''.join(f'<div class=r style="top:{t}px"><span>{i}</span><b>{q}</b><small>{d}</small></div>' for i,t,q,d in (
  (1,850,'O que tu quer conquistar?','Imóvel ou veículo.'),
  (2,1060,'De quanto precisa?','Créditos de R$ 100 mil a R$ 2 milhões.'),
