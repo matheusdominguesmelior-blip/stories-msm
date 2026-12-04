@@ -76,24 +76,27 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-04/01.jpg",
       "tema": "Juncao de cartas: ate 8 de imovel e 5 de veiculo",
-      "status": "aprovado",
-      "estilo": "A"
+      "status": "publicado",
+      "estilo": "A",
+      "media_id": "18106271324042542"
     },
     {
       "data": "2026-12-04",
       "hora": "06:30",
       "arquivo": "fila/2026-12-04/02.jpg",
       "tema": "Uso do FGTS no consorcio de imovel",
-      "status": "aprovado",
-      "estilo": "B"
+      "status": "publicado",
+      "estilo": "B",
+      "media_id": "17926717851448805"
     },
     {
       "data": "2026-12-04",
       "hora": "06:30",
       "arquivo": "fila/2026-12-04/03.jpg",
       "tema": "Objecao juros: sem juros, ha taxa de administracao e fundo de reserva",
-      "status": "aprovado",
-      "estilo": "C"
+      "status": "publicado",
+      "estilo": "C",
+      "media_id": "18115706959890410"
     },
     {
       "data": "2026-12-04",
