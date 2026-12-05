@@ -163,7 +163,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-07/01.jpg",
       "tema": "Imovel ou veiculo: o que vem primeiro no teu plano",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -171,7 +171,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-07/02.jpg",
       "tema": "O que e carta de credito",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -179,7 +179,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-07/03.jpg",
       "tema": "Convite para um cafe: traz tua duvida sobre consorcio",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -187,7 +187,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-08/01.jpg",
       "tema": "Como funciona o grupo: todos contribuem para o fundo comum",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -195,7 +195,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-08/02.jpg",
       "tema": "Prova social: cliente, conta como foi (so com autorizacao)",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -203,7 +203,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-08/03.jpg",
       "tema": "Antes de entrar: entende taxa de adm, fundo de reserva e prazo",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     }
   ]
