@@ -211,7 +211,7 @@
       "hora": "19:30",
       "arquivo": "fila/2026-12-05/04.jpg",
       "tema": "Ainda no aluguel: planeja a casa com consorcio de imovel",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -219,7 +219,7 @@
       "hora": "12:30",
       "arquivo": "fila/2026-12-06/04.jpg",
       "tema": "Pensando em trocar de carro: coloca a troca no plano",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -227,14 +227,14 @@
       "hora": "19:30",
       "arquivo": "fila/2026-12-07/04.jpg",
       "tema": "Ja conversaram em casa: plano decidido junto",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
       "data": "2026-12-08",
       "hora": "12:30",
       "arquivo": "fila/2026-12-08/04.jpg",
-      "tema": "Apresentacao: prazer, sou o Matheus, Melior em Pelotas",
+      "tema": "Teu dinheiro tem destino: construir patrimonio comeca com um plano",
       "status": "aguardando_aprovacao",
       "estilo": "D"
     }

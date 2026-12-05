@@ -49,3 +49,5 @@ NAO falar de seguro prestamista em arte nem legenda (nem como item de lista). Va
 - Arte SEM foto: fundo PRETO e so o texto (sem barras, formas ou icones). Mantidos logo, @ e WhatsApp em texto.
 - Pedir fotos verticais ao Matheus: as deitadas ficam ampliadas e perdem nitidez.
 - Itens ja aprovados nao mudam, a menos que ele peca.
+
+- Nao fazer arte de apresentacao pessoal (o publico ja conhece o Matheus). Trazer assunto novo; investir/patrimonio sem prometer rendimento.

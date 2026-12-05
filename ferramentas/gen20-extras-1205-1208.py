@@ -8,7 +8,7 @@ A=foto('casa-moderna-piscina.jpg','60% 50%','Ainda no<br><em>aluguel?</em>','Com
 B=foto('casa-carro-trator.jpg','43% 50%','Pensando em<br>trocar de <em>carro?</em>','Coloca a troca no teu plano.')
 C=page('body{background:#000}.cta{background:none}h1,p{left:0;width:1080px;text-align:center}',
 '<h1 style="top:620px;font-size:138px;line-height:1.1">Já<br>conversaram<br><em>em casa?</em></h1><p style="top:1180px;font-size:46px;line-height:1.45">Plano de imóvel ou veículo<br>fica melhor decidido junto.</p>')
-D=foto('cafe-melior-vertical.jpg','50% 50%','Prazer,<br>sou o <em>Matheus.</em>','Consórcio na Melior Investimentos,<br>em Pelotas.')
+D=foto('casa-noite-varanda.jpg','74% 50%','Teu dinheiro<br>tem <em>destino?</em>','Construir patrimônio começa<br>com um plano.')
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1920})
     for f,h in (('2026-12-05/04',A),('2026-12-06/04',B),('2026-12-07/04',C),('2026-12-08/04',D)):
