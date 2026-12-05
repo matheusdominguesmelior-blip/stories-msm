@@ -1,6 +1,6 @@
 {
   "conta": "msm.domingues",
-  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios todo dia: 3 stories as 06:30, 1 as 12:30 e 1 as 19:30.",
+  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios todo dia: 3 stories as 06:30, 1 as 12:30 e 1 as 19:30. Reels so quando o Matheus pedir (tipo 'reel').",
   "base_url": "https://raw.githubusercontent.com/matheusdominguesmelior-blip/stories-msm/main/",
   "itens": [
     {
@@ -310,6 +310,16 @@
       "tema": "Daqui a dez anos, onde tu mora",
       "status": "aprovado",
       "estilo": "D"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "19:30",
+      "arquivo": "fila/reels/2026-12-05-captacao.mp4",
+      "tipo": "reel",
+      "share_to_feed": false,
+      "tema": "Reel de captacao: casa, carro, alavancagem, aluguel e consorcio",
+      "legenda": "Qual é o teu próximo passo?\n\nImóvel, veículo ou ampliar o patrimônio: dá para planejar com consórcio.\n\nMe chama no WhatsApp: (53) 99945-8225\n\n#investimentos #investidor #investidoresbrasil #patrimonio #construindopatrimonio #investimentoimobiliario #mercadoimobiliario #rendadealuguel #alavancagem #alavancagempatrimonial #planejamentofinanceiro #educacaofinanceira #consorcio #consorciodeimoveis #pelotas #riograndedosul",
+      "status": "aprovado"
     }
   ]
 }
