@@ -51,3 +51,6 @@ NAO falar de seguro prestamista em arte nem legenda (nem como item de lista). Va
 - Itens ja aprovados nao mudam, a menos que ele peca.
 
 - Nao fazer arte de apresentacao pessoal (o publico ja conhece o Matheus). Trazer assunto novo; investir/patrimonio sem prometer rendimento.
+
+## Rotina diaria (pedido do Matheus em 05/12)
+- 5 stories todo dia: 3 as 06:30, 1 as 12:30 e 1 as 19:30 (acaba a alternancia).

@@ -1,6 +1,6 @@
 {
   "conta": "msm.domingues",
-  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios: 06:30 todo dia; 12:30 e 19:30 em dias alternados.",
+  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios todo dia: 3 stories as 06:30, 1 as 12:30 e 1 as 19:30.",
   "base_url": "https://raw.githubusercontent.com/matheusdominguesmelior-blip/stories-msm/main/",
   "itens": [
     {
