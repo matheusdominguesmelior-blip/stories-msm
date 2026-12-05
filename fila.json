@@ -157,6 +157,30 @@
       "tema": "Antes de simular: 3 perguntas (objetivo, valor do credito, quanto cabe no mes)",
       "status": "aprovado",
       "estilo": "D"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-07/01.jpg",
+      "tema": "Seguro prestamista: protecao do plano em imprevisto",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-07/02.jpg",
+      "tema": "O que e carta de credito",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "06:30",
+      "arquivo": "fila/2026-12-07/03.jpg",
+      "tema": "Convite para um cafe: traz tua duvida sobre consorcio",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
     }
   ]
 }
