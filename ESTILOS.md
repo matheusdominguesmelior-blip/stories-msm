@@ -54,3 +54,21 @@ NAO falar de seguro prestamista em arte nem legenda (nem como item de lista). Va
 
 ## Rotina diaria (pedido do Matheus em 05/12)
 - 5 stories todo dia: 3 as 06:30, 1 as 12:30 e 1 as 19:30 (acaba a alternancia).
+
+## Formato "carrossel de texto" (referencia enviada pelo Matheus em 05/12; usar quando ele pedir carrossel/feed)
+Aprender a estrutura, NAO copiar texto, nome, foto, selo nem historia do autor.
+Visual: fundo branco, cara de post de texto: foto redonda + nome + @ no topo, texto preto grande (Inter), alinhado a esquerda, muito respiro, negrito so no essencial. Sem foto de fundo.
+Arco em 10 telas (uma ideia por tela, frases curtas, fim de tela puxando a proxima):
+1. Gancho com historia familiar ("antes era assim... mas o jogo mudou").
+2. Dado oficial gigante, com fonte e data no rodape.
+3. Conta concreta em reais ("quanto isso tirou de ti").
+4. Dor do publico-alvo (ex.: empresario com dinheiro parado).
+5. Aprofunda com exemplo do dia a dia, com dado oficial.
+6. Vira a chave: a saida e um conceito com nome (ex.: alavancagem patrimonial).
+7. O conceito em 3 pilares numerados, com o risco ("faltou um, vira divida").
+8. O detalhe do consorcio que pouca gente conhece.
+9. Volta ao gancho inicial e fecha a licao.
+10. CTA unico (palavra-chave no direct ou WhatsApp).
+Legenda: abre com o numero mais forte.
+Regras ao aplicar: voz do Matheus ("tu"); todo numero conferido na fonte oficial na hora de criar; historia pessoal so a real, contada por ele; sem prometer rendimento, valorizacao ou contemplacao.
+Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da parcela, proximo do tema "o consorcio aumenta", que ele dispensou em 04/12. Nao usar ate ele liberar.
