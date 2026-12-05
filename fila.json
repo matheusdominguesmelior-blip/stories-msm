@@ -276,7 +276,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-09/01.jpg",
       "tema": "Ja tem a casa propria: proximo passo do patrimonio",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -284,7 +284,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-09/02.jpg",
       "tema": "Veiculo de trabalho: planeja a troca antes da urgencia",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -292,7 +292,7 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-09/03.jpg",
       "tema": "Quanto sobra no teu mes: entradas e saidas antes da parcela",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -300,7 +300,7 @@
       "hora": "12:30",
       "arquivo": "fila/2026-12-09/04.jpg",
       "tema": "Pra quem e o teu plano: tu, casal, familia",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -308,7 +308,7 @@
       "hora": "19:30",
       "arquivo": "fila/2026-12-09/05.jpg",
       "tema": "Daqui a dez anos, onde tu mora",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     }
   ]
