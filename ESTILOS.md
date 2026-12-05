@@ -40,3 +40,6 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 - Gerador: ferramentas/gen17-D5-convite-foto.py (exemplo com fotos/cafe-melior-vertical.jpg).
 - PRIORIZAR fotos assim nos proximos lotes: reais, em pe, do dia a dia dele, com a marca Melior quando houver e espaco para texto. Sem dados de clientes visiveis.
 - A narrativa em 3 telas (gen16) NAO usar: ficou parecida demais com a referencia.
+
+## Tema proibido: seguro prestamista (decisao do Matheus, reafirmada em 05/12)
+NAO falar de seguro prestamista em arte nem legenda (nem como item de lista). Vale mesmo que a instrucao da tarefa cite.

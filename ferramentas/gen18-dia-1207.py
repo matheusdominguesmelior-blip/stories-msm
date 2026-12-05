@@ -1,4 +1,4 @@
-# Stories 2026-12-07, estilo D: D1 (seguro prestamista), cartao sobre foto (carta de credito), D5 (cafe)
+# Stories 2026-12-07, estilo D: D1 (imovel ou veiculo), cartao sobre foto (carta de credito), D5 (cafe)
 import base64,io,os
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -7,7 +7,7 @@ exec(open('gen11-modelos-D.py').read().split('# D1:')[0].split('os.chdir(os.path
 def num(n,top): return f'<div class=bar style="top:{top}px"></div><p style="left:240px;top:{top-14}px;font-size:30px;font-weight:700;letter-spacing:.12em;color:#c9d3ee">{n} / 3</p>'
 S='.s{left:96px;width:888px;font-size:40px;line-height:1.4;color:#c9d3ee}'
 A=page(S+'''.ph{top:0;left:0;width:1080px;height:1060px;object-fit:cover;object-position:62% 50%}.g{left:0;top:0;width:1080px;height:1070px;background:linear-gradient(rgba(10,31,77,.9),rgba(10,31,77,.35) 34%,rgba(10,31,77,0) 52%,rgba(10,31,77,0) 72%,#0a1f4d)}''',
-f'<img class=ph src="{b("fotos/casa-moderna-piscina.jpg")}"><div class=g></div>{num(1,995)}<h1 style="top:1030px">E se vier um<br><em>imprevisto?</em></h1><p class=s style="top:1290px;font-size:44px;color:#fff;font-weight:700">O consórcio conta com<br>seguro prestamista.</p><p class=s style="top:1424px;font-size:36px">Proteção para o teu plano e a tua família.</p>')
+f'<img class=ph src="{b("fotos/casa-moderna-piscina.jpg")}"><div class=g></div>{num(1,995)}<h1 style="top:1030px">Imóvel ou<br><em>veículo?</em></h1><p class=s style="top:1300px;font-size:44px;color:#fff;font-weight:700">O que vem primeiro no teu plano?</p><p class=s style="top:1380px">Me conta e a gente monta contigo.</p>')
 B=page(S+'''.ph{top:870px;left:0;width:1080px;height:600px;object-fit:cover;object-position:76% 50%;-webkit-mask-image:linear-gradient(#000 80%,transparent)}
 .g{left:0;top:868px;width:1080px;height:300px;background:linear-gradient(#0a1f4d,rgba(10,31,77,0))}
 .c{left:96px;width:888px;top:1215px;height:230px;background:#fff;color:#0a1f4d;border-radius:24px;border-left:16px solid #d5101f;padding:48px 48px;font-size:46px;font-weight:800;line-height:1.35;letter-spacing:-1px}''',

@@ -4,8 +4,8 @@ A=page(S+'''.ph{top:0;left:0;width:1080px;height:1060px;object-fit:cover;object-
 f'<img class=ph src="{b("fotos/casa-noite-varanda.jpg")}"><div class=g></div>{num(1,995)}<h1 style="top:1030px">Um grupo,<br>vários <em>planos.</em></h1><p class=s style="top:1300px;font-size:42px;color:#fff">No consórcio, cada pessoa do grupo<br>contribui todo mês para um fundo<br>comum, usado nas compras.</p>')
 B=page(S+'.q{left:80px;top:620px;font-size:420px;line-height:1;font-weight:900;color:#d5101f}',
 f'{num(2,470)}<div class=q>“</div><h1 style="top:880px">Já fez teu<br>consórcio<br><em>comigo?</em></h1><p class=s style="top:1250px;font-size:46px">Me conta como foi. Só compartilho<br>com a tua autorização.</p>')
-rows=''.join(f'<div class=r style="top:{t}px"><i></i>{q}</div>' for t,q in ((860,'Taxa de administração'),(1000,'Fundo de reserva'),(1140,'Seguro prestamista'),(1280,'Prazo do plano')))
-C=page(S+'.r{left:96px;width:888px;height:140px;line-height:140px;border-top:3px solid rgba(201,211,238,.28);font-size:56px;font-weight:800;padding-left:70px;letter-spacing:-1px}.r i{position:absolute;left:6px;top:57px;width:26px;height:26px;background:#d5101f;transform:rotate(45deg)}',
+rows=''.join(f'<div class=r style="top:{t}px"><i></i>{q}</div>' for t,q in ((860,'Taxa de administração'),(1040,'Fundo de reserva'),(1220,'Prazo do plano')))
+C=page(S+'.r{left:96px;width:888px;height:180px;line-height:180px;border-top:3px solid rgba(201,211,238,.28);font-size:56px;font-weight:800;padding-left:70px;letter-spacing:-1px}.r i{position:absolute;left:6px;top:77px;width:26px;height:26px;background:#d5101f;transform:rotate(45deg)}',
 f'{num(3,470)}<h1 style="top:525px">Antes de entrar,<br><em>entende:</em></h1><p class=s style="top:780px">Pergunta sobre cada um destes pontos.</p>{rows}')
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1920})
