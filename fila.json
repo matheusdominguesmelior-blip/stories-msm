@@ -211,8 +211,9 @@
       "hora": "19:30",
       "arquivo": "fila/2026-12-05/04.jpg",
       "tema": "Ainda no aluguel: planeja a casa com consorcio de imovel",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "18027621707713168"
     },
     {
       "data": "2026-12-06",
