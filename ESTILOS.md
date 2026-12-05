@@ -43,3 +43,9 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 
 ## Tema proibido: seguro prestamista (decisao do Matheus, reafirmada em 05/12)
 NAO falar de seguro prestamista em arte nem legenda (nem como item de lista). Vale mesmo que a instrucao da tarefa cite.
+
+## Padrao novo (decisao do Matheus em 05/12): substitui os layouts D1-D3 quando conflitar
+- Arte COM foto: a foto e o fundo inteiro (1080x1920), com sombra neutra so atras do texto (estilo D4/D5). Nada de foto em faixa ou caixa.
+- Arte SEM foto: fundo PRETO e so o texto (sem barras, formas ou icones). Mantidos logo, @ e WhatsApp em texto.
+- Pedir fotos verticais ao Matheus: as deitadas ficam ampliadas e perdem nitidez.
+- Itens ja aprovados nao mudam, a menos que ele peca.
