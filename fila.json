@@ -112,24 +112,27 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-05/01.jpg",
       "tema": "Quitar financiamento de imovel com a carta de credito",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "17909307369350639"
     },
     {
       "data": "2026-12-05",
       "hora": "06:30",
       "arquivo": "fila/2026-12-05/02.jpg",
       "tema": "Veiculo alem do carro: nautico e linha amarela",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "17897655738437463"
     },
     {
       "data": "2026-12-05",
       "hora": "06:30",
       "arquivo": "fila/2026-12-05/03.jpg",
       "tema": "Teu objetivo tem qual prazo: curto, medio ou longo",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "18214700644368751"
     },
     {
       "data": "2026-12-06",
