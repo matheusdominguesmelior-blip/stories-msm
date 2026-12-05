@@ -27,3 +27,10 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 - 3 modelos em ferramentas/gen15-D4-foto-fundo.py: cartao de vidro, valor gigante no topo, linha vermelha lateral.
 - Preferir foto vertical de pelo menos 1080x1920 (foto deitada fica ampliada e cortada).
 - Os valores do exemplo sao de uma oferta avulsa: nao reutilizar em stories da fila.
+
+## Referencia: narrativa em 3 telas (enviada pelo Matheus em 05/12)
+- Tela 1: gancho curto que contraria o esperado, foto real escurecida ao fundo, texto grande a esquerda, uma palavra em destaque, seta para a proxima.
+- Tela 2: mesma foto, mais escura, com os desejos reais da pessoa (moradia, carro, negocio).
+- Tela 3: fundo liso, uma frase de fechamento e muito respiro.
+- Usar a estrutura e o visual com a identidade Melior (vermelho no destaque, nao o dourado). NAO copiar o texto, a marca nem a foto do outro perfil; nao prometer rentabilidade nem resultado.
+- Ideal: foto vertical do proprio Matheus (mesa, notebook, cafe), sem dados de clientes visiveis na tela.
