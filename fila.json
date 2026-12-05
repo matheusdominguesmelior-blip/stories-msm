@@ -237,6 +237,38 @@
       "tema": "Teu dinheiro tem destino: construir patrimonio comeca com um plano",
       "status": "aprovado",
       "estilo": "D"
+    },
+    {
+      "data": "2026-12-05",
+      "hora": "12:30",
+      "arquivo": "fila/2026-12-05/05.jpg",
+      "tema": "Nao tem o valor todo: divide a conquista em parcelas com um plano",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2026-12-06",
+      "hora": "19:30",
+      "arquivo": "fila/2026-12-06/05.jpg",
+      "tema": "Semana nova, passo novo: qual objetivo sai do papel",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2026-12-07",
+      "hora": "12:30",
+      "arquivo": "fila/2026-12-07/05.jpg",
+      "tema": "Sonho sem plano fica pra depois",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2026-12-08",
+      "hora": "19:30",
+      "arquivo": "fila/2026-12-08/05.jpg",
+      "tema": "13o salario: pensa nos planos de longo prazo",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
     }
   ]
 }
