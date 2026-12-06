@@ -1,331 +1,371 @@
 {
-  "conta": "msm.domingues",
-  "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios todo dia: 3 stories as 06:30, 1 as 12:30 e 1 as 19:30. Reels so quando o Matheus pedir (tipo 'reel').",
-  "base_url": "https://raw.githubusercontent.com/matheusdominguesmelior-blip/stories-msm/main/",
-  "itens": [
-    {
-      "data": "2026-12-02",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-02/01.jpg",
-      "tema": "Consorcio: o jeito planejado de comprar",
-      "status": "publicado",
-      "media_id": "17970530829210317"
-    },
-    {
-      "data": "2026-12-02",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-02/02.jpg",
-      "tema": "Mais leve do que parece: sem taxa de adesao, meia parcela, creditos 100 mil a 2 milhoes",
-      "status": "publicado",
-      "media_id": "17974192199961133"
-    },
-    {
-      "data": "2026-12-02",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-02/03.jpg",
-      "tema": "Objecao demora: planeje, nao tenha pressa, meia parcela cabe no mes",
-      "status": "publicado",
-      "media_id": "18455359900121977"
-    },
-    {
-      "data": "2026-12-03",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-03/01.jpg",
-      "tema": "Para onde vai a parcela: fundo comum, taxa de administracao, fundo de reserva",
-      "status": "publicado",
-      "media_id": "18136586266745794"
-    },
-    {
-      "data": "2026-12-03",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-03/02.jpg",
-      "tema": "Duvidas sobre consorcio via WhatsApp (53) 99945-8225 (sem caixinha, a API nao publica figurinhas)",
-      "status": "publicado",
-      "media_id": "18457798102126023"
-    },
-    {
-      "data": "2026-12-03",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-03/03.jpg",
-      "tema": "Convite para simulacao via WhatsApp (53) 99945-8225",
-      "status": "publicado",
-      "media_id": "18157200646534336"
-    },
-    {
-      "data": "2026-12-02",
-      "hora": "12:30",
-      "arquivo": "fila/feed/2026-12-02-1230-story.jpg",
-      "tema": "Feed: Uma carta, varios caminhos (imovel urbano/rural, veiculo, construcao/reforma, quitar financiamento)",
-      "legenda": "Uma carta de crédito, vários caminhos.\n\nDá para usar em imóvel (urbano ou rural), veículo (inclusive náutico e linha amarela), construção e reforma com liberação antecipada e até para quitar financiamento de imóvel.\n\nQuer entender qual caminho cabe no teu plano? Me chama no WhatsApp: (53) 99945-8225",
-      "status": "publicado",
-      "estilo": "A",
-      "media_id": "18170199979524236"
-    },
-    {
-      "data": "2026-12-03",
-      "hora": "19:30",
-      "arquivo": "fila/feed/2026-12-03-1930-story.jpg",
-      "tema": "Qual o prazo certo pra ti? (veiculo 36-140 meses, imovel 180-240 meses)",
-      "legenda": "Qual o prazo certo pra ti?\n\nVeículo: de 36 a 140 meses.\nImóvel: de 180 a 240 meses.\n\nO prazo se adapta ao teu objetivo, e a gente monta isso junto. Me chama no WhatsApp: (53) 99945-8225",
-      "status": "publicado",
-      "estilo": "C",
-      "media_id": "18063185093646269"
-    },
-    {
-      "data": "2026-12-04",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-04/01.jpg",
-      "tema": "Juncao de cartas: ate 8 de imovel e 5 de veiculo",
-      "status": "publicado",
-      "estilo": "A",
-      "media_id": "18106271324042542"
-    },
-    {
-      "data": "2026-12-04",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-04/02.jpg",
-      "tema": "Uso do FGTS no consorcio de imovel",
-      "status": "publicado",
-      "estilo": "B",
-      "media_id": "17926717851448805"
-    },
-    {
-      "data": "2026-12-04",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-04/03.jpg",
-      "tema": "Objecao juros: sem juros, ha taxa de administracao e fundo de reserva",
-      "status": "publicado",
-      "estilo": "C",
-      "media_id": "18115706959890410"
-    },
-    {
-      "data": "2026-12-04",
-      "hora": "12:30",
-      "arquivo": "fila/2026-12-04/04.jpg",
-      "tema": "Construcao e reforma",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18657089608008651"
-    },
-    {
-      "data": "2026-12-05",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-05/01.jpg",
-      "tema": "Quitar financiamento de imovel com a carta de credito",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "17909307369350639"
-    },
-    {
-      "data": "2026-12-05",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-05/02.jpg",
-      "tema": "Veiculo alem do carro: nautico e linha amarela",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "17897655738437463"
-    },
-    {
-      "data": "2026-12-05",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-05/03.jpg",
-      "tema": "Teu objetivo tem qual prazo: curto, medio ou longo",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18214700644368751"
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-06/01.jpg",
-      "tema": "Mito ou verdade: consorcio de imovel e so na cidade (mito: vale para imovel rural)",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18049892105833717"
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-06/02.jpg",
-      "tema": "Planejamento: qual e o teu plano para 2027",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18133336228885679"
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-06/03.jpg",
-      "tema": "Antes de simular: 3 perguntas (objetivo, valor do credito, quanto cabe no mes)",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "17920931067265894"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-07/01.jpg",
-      "tema": "Imovel ou veiculo: o que vem primeiro no teu plano",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-07/02.jpg",
-      "tema": "O que e carta de credito",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-07/03.jpg",
-      "tema": "Convite para um cafe: traz tua duvida sobre consorcio",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-08/01.jpg",
-      "tema": "Como funciona o grupo: todos contribuem para o fundo comum",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-08/02.jpg",
-      "tema": "Prova social: cliente, conta como foi (so com autorizacao)",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-08/03.jpg",
-      "tema": "Antes de entrar: entende taxa de adm, fundo de reserva e prazo",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-05",
-      "hora": "19:30",
-      "arquivo": "fila/2026-12-05/04.jpg",
-      "tema": "Ainda no aluguel: planeja a casa com consorcio de imovel",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18027621707713168"
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "12:30",
-      "arquivo": "fila/2026-12-06/04.jpg",
-      "tema": "Pensando em trocar de carro: coloca a troca no plano",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18653208247016213"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "19:30",
-      "arquivo": "fila/2026-12-07/04.jpg",
-      "tema": "Ja conversaram em casa: plano decidido junto",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "12:30",
-      "arquivo": "fila/2026-12-08/04.jpg",
-      "tema": "Teu dinheiro tem destino: construir patrimonio comeca com um plano",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-05",
-      "hora": "12:30",
-      "arquivo": "fila/2026-12-05/05.jpg",
-      "tema": "Nao tem o valor todo: divide a conquista em parcelas com um plano",
-      "status": "publicado",
-      "estilo": "D",
-      "media_id": "18101693903118595"
-    },
-    {
-      "data": "2026-12-06",
-      "hora": "19:30",
-      "arquivo": "fila/2026-12-06/05.jpg",
-      "tema": "Semana nova, passo novo: qual objetivo sai do papel",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-07",
-      "hora": "12:30",
-      "arquivo": "fila/2026-12-07/05.jpg",
-      "tema": "Sonho sem plano fica pra depois",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-08",
-      "hora": "19:30",
-      "arquivo": "fila/2026-12-08/05.jpg",
-      "tema": "13o salario: pensa nos planos de longo prazo",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-09/01.jpg",
-      "tema": "Ja tem a casa propria: proximo passo do patrimonio",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-09/02.jpg",
-      "tema": "Veiculo de trabalho: planeja a troca antes da urgencia",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "06:30",
-      "arquivo": "fila/2026-12-09/03.jpg",
-      "tema": "Quanto sobra no teu mes: entradas e saidas antes da parcela",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "12:30",
-      "arquivo": "fila/2026-12-09/04.jpg",
-      "tema": "Pra quem e o teu plano: tu, casal, familia",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-09",
-      "hora": "19:30",
-      "arquivo": "fila/2026-12-09/05.jpg",
-      "tema": "Daqui a dez anos, onde tu mora",
-      "status": "aprovado",
-      "estilo": "D"
-    },
-    {
-      "data": "2026-12-05",
-      "hora": "16:03",
-      "arquivo": "fila/reels/2026-12-05-captacao.mp4",
-      "tipo": "reel",
-      "share_to_feed": false,
-      "tema": "Reel de captacao: casa, carro, alavancagem, aluguel e consorcio",
-      "legenda": "Qual é o teu próximo passo?\n\nImóvel, veículo ou ampliar o patrimônio: dá para planejar com consórcio.\n\nMe chama no WhatsApp: (53) 99945-8225\n\n#investimentos #investidor #investidoresbrasil #patrimonio #construindopatrimonio #investimentoimobiliario #mercadoimobiliario #rendadealuguel #alavancagem #alavancagempatrimonial #planejamentofinanceiro #educacaofinanceira #consorcio #consorciodeimoveis #pelotas #riograndedosul",
-      "status": "publicado",
-      "media_id": "18136407202685984"
-    }
-  ]
+ "conta": "msm.domingues",
+ "regras": "Publicar apenas itens com status 'aprovado'. Nunca repetir tema ou texto ja listado aqui. TUDO e story (1080x1920), nada vai para o feed (decisao do Matheus, 02/12). Horarios todo dia: 3 stories as 06:30, 1 as 12:30 e 1 as 19:30. Reels so quando o Matheus pedir (tipo 'reel').",
+ "base_url": "https://raw.githubusercontent.com/matheusdominguesmelior-blip/stories-msm/main/",
+ "itens": [
+  {
+   "data": "2026-12-02",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-02/01.jpg",
+   "tema": "Consorcio: o jeito planejado de comprar",
+   "status": "publicado",
+   "media_id": "17970530829210317"
+  },
+  {
+   "data": "2026-12-02",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-02/02.jpg",
+   "tema": "Mais leve do que parece: sem taxa de adesao, meia parcela, creditos 100 mil a 2 milhoes",
+   "status": "publicado",
+   "media_id": "17974192199961133"
+  },
+  {
+   "data": "2026-12-02",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-02/03.jpg",
+   "tema": "Objecao demora: planeje, nao tenha pressa, meia parcela cabe no mes",
+   "status": "publicado",
+   "media_id": "18455359900121977"
+  },
+  {
+   "data": "2026-12-03",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-03/01.jpg",
+   "tema": "Para onde vai a parcela: fundo comum, taxa de administracao, fundo de reserva",
+   "status": "publicado",
+   "media_id": "18136586266745794"
+  },
+  {
+   "data": "2026-12-03",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-03/02.jpg",
+   "tema": "Duvidas sobre consorcio via WhatsApp (53) 99945-8225 (sem caixinha, a API nao publica figurinhas)",
+   "status": "publicado",
+   "media_id": "18457798102126023"
+  },
+  {
+   "data": "2026-12-03",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-03/03.jpg",
+   "tema": "Convite para simulacao via WhatsApp (53) 99945-8225",
+   "status": "publicado",
+   "media_id": "18157200646534336"
+  },
+  {
+   "data": "2026-12-02",
+   "hora": "12:30",
+   "arquivo": "fila/feed/2026-12-02-1230-story.jpg",
+   "tema": "Feed: Uma carta, varios caminhos (imovel urbano/rural, veiculo, construcao/reforma, quitar financiamento)",
+   "legenda": "Uma carta de crédito, vários caminhos.\n\nDá para usar em imóvel (urbano ou rural), veículo (inclusive náutico e linha amarela), construção e reforma com liberação antecipada e até para quitar financiamento de imóvel.\n\nQuer entender qual caminho cabe no teu plano? Me chama no WhatsApp: (53) 99945-8225",
+   "status": "publicado",
+   "estilo": "A",
+   "media_id": "18170199979524236"
+  },
+  {
+   "data": "2026-12-03",
+   "hora": "19:30",
+   "arquivo": "fila/feed/2026-12-03-1930-story.jpg",
+   "tema": "Qual o prazo certo pra ti? (veiculo 36-140 meses, imovel 180-240 meses)",
+   "legenda": "Qual o prazo certo pra ti?\n\nVeículo: de 36 a 140 meses.\nImóvel: de 180 a 240 meses.\n\nO prazo se adapta ao teu objetivo, e a gente monta isso junto. Me chama no WhatsApp: (53) 99945-8225",
+   "status": "publicado",
+   "estilo": "C",
+   "media_id": "18063185093646269"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-04/01.jpg",
+   "tema": "Juncao de cartas: ate 8 de imovel e 5 de veiculo",
+   "status": "publicado",
+   "estilo": "A",
+   "media_id": "18106271324042542"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-04/02.jpg",
+   "tema": "Uso do FGTS no consorcio de imovel",
+   "status": "publicado",
+   "estilo": "B",
+   "media_id": "17926717851448805"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-04/03.jpg",
+   "tema": "Objecao juros: sem juros, ha taxa de administracao e fundo de reserva",
+   "status": "publicado",
+   "estilo": "C",
+   "media_id": "18115706959890410"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-04/04.jpg",
+   "tema": "Construcao e reforma",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18657089608008651"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-05/01.jpg",
+   "tema": "Quitar financiamento de imovel com a carta de credito",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "17909307369350639"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-05/02.jpg",
+   "tema": "Veiculo alem do carro: nautico e linha amarela",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "17897655738437463"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-05/03.jpg",
+   "tema": "Teu objetivo tem qual prazo: curto, medio ou longo",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18214700644368751"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-06/01.jpg",
+   "tema": "Mito ou verdade: consorcio de imovel e so na cidade (mito: vale para imovel rural)",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18049892105833717"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-06/02.jpg",
+   "tema": "Planejamento: qual e o teu plano para 2027",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18133336228885679"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-06/03.jpg",
+   "tema": "Antes de simular: 3 perguntas (objetivo, valor do credito, quanto cabe no mes)",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "17920931067265894"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-07/01.jpg",
+   "tema": "Imovel ou veiculo: o que vem primeiro no teu plano",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-07/02.jpg",
+   "tema": "O que e carta de credito",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-07/03.jpg",
+   "tema": "Convite para um cafe: traz tua duvida sobre consorcio",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-08/01.jpg",
+   "tema": "Como funciona o grupo: todos contribuem para o fundo comum",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-08/02.jpg",
+   "tema": "Prova social: cliente, conta como foi (so com autorizacao)",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-08/03.jpg",
+   "tema": "Antes de entrar: entende taxa de adm, fundo de reserva e prazo",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-05/04.jpg",
+   "tema": "Ainda no aluguel: planeja a casa com consorcio de imovel",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18027621707713168"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-06/04.jpg",
+   "tema": "Pensando em trocar de carro: coloca a troca no plano",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18653208247016213"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-07/04.jpg",
+   "tema": "Ja conversaram em casa: plano decidido junto",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-08/04.jpg",
+   "tema": "Teu dinheiro tem destino: construir patrimonio comeca com um plano",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-05/05.jpg",
+   "tema": "Nao tem o valor todo: divide a conquista em parcelas com um plano",
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18101693903118595"
+  },
+  {
+   "data": "2026-12-06",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-06/05.jpg",
+   "tema": "Semana nova, passo novo: qual objetivo sai do papel",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-07/05.jpg",
+   "tema": "Sonho sem plano fica pra depois",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-08/05.jpg",
+   "tema": "13o salario: pensa nos planos de longo prazo",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-09/01.jpg",
+   "tema": "Ja tem a casa propria: proximo passo do patrimonio",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-09/02.jpg",
+   "tema": "Veiculo de trabalho: planeja a troca antes da urgencia",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-09/03.jpg",
+   "tema": "Quanto sobra no teu mes: entradas e saidas antes da parcela",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-09/04.jpg",
+   "tema": "Pra quem e o teu plano: tu, casal, familia",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-09",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-09/05.jpg",
+   "tema": "Daqui a dez anos, onde tu mora",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-05",
+   "hora": "16:03",
+   "arquivo": "fila/reels/2026-12-05-captacao.mp4",
+   "tipo": "reel",
+   "share_to_feed": false,
+   "tema": "Reel de captacao: casa, carro, alavancagem, aluguel e consorcio",
+   "legenda": "Qual é o teu próximo passo?\n\nImóvel, veículo ou ampliar o patrimônio: dá para planejar com consórcio.\n\nMe chama no WhatsApp: (53) 99945-8225\n\n#investimentos #investidor #investidoresbrasil #patrimonio #construindopatrimonio #investimentoimobiliario #mercadoimobiliario #rendadealuguel #alavancagem #alavancagempatrimonial #planejamentofinanceiro #educacaofinanceira #consorcio #consorciodeimoveis #pelotas #riograndedosul",
+   "status": "publicado",
+   "media_id": "18136407202685984"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-10/01.jpg",
+   "tema": "Objecao compro so a vista: da para comprar sem esvaziar a reserva",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-10/02.jpg",
+   "tema": "Meia parcela no inicio do plano: exemplo oficial carta R$ 100 mil de imovel, 180 meses, R$ 341,50 (cheia R$ 683)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-10/03.jpg",
+   "tema": "Perfil empresario: frota, maquina ou imovel comercial da empresa",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-10/04.jpg",
+   "tema": "Objecao tenho pressa: e vontade ou necessidade? compensa pagar juros?",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-10/05.jpg",
+   "tema": "Formar patrimonio: guardar todo mes vira habito",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  }
+ ]
 }
