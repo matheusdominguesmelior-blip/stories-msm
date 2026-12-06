@@ -139,24 +139,27 @@
       "hora": "06:30",
       "arquivo": "fila/2026-12-06/01.jpg",
       "tema": "Mito ou verdade: consorcio de imovel e so na cidade (mito: vale para imovel rural)",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "18049892105833717"
     },
     {
       "data": "2026-12-06",
       "hora": "06:30",
       "arquivo": "fila/2026-12-06/02.jpg",
       "tema": "Planejamento: qual e o teu plano para 2027",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "18133336228885679"
     },
     {
       "data": "2026-12-06",
       "hora": "06:30",
       "arquivo": "fila/2026-12-06/03.jpg",
       "tema": "Antes de simular: 3 perguntas (objetivo, valor do credito, quanto cabe no mes)",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "17920931067265894"
     },
     {
       "data": "2026-12-07",
