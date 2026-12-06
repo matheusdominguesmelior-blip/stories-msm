@@ -223,8 +223,9 @@
       "hora": "12:30",
       "arquivo": "fila/2026-12-06/04.jpg",
       "tema": "Pensando em trocar de carro: coloca a troca no plano",
-      "status": "aprovado",
-      "estilo": "D"
+      "status": "publicado",
+      "estilo": "D",
+      "media_id": "18653208247016213"
     },
     {
       "data": "2026-12-07",
