@@ -166,24 +166,27 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-07/01.jpg",
    "tema": "Imovel ou veiculo: o que vem primeiro no teu plano",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "17999495667065069"
   },
   {
    "data": "2026-12-07",
    "hora": "06:30",
    "arquivo": "fila/2026-12-07/02.jpg",
    "tema": "O que e carta de credito",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18060188609583653"
   },
   {
    "data": "2026-12-07",
    "hora": "06:30",
    "arquivo": "fila/2026-12-07/03.jpg",
    "tema": "Convite para um cafe: traz tua duvida sobre consorcio",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "17905400085609220"
   },
   {
    "data": "2026-12-08",
