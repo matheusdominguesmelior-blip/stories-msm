@@ -371,6 +371,46 @@
    "tema": "Formar patrimonio: guardar todo mes vira habito",
    "estilo": "D",
    "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-11/01.jpg",
+   "tema": "Terreno tambem entra no consorcio de imovel: comeca pelo terreno, depois a obra",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-11/02.jpg",
+   "tema": "Veiculo nao precisa ser zero km: leves ate 10 anos de uso, caminhoes e onibus ate 15",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-11/03.jpg",
+   "tema": "Parcela vence todo dia 10: organiza o mes",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-11/04.jpg",
+   "tema": "Objecao prazo longo: prazo maior, parcela menor, escolhe o grupo que cabe no mes",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-11/05.jpg",
+   "tema": "Qual credito cabe no plano: imovel de R$ 100 mil a R$ 1,5 milhao",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
   }
  ]
 }
