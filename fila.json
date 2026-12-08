@@ -247,8 +247,9 @@
    "hora": "12:30",
    "arquivo": "fila/2026-12-08/04.jpg",
    "tema": "Teu dinheiro tem destino: construir patrimonio comeca com um plano",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18132564304909577"
   },
   {
    "data": "2026-12-05",
