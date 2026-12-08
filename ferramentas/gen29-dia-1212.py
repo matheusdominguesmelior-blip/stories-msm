@@ -40,7 +40,7 @@ FOTO(foto,pos)+G(f'linear-gradient({ov})',0,0)+f'<div class=k>{kicker}</div><h1>
 itens=[
  D('veiculos/moto-estrada-floresta-02.jpg','50% 60%','Moto também<br>entra no<br><em>consórcio</em>','Compra planejada, sem juros,<br>com taxa de administração.'),
  C('veiculos/agricola-trator-por-do-sol-15.jpg','50% 60%','NO CAMPO','Trator e<br>colheitadeira no<br><em>consórcio</em>','Máquinas agrícolas também<br>podem entrar no teu plano.',stop=850),
- D('veiculos/carro-estrada-terra-05.jpg','50% 60%','Carro com<br>meia parcela<br>de <em>R$ 290</em>','Carta de R$ 50 mil em 100 meses.<br>Meia parcela no início do plano;<br>a cheia é de R$ 580.'),
+ D('veiculos/carro-estrada-terra-05.jpg','50% 60%','Carro com<br>meia parcela<br>de <em>R$ 483,33</em>','Carta de R$ 100 mil em 120 meses.<br>Meia parcela no início do plano;<br>a cheia é de R$ 966,67.'),
  A('imoveis/casa-fachada-amarela-05.jpg','50% 70%','FUNDO DE RESERVA','No consórcio,<br>o fundo de<br>reserva<br><em>volta pra ti</em>','Ele faz parte da parcela e retorna ao cliente no fim do grupo.'),
  C('imoveis/apartamento-predio-moderno-07.jpg','50% 50%','IMÓVEL','Apartamento<br>pelo<br><em>consórcio</em>','Escolhe o crédito, paga por mês<br>e compra à vista com a carta.<br>Sem juros.',stop=850),
 ]
