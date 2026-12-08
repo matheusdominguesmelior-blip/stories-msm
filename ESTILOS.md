@@ -13,7 +13,7 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 - Uma ideia por story. Hierarquia: titulo (~108px, peso 900) > apoio (~40px) > botao. No maximo uma palavra ou frase curta em vermelho.
 - Margem lateral 96px, alinhamento a esquerda, bastante respiro; vermelho usado com parcimonia.
 - Uma foto boa por arte; conferir recorte e resolucao. Fotos em ferramentas/fotos/ (variar entre os dias; pedir novas ao Matheus).
-- Banco de fotos (08/12): ferramentas/fotos/banco/imoveis/ e veiculos/, 15 cada, verticais, Pexels (uso comercial, sem atribuicao obrigatoria). Autor e link em ferramentas/fotos/banco/catalogo.csv. Sem pessoas reconheciveis, placas ou logos em destaque.
+- Banco de fotos (08/12): ferramentas/fotos/banco/imoveis/ e veiculos/ (15 cada) e comercial/ (5 predios comerciais), verticais, Pexels (uso comercial, sem atribuicao obrigatoria). Autor e link em ferramentas/fotos/banco/catalogo.csv. Sem pessoas reconheciveis, placas ou logos em destaque.
 - Conferir sempre: sobreposicao, contraste, portugues.
 
 ## Aprendizados do Matheus (03/12)
@@ -89,6 +89,6 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 - O titulo deve dizer o assunto sozinho, sem depender do texto de apoio. Ex.: "E se for veiculo, nao precisa ser zero km" (e nao "Nao precisa ser zero km").
 
 ## Banco de fotos (enviado pelo Matheus em 08/12/2026)
-- Fotos em ferramentas/fotos/banco/imoveis/ (15) e ferramentas/fotos/banco/veiculos/ (15), todas verticais (cerca de 1600x2400 ou mais), licenca Pexels (uso comercial). Fonte, autor e licenca de cada uma em ferramentas/fotos/banco/catalogo.csv.
+- Fotos em ferramentas/fotos/banco/imoveis/ (15) e ferramentas/fotos/banco/veiculos/ (15) e ferramentas/fotos/banco/comercial/ (5, predios comerciais), todas verticais (cerca de 1600x2400 ou mais), licenca Pexels (uso comercial). Fonte, autor e licenca de cada uma em ferramentas/fotos/banco/catalogo.csv.
 - Preferir estas fotos (verticais e nitidas) as 6 horizontais antigas de ferramentas/fotos/. Variar as fotos entre os dias.
 - Sao fotos de banco: usar so como ilustracao, nunca apresentar como obra ou cliente real.
