@@ -342,15 +342,15 @@
    "arquivo": "fila/2026-12-10/01.jpg",
    "tema": "Objecao compro so a vista: da para comprar sem esvaziar a reserva",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-10",
    "hora": "06:30",
    "arquivo": "fila/2026-12-10/02.jpg",
    "tema": "Meia parcela no inicio do plano: exemplo oficial carta R$ 100 mil de imovel, 180 meses, R$ 341,50 (cheia R$ 683)",
-   "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "estilo": "A",
+   "status": "aprovado"
   },
   {
    "data": "2026-12-10",
@@ -358,15 +358,15 @@
    "arquivo": "fila/2026-12-10/03.jpg",
    "tema": "Perfil empresario: frota, maquina ou imovel comercial da empresa",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-10",
    "hora": "12:30",
    "arquivo": "fila/2026-12-10/04.jpg",
    "tema": "Objecao tenho pressa: e vontade ou necessidade? compensa pagar juros?",
-   "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "estilo": "C",
+   "status": "aprovado"
   },
   {
    "data": "2026-12-10",
@@ -374,7 +374,7 @@
    "arquivo": "fila/2026-12-10/05.jpg",
    "tema": "Formar patrimonio: guardar todo mes vira habito",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-11",
