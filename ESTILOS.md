@@ -1,6 +1,6 @@
 # Estilo base: D Azul e vermelho (decisao do Matheus, 03/12)
 Ler tambem DESIGN.md (manual e checklist).
-Vale para TODOS os novos stories. Substitui o rodizio A/B/C, mesmo que a instrucao da tarefa ainda cite o rodizio. Itens ja aprovados nao mudam.
+Estilo FAVORITO do Matheus. Desde 08/12 o D convive com os demais estilos (ver 'Mescla de estilos' no fim deste arquivo); onde este arquivo disser 'estilo D para todos', vale a mescla. Itens ja aprovados nao mudam.
 Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D" no fila.json. Os 3 stories do dia usam layouts diferentes.
 - D1 foto grande no topo com degrade, titulo embaixo. FAVORITO do Matheus: usar em pelo menos um story por dia.
 - Pode e deve criar novas variacoes do estilo D (de preferencia partindo do D1) e usa-las.
@@ -72,3 +72,17 @@ Arco em 10 telas (uma ideia por tela, frases curtas, fim de tela puxando a proxi
 Legenda: abre com o numero mais forte.
 Regras ao aplicar: voz do Matheus ("tu"); todo numero conferido na fonte oficial na hora de criar; historia pessoal so a real, contada por ele; sem prometer rendimento, valorizacao ou contemplacao.
 Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da parcela, proximo do tema "o consorcio aumenta", que ele dispensou em 04/12. Nao usar ate ele liberar.
+
+## Mescla de estilos (decisao do Matheus em 08/12/2026; substitui 'D para todos')
+- O estilo D e o favorito e e o mais frequente (pelo menos 2 dos 5 stories do dia), mas TODOS os estilos entram na rotina: A (creme, serifa, dourado), B (amarelo e marinho), C (escuro com dourado) e D (azul e vermelho).
+- Os estilos A, B e C tambem usam FOTO DE ALTA QUALIDADE do banco (ferramentas/fotos/) como fundo inteiro, com as cores do proprio estilo no texto, no destaque e no botao (ex.: foto + sombra neutra + titulo creme/dourado no C; foto + faixa marinho e titulo amarelo no B). Tambem vale fundo liso nas cores do estilo, sem foto.
+- Variar entre os dias e entre stories seguidos: nao repetir o mesmo estilo em dois stories seguidos e usar pelo menos 3 estilos por dia. Registrar o campo "estilo" (A, B, C ou D) no fila.json.
+- Nao perder a identidade: logo Melior, @msm.domingues e WhatsApp (53) 99945-8225 sempre no mesmo lugar, mesma tipografia (Inter + serifa nos titulos A/B/C), margens de 96px, area segura y=250 a 1670, uma ideia por arte, pouco texto.
+- Textos antigos de A/B/C citavam 'liberacao antecipada': reaproveitar so o visual, nunca o texto.
+
+## Todas as redes (pedido do Matheus em 08/12/2026)
+- O Agente Design cuida de stories (1080x1920), feed Instagram (1080x1350), Facebook (1080x1350; 1200x630 com link) e LinkedIn (1200x1200), com a mesma identidade e a mesma mescla de estilos. Os tamanhos sao o padrao adotado.
+- Instagram vai no fila.json. Facebook e LinkedIn ficam em fila/AAAA-MM-DD/<plataforma>/ e em posts-outras-redes.json (o Agente Postagens publica so Instagram).
+
+## Titulo com assunto explicito (pedido do Matheus em 07/12)
+- O titulo deve dizer o assunto sozinho, sem depender do texto de apoio. Ex.: "E se for veiculo, nao precisa ser zero km" (e nao "Nao precisa ser zero km").
