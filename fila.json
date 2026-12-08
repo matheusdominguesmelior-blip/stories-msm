@@ -193,24 +193,27 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-08/01.jpg",
    "tema": "Como funciona o grupo: todos contribuem para o fundo comum",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18343741603276488"
   },
   {
    "data": "2026-12-08",
    "hora": "06:30",
    "arquivo": "fila/2026-12-08/02.jpg",
    "tema": "Prova social: cliente, conta como foi (so com autorizacao)",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18054513776819825"
   },
   {
    "data": "2026-12-08",
    "hora": "06:30",
    "arquivo": "fila/2026-12-08/03.jpg",
    "tema": "Antes de entrar: entende taxa de adm, fundo de reserva e prazo",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "18001281786051396"
   },
   {
    "data": "2026-12-05",
