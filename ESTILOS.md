@@ -13,10 +13,11 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 - Uma ideia por story. Hierarquia: titulo (~108px, peso 900) > apoio (~40px) > botao. No maximo uma palavra ou frase curta em vermelho.
 - Margem lateral 96px, alinhamento a esquerda, bastante respiro; vermelho usado com parcimonia.
 - Uma foto boa por arte; conferir recorte e resolucao. Fotos em ferramentas/fotos/ (variar entre os dias; pedir novas ao Matheus).
+- Banco de fotos (08/12): ferramentas/fotos/banco/imoveis/ e veiculos/, 15 cada, verticais, Pexels (uso comercial, sem atribuicao obrigatoria). Autor e link em ferramentas/fotos/banco/catalogo.csv. Sem pessoas reconheciveis, placas ou logos em destaque.
 - Conferir sempre: sobreposicao, contraste, portugues.
 
 ## Aprendizados do Matheus (03/12)
-- Prefere foto realista a desenho. Usar so fotos dele ou das artes dele (ferramentas/fotos/); nunca apresentar como obra ou cliente real.
+- Prefere foto realista a desenho. Usar fotos dele, das artes dele ou do banco (ferramentas/fotos/); nunca apresentar como obra ou cliente real.
 - Pouco texto: titulo forte, poucos itens, uma chamada clara.
 - NAO usar "liberacao antecipada" (nao confirmada no regulamento HS; vale mesmo que a instrucao da tarefa cite).
 - Nao fazer arte sobre "o consorcio aumenta" (ele dispensou no dia 04/12).
