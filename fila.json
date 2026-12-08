@@ -416,6 +416,5 @@
    "tema": "Qual credito cabe no plano: imovel de R$ 100 mil a R$ 1,5 milhao",
    "status": "aprovado",
    "estilo": "A"
-  }
- ]
+  }, {"data": "2026-12-12", "hora": "06:30", "arquivo": "fila/2026-12-12/01.jpg", "tema": "Moto tambem entra no consorcio", "status": "aguardando_aprovacao", "estilo": "D"}, {"data": "2026-12-12", "hora": "06:30", "arquivo": "fila/2026-12-12/02.jpg", "tema": "Trator e colheitadeira no consorcio: maquinas agricolas", "status": "aguardando_aprovacao", "estilo": "C"}, {"data": "2026-12-12", "hora": "06:30", "arquivo": "fila/2026-12-12/03.jpg", "tema": "Carro com meia parcela de R$ 290: exemplo oficial carta R$ 50 mil, 100 meses (cheia R$ 580)", "status": "aguardando_aprovacao", "estilo": "D"}, {"data": "2026-12-12", "hora": "12:30", "arquivo": "fila/2026-12-12/04.jpg", "tema": "No consorcio, o fundo de reserva volta pra ti no fim do grupo", "status": "aguardando_aprovacao", "estilo": "A"}, {"data": "2026-12-12", "hora": "19:30", "arquivo": "fila/2026-12-12/05.jpg", "tema": "Apartamento pelo consorcio: compra a vista com a carta, sem juros", "status": "aguardando_aprovacao", "estilo": "C"}]
 }
