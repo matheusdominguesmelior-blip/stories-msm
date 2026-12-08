@@ -1,4 +1,4 @@
-# Modelos de teste da mescla de estilos (A, B, C, D), todos com foto de fundo, 1080x1920. Nao vao para a fila.
+# Modelos de teste da mescla de estilos (A, C, D), todos com foto de fundo, 1080x1920. Nao vao para a fila.
 import base64,io,os,sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
@@ -27,13 +27,6 @@ A=page(f'''.card{{left:96px;top:430px;width:888px;height:520px;background:#F4EEE
 .card h1 em{{font-style:normal;color:#A8820C}}.card .s{{position:static;margin-top:36px;font-size:40px;color:#0B1240;border-top:3px solid #0B1240;padding-top:28px}}
 .cta{{background:#F4EEE1;color:#0B1240}}''',
 FOTO('casa-rural.jpg','62% 50%')+'<div style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.1) 40%,rgba(0,0,0,.5))"></div><div class=card><div class=k>COMPRA PLANEJADA</div><h1>Tua casa<br>no teu <em>plano.</em></h1><div class=s>Sem juros, com meia parcela no início.</div></div><div class=at>@msm.domingues</div><div class=cta>WhatsApp<b>(53) 99945-8225</b></div>')
-# B: amarelo e marinho (faixa amarela sobre a foto)
-B=page(f'''.band{{left:0;top:440px;width:1080px;height:600px;background:#E8C547;padding:70px 96px}}
-.k{{position:static;display:inline-block;background:#0B1240;color:#E8C547;padding:14px 28px;border-radius:40px;font-size:26px;letter-spacing:.25em;font-weight:700;margin-bottom:36px}}
-.band h1{{position:static;width:auto;color:#0B1240;font-family:{SERIF};font-weight:900;font-size:110px;line-height:1;letter-spacing:-2px}}
-.band .s{{position:static;margin-top:30px;font-size:40px;color:#0B1240;font-weight:600}}.cta{{background:#0B1240;color:#E8C547}}''',
-FOTO('casa-carro-trator.jpg','43% 50%')+'<div style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,0) 40%,rgba(0,0,0,.55))"></div><div class=band><div class=k>CARTA DE CRÉDITO</div><h1>Tua casa<br>no teu plano.</h1><div class=s>Sem juros e sem taxa de adesão.</div></div><div class=at>@msm.domingues</div><div class=cta>WhatsApp<b>(53) 99945-8225</b></div>',LB)
-B=B.replace('class=at','class=at style="color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8)"')
 # C: escuro e dourado (foto escurecida, titulo creme e dourado)
 C=page(f'''h1{{top:470px;color:#e9ebfb;font-family:{SERIF};font-weight:700;font-size:112px;line-height:1.05;text-shadow:0 3px 20px rgba(0,0,0,.8)}}em{{font-style:normal;color:#E8C547}}
 .k{{left:96px;top:420px;font-size:28px;letter-spacing:.3em;font-weight:600;color:#E8C547}}
@@ -41,7 +34,7 @@ C=page(f'''h1{{top:470px;color:#e9ebfb;font-family:{SERIF};font-weight:700;font-
 FOTO('casa-noite-varanda.jpg','88% 50%')+'<div style="left:0;top:0;width:1080px;height:1920px;background:linear-gradient(rgba(7,11,36,.85),rgba(7,11,36,.6) 45%,rgba(7,11,36,.15) 62%,rgba(7,11,36,.7))"></div><div class=k>PLANEJAMENTO</div><h1>Tua casa<br>no teu <em>plano.</em></h1><div class=s>Imóvel ou veículo,<br>sem juros.</div><div class=at>@msm.domingues</div><div class=cta>WhatsApp<b>(53) 99945-8225</b></div>')
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1920})
-    for n,h in (('D',D),('A',A),('B',B),('C',C)):
+    for n,h in (('D',D),('A',A),('C',C)):
         pg.set_content(h);pg.evaluate('document.fonts.ready')
         Image.open(io.BytesIO(pg.screenshot())).convert('RGB').save(f'{out}/Modelo estilo {n}.jpg',quality=92)
     br.close()
