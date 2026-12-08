@@ -283,8 +283,9 @@
    "hora": "19:30",
    "arquivo": "fila/2026-12-08/05.jpg",
    "tema": "13o salario: pensa nos planos de longo prazo",
-   "status": "aprovado",
-   "estilo": "D"
+   "status": "publicado",
+   "estilo": "D",
+   "media_id": "17926116843464045"
   },
   {
    "data": "2026-12-09",
