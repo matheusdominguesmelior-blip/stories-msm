@@ -87,3 +87,8 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 
 ## Titulo com assunto explicito (pedido do Matheus em 07/12)
 - O titulo deve dizer o assunto sozinho, sem depender do texto de apoio. Ex.: "E se for veiculo, nao precisa ser zero km" (e nao "Nao precisa ser zero km").
+
+## Banco de fotos (enviado pelo Matheus em 08/12/2026)
+- Fotos em ferramentas/fotos/banco/imoveis/ (15) e ferramentas/fotos/banco/veiculos/ (15), todas verticais (cerca de 1600x2400 ou mais), licenca Pexels (uso comercial). Fonte, autor e licenca de cada uma em ferramentas/fotos/banco/catalogo.csv.
+- Preferir estas fotos (verticais e nitidas) as 6 horizontais antigas de ferramentas/fotos/. Variar as fotos entre os dias.
+- Sao fotos de banco: usar so como ilustracao, nunca apresentar como obra ou cliente real.
