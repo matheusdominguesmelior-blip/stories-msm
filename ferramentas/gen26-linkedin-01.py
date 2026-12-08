@@ -9,7 +9,7 @@ div,img,h1,p{{position:absolute}}.ph{{left:0;top:0;width:1200px;height:1200px;ob
 .g{{left:0;top:0;width:1200px;height:1200px;background:linear-gradient(rgba(5,15,40,.82),rgba(5,15,40,.55) 42%,rgba(5,15,40,.1) 62%,rgba(5,15,40,.45))}}
 .logo{{width:130px;left:96px;top:80px}}.at{{right:96px;top:127px;font-size:30px;font-weight:600;letter-spacing:.04em;text-shadow:0 2px 12px rgba(0,0,0,.7)}}
 h1{{left:96px;top:300px;font-weight:900;font-size:112px;line-height:1.06;letter-spacing:-3px;text-shadow:0 3px 18px rgba(0,0,0,.6)}}em{{font-style:normal;color:#ff3b47}}
-.p{{left:96px;top:660px;width:900px;font-size:42px;line-height:1.35;font-weight:600;text-shadow:0 3px 18px rgba(0,0,0,.7)}}
+.p{{left:96px;top:650px;width:1008px;padding:34px 44px;background:rgba(5,15,40,.82);border-left:10px solid #d5101f;border-radius:16px;font-size:44px;line-height:1.35;font-weight:700}}
 .cta{{left:96px;width:1008px;top:1000px;height:120px;background:#d5101f;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:34px}}.cta b{{font-size:46px}}</style><body>
 <img class=ph src="{b('fotos/banco/comercial/predio-comercial-vidro-05.jpg')}"><div class=g></div>
 <img class=logo src="{b('logo-melior.png')}"><div class=at>@msm.domingues</div>
