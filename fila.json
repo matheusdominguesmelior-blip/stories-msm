@@ -390,7 +390,7 @@
    "arquivo": "fila/2026-12-11/02.jpg",
    "tema": "E se for veiculo, nao precisa ser zero km: leves ate 10 anos de uso, caminhoes e onibus ate 15",
    "status": "aprovado",
-   "estilo": "D"
+   "estilo": "C"
   },
   {
    "data": "2026-12-11",
@@ -398,7 +398,7 @@
    "arquivo": "fila/2026-12-11/03.jpg",
    "tema": "Parcela vence todo dia 10: organiza o mes",
    "status": "aprovado",
-   "estilo": "D"
+   "estilo": "A"
   },
   {
    "data": "2026-12-11",
@@ -414,7 +414,7 @@
    "arquivo": "fila/2026-12-11/05.jpg",
    "tema": "Qual credito cabe no plano: imovel de R$ 100 mil a R$ 1,5 milhao",
    "status": "aprovado",
-   "estilo": "D"
+   "estilo": "A"
   }
  ]
 }
