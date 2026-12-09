@@ -21,3 +21,13 @@ A fonte indica deixar livre ~14% no topo, ~35% embaixo (~670px) e ~6% nas latera
 ## Checklist antes de enviar
 [ ] uma ideia  [ ] titulo legivel na miniatura  [ ] nada cortado ou sobreposto  [ ] area segura
 [ ] foto nitida  [ ] portugues revisado  [ ] CTA unico  [ ] regras de conteudo respeitadas
+
+## Estudo de 09/12/2026: texto sobre foto (legibilidade)
+Fontes: https://www.nngroup.com/articles/text-over-images/ e https://smashingmagazine.com/2023/08/designing-accessible-text-over-images-part1
+- Meta de contraste (WCAG 1.4.3): 4,5:1 para texto pequeno (apoio, @) e 3:1 para texto grande (titulo). Medir no PIOR pixel atras do texto, nao na media.
+- Degrade longo marinho de baixo para cima ("floor fade") em vez de corte seco; texto na parte baixa, onde o escurecimento atrapalha menos a foto.
+- Logo e @ tambem precisam de scrim no topo: foto clara (parede branca, ceu) derruba o contraste (medi 1,9:1 antes de reforcar; 6,7:1 depois).
+- Testar o pior caso: fotos claras exigem mais sombra; uma foto nao prova o modelo.
+- Titulo de 2 linhas dentro da margem de 96px (a 3a linha bateu no texto de apoio).
+- Modelo: ferramentas/gen37-D6-foto-degrade-longo.py (mede o contraste ao gerar). Ainda NAO adotado.
+Nao verificado: valores exatos de opacidade (as fontes nao dao; os meus vieram de teste) e se a Meta corta/escurece algo no story.
