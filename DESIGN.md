@@ -29,5 +29,5 @@ Fontes: https://www.nngroup.com/articles/text-over-images/ e https://smashingmag
 - Logo e @ tambem precisam de scrim no topo: foto clara (parede branca, ceu) derruba o contraste (medi 1,9:1 antes de reforcar; 6,7:1 depois).
 - Testar o pior caso: fotos claras exigem mais sombra; uma foto nao prova o modelo.
 - Titulo de 2 linhas dentro da margem de 96px (a 3a linha bateu no texto de apoio).
-- Modelo: ferramentas/gen37-D6-foto-degrade-longo.py (mede o contraste ao gerar). Ainda NAO adotado.
+- Modelo: ferramentas/gen37-D6-foto-degrade-longo.py (mede o contraste ao gerar). Adotado pelo Matheus em 09/12/2026 (ver ESTILOS.md).
 Nao verificado: valores exatos de opacidade (as fontes nao dao; os meus vieram de teste) e se a Meta corta/escurece algo no story.
