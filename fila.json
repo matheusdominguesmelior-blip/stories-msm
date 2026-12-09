@@ -292,7 +292,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-09/01.jpg",
    "tema": "Ja tem a casa propria: proximo passo do patrimonio",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "17914781835577344",
    "estilo": "D"
   },
   {
@@ -300,7 +301,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-09/02.jpg",
    "tema": "Veiculo de trabalho: planeja a troca antes da urgencia",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "17970916797226779",
    "estilo": "D"
   },
   {
@@ -308,7 +310,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-09/03.jpg",
    "tema": "Quanto sobra no teu mes: entradas e saidas antes da parcela",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "18086334491367594",
    "estilo": "D"
   },
   {
