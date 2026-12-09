@@ -468,7 +468,7 @@
    "arquivo": "fila/2026-12-13/01.jpg",
    "tema": "Caminhao e onibus no consorcio: grupos de 140 meses, creditos ate R$ 800 mil",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-13",
@@ -476,7 +476,7 @@
    "arquivo": "fila/2026-12-13/02.jpg",
    "tema": "Imovel de alto valor: grupos de 240 meses para creditos de R$ 1 a R$ 2 milhoes",
    "estilo": "A",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-13",
@@ -484,7 +484,7 @@
    "arquivo": "fila/2026-12-13/03.jpg",
    "tema": "Carro pelo consorcio: grupo de 120 meses, creditos de R$ 100 mil a R$ 300 mil, compra a vista sem juros",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-13",
@@ -492,7 +492,7 @@
    "arquivo": "fila/2026-12-13/04.jpg",
    "tema": "Imovel rural tambem entra no consorcio: casa no campo, sitio ou terra",
    "estilo": "C",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-13",
@@ -500,7 +500,7 @@
    "arquivo": "fila/2026-12-13/05.jpg",
    "tema": "Mes sem plano e mes que nao volta (story preto, frase de impacto)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   }
  ]
 }
