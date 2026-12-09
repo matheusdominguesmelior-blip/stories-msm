@@ -319,7 +319,8 @@
    "hora": "12:30",
    "arquivo": "fila/2026-12-09/04.jpg",
    "tema": "Pra quem e o teu plano: tu, casal, familia",
-   "status": "publicado", "media_id": "18122032489811341",
+   "status": "publicado",
+   "media_id": "18122032489811341",
    "estilo": "A"
   },
   {
@@ -420,5 +421,86 @@
    "tema": "Qual credito cabe no plano: imovel de R$ 100 mil a R$ 1,5 milhao",
    "status": "aprovado",
    "estilo": "A"
-  }, {"data": "2026-12-12", "hora": "06:30", "arquivo": "fila/2026-12-12/01.jpg", "tema": "Moto tambem entra no consorcio", "status": "aprovado", "estilo": "D"}, {"data": "2026-12-12", "hora": "06:30", "arquivo": "fila/2026-12-12/02.jpg", "tema": "Trator e colheitadeira no consorcio: maquinas agricolas", "status": "aprovado", "estilo": "C"}, {"data": "2026-12-12", "hora": "06:30", "arquivo": "fila/2026-12-12/03.jpg", "tema": "Carro com meia parcela de R$ 483,33: carta R$ 100 mil, 120 meses (cheia R$ 966,67)", "status": "aprovado", "estilo": "D"}, {"data": "2026-12-12", "hora": "12:30", "arquivo": "fila/2026-12-12/04.jpg", "tema": "No consorcio, o fundo de reserva volta pra ti no fim do grupo", "status": "aprovado", "estilo": "A"}, {"data": "2026-12-12", "hora": "19:30", "arquivo": "fila/2026-12-12/05.jpg", "tema": "Apartamento pelo consorcio: compra a vista com a carta, sem juros", "status": "aprovado", "estilo": "C"}]
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-12/01.jpg",
+   "tema": "Moto tambem entra no consorcio",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-12/02.jpg",
+   "tema": "Trator e colheitadeira no consorcio: maquinas agricolas",
+   "status": "aprovado",
+   "estilo": "C"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-12/03.jpg",
+   "tema": "Carro com meia parcela de R$ 483,33: carta R$ 100 mil, 120 meses (cheia R$ 966,67)",
+   "status": "aprovado",
+   "estilo": "D"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-12/04.jpg",
+   "tema": "No consorcio, o fundo de reserva volta pra ti no fim do grupo",
+   "status": "aprovado",
+   "estilo": "A"
+  },
+  {
+   "data": "2026-12-12",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-12/05.jpg",
+   "tema": "Apartamento pelo consorcio: compra a vista com a carta, sem juros",
+   "status": "aprovado",
+   "estilo": "C"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-13/01.jpg",
+   "tema": "Caminhao e onibus no consorcio: grupos de 140 meses, creditos ate R$ 800 mil",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-13/02.jpg",
+   "tema": "Imovel de alto valor: grupos de 240 meses para creditos de R$ 1 a R$ 2 milhoes",
+   "estilo": "A",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-13/03.jpg",
+   "tema": "Carro com meia parcela de R$ 290: carta R$ 50 mil, 100 meses (cheia R$ 580)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-13/04.jpg",
+   "tema": "Imovel rural tambem entra no consorcio: casa no campo, sitio ou terra",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-13",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-13/05.jpg",
+   "tema": "Mes sem plano e mes que nao volta (story preto, frase de impacto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  }
+ ]
 }
