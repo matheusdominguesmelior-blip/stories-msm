@@ -92,3 +92,8 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 - Fotos em ferramentas/fotos/banco/imoveis/ (15) e ferramentas/fotos/banco/veiculos/ (15) e ferramentas/fotos/banco/comercial/ (5, predios comerciais), todas verticais (cerca de 1600x2400 ou mais), licenca Pexels (uso comercial). Fonte, autor e licenca de cada uma em ferramentas/fotos/banco/catalogo.csv.
 - Preferir estas fotos (verticais e nitidas) as 6 horizontais antigas de ferramentas/fotos/. Variar as fotos entre os dias.
 - Sao fotos de banco: usar so como ilustracao, nunca apresentar como obra ou cliente real.
+
+## Story preto com frase de impacto (pedido do Matheus em 09/12/2026)
+- Todo dia, 1 dos 5 stories e fundo PRETO so com texto: uma frase curta de impacto (titulo ~120px, uma palavra em vermelho, uma linha de apoio), logo, @msm.domingues e WhatsApp. Sem foto, sem barras ou formas.
+- De preferencia o das 19:30. Os outros 4 seguem a mescla (D, A, C com foto), sem repetir estilo em stories seguidos. Registrar "estilo": "D" no fila.json.
+- Referencia visual: funcao texto() em ferramentas/gen22-dia-1209.py (story "Daqui a dez anos, onde tu mora?" na versao antiga). Titulo continua com assunto explicito.
