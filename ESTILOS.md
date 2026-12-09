@@ -99,3 +99,6 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 - De preferencia o das 19:30. Os outros 4 seguem a mescla (D, A, C com foto), sem repetir estilo em stories seguidos. Registrar "estilo": "D" no fila.json.
 - Referencia visual: funcao texto() em ferramentas/gen22-dia-1209.py (story "Daqui a dez anos, onde tu mora?" na versao antiga). Titulo continua com assunto explicito.
 - Frase do story preto (pedido do Matheus em 09/12/2026): sempre A FRASE MAIS IMPACTANTE DO DIA, que traga consciencia e um pouco de escassez. A escassez e a do TEMPO (cada mes sem plano e um mes a menos; o tempo nao volta), nunca de vaga, grupo, prazo de oferta ou preco inventados. Sem prometer data, aprovacao ou rendimento, sem numeros inventados, sem lance/sorteio/contemplacao. Os 4 itens aprovados de 10 a 12/12 ficam como estao.
+
+## Proibido: cartas de R$ 50 mil (pedido do Matheus em 09/12/2026)
+- NAO usar carta de R$ 50 mil (nem o exemplo oficial de veiculo R$ 50 mil / 100 meses / R$ 580 / R$ 290) em arte nem legenda. Para veiculo, usar creditos de R$ 100 mil a R$ 300 mil (120 meses) ou pesados ate R$ 800 mil (140 meses).

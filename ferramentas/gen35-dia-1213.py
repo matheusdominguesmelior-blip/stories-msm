@@ -43,7 +43,7 @@ def T(titulo,apoio,tam=124):
 itens=[
  D('veiculos/caminhao-rodovia-07.jpg','50% 60%','Caminhão e<br>ônibus no<br><em>consórcio</em>','Grupos de 140 meses para veículos<br>pesados, com créditos de até R$ 800 mil.',grad='linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.65) 40%,rgba(0,0,0,.6) 58%,rgba(0,0,0,.15) 68%,rgba(0,0,0,.6))'),
  A('imoveis/casa-moderna-sobrado-03.jpg','50% 60%','CRÉDITOS MAIORES','Imóvel de<br>alto valor:<br><em>240 meses</em>','Grupos de 240 meses para créditos de R$ 1 a R$ 2 milhões. Compra planejada, sem juros.'),
- D('veiculos/carro-suv-campo-04.jpg','50% 55%','Carro com<br>meia parcela<br>de <em>R$ 290</em>','Carta de R$ 50 mil em 100 meses.<br>Meia parcela no início do plano;<br>a cheia é de R$ 580.'),
+ D('veiculos/carro-suv-campo-04.jpg','50% 55%','Carro pelo<br>consórcio: até<br><em>R$ 300 mil</em>','Grupo de 120 meses para créditos<br>de R$ 100 mil a R$ 300 mil.<br>Compra à vista, sem juros.'),
  C('imoveis/rural-fazenda-paisagem-13.jpg','50% 55%','IMÓVEL RURAL','Imóvel rural<br>também entra<br>no <em>consórcio</em>','Casa no campo, sítio ou terra:<br>compra planejada, sem juros.',stop=850),
  T('Mês sem plano<br>é mês que<br><em>não volta</em>','O tempo não volta.<br>O plano começa com uma conversa.',124),
 ]
