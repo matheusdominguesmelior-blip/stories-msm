@@ -316,7 +316,7 @@
    "hora": "12:30",
    "arquivo": "fila/2026-12-09/04.jpg",
    "tema": "Pra quem e o teu plano: tu, casal, familia",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "A"
   },
   {
@@ -324,7 +324,7 @@
    "hora": "19:30",
    "arquivo": "fila/2026-12-09/05.jpg",
    "tema": "Daqui a dez anos, onde tu mora",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "C"
   },
   {
