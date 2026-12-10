@@ -349,7 +349,8 @@
    "arquivo": "fila/2026-12-10/01.jpg",
    "tema": "Objecao compro so a vista: da para comprar sem esvaziar a reserva",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18032233232919905"
   },
   {
    "data": "2026-12-10",
@@ -357,7 +358,8 @@
    "arquivo": "fila/2026-12-10/02.jpg",
    "tema": "Meia parcela no inicio do plano: exemplo oficial carta R$ 100 mil de imovel, 180 meses, R$ 341,50 (cheia R$ 683)",
    "estilo": "A",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18135348589616144"
   },
   {
    "data": "2026-12-10",
@@ -365,7 +367,8 @@
    "arquivo": "fila/2026-12-10/03.jpg",
    "tema": "Perfil empresario: frota, maquina ou imovel comercial da empresa",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18106281938450029"
   },
   {
    "data": "2026-12-10",
