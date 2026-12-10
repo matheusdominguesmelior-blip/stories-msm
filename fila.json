@@ -506,6 +506,46 @@
    "tema": "Mes sem plano e mes que nao volta (story preto, frase de impacto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-14/01.jpg",
+   "tema": "Casa maior pra familia que cresceu: planeja a troca de imovel",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-14/02.jpg",
+   "tema": "Casa na praia: da pra planejar com consorcio",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-14/03.jpg",
+   "tema": "Taxa de administracao do consorcio de imovel: 22% no plano todo (grupos de 180 a 220 meses) + 1% de fundo de reserva",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-14/04.jpg",
+   "tema": "Imovel para os filhos se planeja cedo",
+   "estilo": "A",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-14",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-14/05.jpg",
+   "tema": "Outro ano esta acabando, e a tua casa? (story preto, frase de impacto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
