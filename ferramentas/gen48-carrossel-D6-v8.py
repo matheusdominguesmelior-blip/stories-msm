@@ -45,7 +45,7 @@ for k,(f,pos) in enumerate(FOTOS):
 L2.append(f'<div style="left:0;top:0;width:{8*W}px;height:{H}px;background:url({noise});opacity:.22;mix-blend-mode:overlay"></div>')
 for i in range(8):
     x=i*W
-    L2.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.22),rgba(21,24,30,0) 12%,rgba(21,24,30,0) 52%,rgba(21,24,30,.2) 62%,rgba(21,24,30,.42) 76%,rgba(21,24,30,.58) 90%,rgba(21,24,30,.64) 100%)"></div>')
+    L2.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.22),rgba(21,24,30,0) 12%,rgba(21,24,30,0) 52%,rgba(21,24,30,.24) 62%,rgba(21,24,30,.5) 76%,rgba(21,24,30,.68) 90%,rgba(21,24,30,.76) 100%)"></div>')
     html,note=S[i]
     L3.append(f'<img src="{LB}" style="left:{x+96}px;top:90px;width:112px">')
     L3.append(f'<div style="left:{x+W-96-500}px;width:500px;text-align:right;top:132px;font-size:28px;font-weight:600;letter-spacing:.04em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)">@msm.domingues</div>')
