@@ -429,8 +429,9 @@
    "hora": "19:30",
    "arquivo": "fila/2026-12-11/05.jpg",
    "tema": "Qual credito cabe no plano: imovel de R$ 100 mil a R$ 1,5 milhao",
-   "status": "aprovado",
-   "estilo": "A"
+   "status": "publicado",
+   "estilo": "A",
+   "media_id": "18124218973979800"
   },
   {
    "data": "2026-12-12",
