@@ -9,14 +9,14 @@ b=lambda f:f'data:image/{"png" if f.endswith("png") else "jpeg"};base64,'+base64
 LB=b('logo-melior.png')
 BG,RED,EM,SOFT='#15181e','#d5101f','#ff3b47','#d5d8de'
 W,H=1080,1350
-PW=1900
+PW=2160
 FOTOS=[('imoveis/casa-moderna-branca-02.jpg','50% 66%'),('imoveis/casa-moderna-sobrado-03.jpg','50% 62%'),('imoveis/casa-moderna-jardim-06.jpg','50% 40%'),('imoveis/casa-fachada-azul-01.jpg','50% 45%')]
 NS='&nbsp;'
 noise="data:image/svg+xml;base64,"+base64.b64encode(b"<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>").decode()
-def _mask(start=0.45):
+def _mask(start=0.4):
     stops=[]
     for i in range(0,25):
-        t=i/24;al=(1-(3*t*t-2*t*t*t));pos=start+(1-start)*t
+        t=i/24;al=0.3+0.7*(1-(3*t*t-2*t*t*t));pos=start+(1-start)*t
         stops.append(f'rgba(0,0,0,{al:.3f}) {pos*100:.1f}%')
     return 'linear-gradient(to right,#000 0%,#000 '+f'{start*100:.1f}%,'+','.join(stops)+')'
 MASK=_mask()
@@ -45,7 +45,7 @@ for k,(f,pos) in enumerate(FOTOS):
 L2.append(f'<div style="left:0;top:0;width:{8*W}px;height:{H}px;background:url({noise});opacity:.22;mix-blend-mode:overlay"></div>')
 for i in range(8):
     x=i*W
-    L2.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.22),rgba(21,24,30,0) 12%,rgba(21,24,30,0) 52%,rgba(21,24,30,.24) 62%,rgba(21,24,30,.5) 76%,rgba(21,24,30,.68) 90%,rgba(21,24,30,.74) 100%)"></div>')
+    L2.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.22),rgba(21,24,30,0) 12%,rgba(21,24,30,0) 52%,rgba(21,24,30,.16) 62%,rgba(21,24,30,.34) 76%,rgba(21,24,30,.48) 90%,rgba(21,24,30,.54) 100%)"></div>')
     html,note=S[i]
     L3.append(f'<img src="{LB}" style="left:{x+96}px;top:90px;width:112px">')
     L3.append(f'<div style="left:{x+W-96-500}px;width:500px;text-align:right;top:132px;font-size:28px;font-weight:600;letter-spacing:.04em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)">@msm.domingues</div>')
