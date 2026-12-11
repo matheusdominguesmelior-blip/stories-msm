@@ -393,7 +393,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-11/01.jpg",
    "tema": "Terreno tambem entra no consorcio de imovel: comeca pelo terreno, depois a obra",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "18122912572793007",
    "estilo": "D"
   },
   {
@@ -401,7 +402,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-11/02.jpg",
    "tema": "E se for veiculo, nao precisa ser zero km: leves ate 10 anos de uso, caminhoes e onibus ate 15",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "18045433970841978",
    "estilo": "C"
   },
   {
@@ -409,7 +411,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-11/03.jpg",
    "tema": "Parcela vence todo dia 10: organiza o mes",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "18152680813569701",
    "estilo": "A"
   },
   {
