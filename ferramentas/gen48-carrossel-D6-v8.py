@@ -13,6 +13,13 @@ PW=1662
 FOTOS=[('imoveis/casa-moderna-branca-02.jpg','50% 66%'),('imoveis/casa-moderna-sobrado-03.jpg','50% 62%'),('imoveis/casa-moderna-jardim-06.jpg','50% 40%'),('imoveis/casa-fachada-azul-01.jpg','50% 45%')]
 NS='&nbsp;'
 noise="data:image/svg+xml;base64,"+base64.b64encode(b"<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>").decode()
+def _mask(start=0.52):
+    stops=[]
+    for i in range(0,13):
+        t=i/12;al=(1-(3*t*t-2*t*t*t))**1.8;pos=start+(1-start)*t
+        stops.append(f'rgba(0,0,0,{al:.3f}) {pos*100:.1f}%')
+    return 'linear-gradient(to right,#000 0%,#000 '+f'{start*100:.1f}%,'+','.join(stops)+')'
+MASK=_mask()
 K=lambda t:f'<div class=k>{t}</div><div class=bar></div>'
 def big(t,size,color='#fff'): return f'<div class=big style="font-size:{size}px;color:{color}">{t}</div>'
 H2=lambda t,s=56:f'<div class=h2 style="font-size:{s}px">{t}</div>'
@@ -34,7 +41,7 @@ S=[ # (html da pilha, nota de rodape)
 L1=[];L2=[];L3=[];L4=[]
 for i in range(8): L1.append(f'<div style="left:{i*W}px;top:0;width:{W}px;height:{H}px;background:{BG}"></div>')
 for k,(f,pos) in enumerate(FOTOS):
-    L1.append(f'<div style="left:{2*k*W}px;top:0;width:{PW}px;height:{H}px;background:url({b("fotos/banco/"+f)}) {pos}/cover;-webkit-mask-image:linear-gradient(to right,#000 80%,transparent 100%);mask-image:linear-gradient(to right,#000 80%,transparent 100%)"></div>')
+    L1.append(f'<div style="left:{2*k*W}px;top:0;width:{PW}px;height:{H}px;background:url({b("fotos/banco/"+f)}) {pos}/cover;-webkit-mask-image:{MASK};mask-image:{MASK}"></div>')
 L2.append(f'<div style="left:0;top:0;width:{8*W}px;height:{H}px;background:url({noise});opacity:.22;mix-blend-mode:overlay"></div>')
 for i in range(8):
     x=i*W
