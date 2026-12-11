@@ -10,7 +10,7 @@ LB=b('logo-melior.png')
 NAVY,RED,EM,SOFT='#15181e','#d5101f','#ff3b47','#d5d8de'  # NAVY = chumbo escuro (pedido do Matheus)
 W,H=1080,1350
 PW=1662   # largura da foto: 65% (1080) na tela A e 35% (582) na tela B
-FOTOS=[('comercial/predio-comercial-vidro-05.jpg','50% 62%'),('comercial/predio-comercial-fachada-moderna-04.jpg','50% 45%'),('comercial/predio-comercial-torre-03.jpg','50% 55%'),('comercial/predio-comercial-ceu-azul-01.jpg','50% 100%')]
+FOTOS=[('imoveis/casa-moderna-branca-02.jpg','50% 66%'),('imoveis/casa-moderna-sobrado-03.jpg','50% 62%'),('imoveis/casa-moderna-jardim-06.jpg','50% 40%'),('imoveis/casa-fachada-azul-01.jpg','50% 45%')]
 T=[
 ('IMÓVEL EM 2027','Imóvel em 2027: o que tu precisa saber <em>antes</em>','Arrasta pro lado e vê os números.',''),
 ('SELIC','Selic parada em <em>13,75%</em>','Em 9/12 o Copom manteve a taxa pela segunda vez seguida e não disse quando os cortes voltam.','Fonte: Agência Brasil, 09/12/2026'),
