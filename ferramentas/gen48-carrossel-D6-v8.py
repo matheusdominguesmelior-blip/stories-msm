@@ -13,10 +13,10 @@ PW=1662
 FOTOS=[('imoveis/casa-moderna-branca-02.jpg','50% 66%'),('imoveis/casa-moderna-sobrado-03.jpg','50% 62%'),('imoveis/casa-moderna-jardim-06.jpg','50% 40%'),('imoveis/casa-fachada-azul-01.jpg','50% 45%')]
 NS='&nbsp;'
 noise="data:image/svg+xml;base64,"+base64.b64encode(b"<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>").decode()
-def _mask(start=0.84):
+def _mask(start=0.46):
     stops=[]
-    for i in range(0,13):
-        t=i/12;al=(1-(3*t*t-2*t*t*t))**0.9;pos=start+(1-start)*t
+    for i in range(0,25):
+        t=i/24;al=(1-(6*t**5-15*t**4+10*t**3))**1.15;pos=start+(1-start)*t
         stops.append(f'rgba(0,0,0,{al:.3f}) {pos*100:.1f}%')
     return 'linear-gradient(to right,#000 0%,#000 '+f'{start*100:.1f}%,'+','.join(stops)+')'
 MASK=_mask()
