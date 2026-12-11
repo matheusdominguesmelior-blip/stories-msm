@@ -13,7 +13,7 @@ PW=1662
 FOTOS=[('imoveis/casa-moderna-branca-02.jpg','50% 66%'),('imoveis/casa-moderna-sobrado-03.jpg','50% 62%'),('imoveis/casa-moderna-jardim-06.jpg','50% 40%'),('imoveis/casa-fachada-azul-01.jpg','50% 45%')]
 NS='&nbsp;'
 noise="data:image/svg+xml;base64,"+base64.b64encode(b"<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(#n)'/></svg>").decode()
-def _mask(start=0.66):
+def _mask(start=0.78):
     stops=[]
     for i in range(0,13):
         t=i/12;al=(1-(3*t*t-2*t*t*t))**0.9;pos=start+(1-start)*t
@@ -45,7 +45,7 @@ for k,(f,pos) in enumerate(FOTOS):
 L2.append(f'<div style="left:0;top:0;width:{8*W}px;height:{H}px;background:url({noise});opacity:.22;mix-blend-mode:overlay"></div>')
 for i in range(8):
     x=i*W
-    L2.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.5),rgba(21,24,30,.18) 9%,rgba(21,24,30,0) 17%,rgba(21,24,30,0) 44%,rgba(21,24,30,.38) 54%,rgba(21,24,30,.74) 66%,{BG} 86%)"></div>')
+    L2.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.32),rgba(21,24,30,.1) 8%,rgba(21,24,30,0) 15%,rgba(21,24,30,0) 50%,rgba(21,24,30,.28) 60%,rgba(21,24,30,.6) 72%,rgba(21,24,30,.86) 84%,{BG} 96%)"></div>')
     html,note=S[i]
     L3.append(f'<img src="{LB}" style="left:{x+96}px;top:90px;width:112px">')
     L3.append(f'<div style="left:{x+W-96-500}px;width:500px;text-align:right;top:132px;font-size:28px;font-weight:600;letter-spacing:.04em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)">@msm.domingues</div>')
@@ -58,9 +58,9 @@ L3.append(f'<div style="left:96px;top:1236px;width:{8*W-192}px;height:3px;backgr
 L3.append(f'<div style="left:{7*W+96}px;top:1075px;width:888px;height:110px;background:{RED};border-radius:24px;display:flex;align-items:center;justify-content:center;gap:24px;font-size:30px;color:#fff">WhatsApp<b style="font-size:42px">(53) 99945-8225</b></div>')
 css=f'''*{{margin:0;box-sizing:border-box}}body{{width:{8*W}px;height:{H}px;position:relative;overflow:hidden;background:{BG};font-family:Inter,sans-serif;color:#fff}}div,img{{position:absolute}}
 .stack div{{position:static}}.k{{font-size:24px;letter-spacing:.3em;font-weight:700;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.85);margin-bottom:18px}}.bar{{width:120px;height:10px;background:{RED};margin-bottom:22px}}
-.big{{font-weight:900;line-height:.95;letter-spacing:-6px;text-shadow:0 4px 24px rgba(0,0,0,.45);margin-bottom:14px}}
-.h2{{font-weight:800;line-height:1.1;letter-spacing:-1.5px;text-shadow:0 3px 18px rgba(0,0,0,.5)}}.h2 em{{font-style:normal;color:{EM}}}
-.p{{margin-top:22px;font-size:36px;line-height:1.38;color:{SOFT};font-weight:500}}
+.big{{font-weight:900;line-height:.95;letter-spacing:-6px;text-shadow:0 3px 8px rgba(0,0,0,.55),0 6px 30px rgba(0,0,0,.6);margin-bottom:14px}}
+.h2{{font-weight:800;line-height:1.1;letter-spacing:-1.5px;text-shadow:0 2px 8px rgba(0,0,0,.6),0 4px 22px rgba(0,0,0,.55)}}.h2 em{{font-style:normal;color:{EM}}}
+.p{{margin-top:22px;font-size:36px;line-height:1.38;color:#eceef2;font-weight:500;text-shadow:0 2px 8px rgba(0,0,0,.7),0 3px 18px rgba(0,0,0,.5)}}
 .row{{margin-top:26px}}.lbl{{font-size:28px;font-weight:600;color:{SOFT};margin-bottom:10px}}.barv{{height:78px;border-radius:14px;display:flex;align-items:center;padding:0 26px;font-size:44px;font-weight:900;letter-spacing:-1px}}
 .cols{{display:flex;gap:48px;margin-top:20px}}.cols>div{{width:420px}}.cl{{font-size:28px;line-height:1.3;color:{SOFT};font-weight:500}}'''
 html=f'<html><meta charset="utf-8"><style>{css}</style><body>{"".join(L1+L2+L3)}</body></html>'
