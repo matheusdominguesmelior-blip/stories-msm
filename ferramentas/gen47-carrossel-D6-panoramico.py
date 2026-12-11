@@ -7,7 +7,7 @@ d=os.path.dirname(os.path.abspath(__file__))+'/'
 out=d+'../fila/avulsos/carrossel-2027';os.makedirs(out,exist_ok=True)
 b=lambda f:f'data:image/{"png" if f.endswith("png") else "jpeg"};base64,'+base64.b64encode(open(d+f,'rb').read()).decode()
 LB=b('logo-melior.png')
-NAVY,RED,EM,SOFT='#0a1f4d','#d5101f','#ff3b47','#c9d3ee'
+NAVY,RED,EM,SOFT='#15181e','#d5101f','#ff3b47','#d5d8de'  # NAVY = chumbo escuro (pedido do Matheus)
 W,H=1080,1350
 PW=1662   # largura da foto: 65% (1080) na tela A e 35% (582) na tela B
 FOTOS=[('comercial/predio-comercial-vidro-05.jpg','50% 62%'),('comercial/predio-comercial-fachada-moderna-04.jpg','50% 45%'),('comercial/predio-comercial-torre-03.jpg','50% 55%'),('comercial/predio-comercial-ceu-azul-01.jpg','50% 100%')]
@@ -30,7 +30,7 @@ for k,(f,pos) in enumerate(FOTOS):
 for i in range(8):
     x=i*W
     # degrade longo (floor fade) + escurecimento no topo para logo e @
-    P.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(10,31,77,.7),rgba(10,31,77,.3) 10%,rgba(10,31,77,0) 20%,rgba(10,31,77,0) 38%,rgba(10,31,77,.45) 50%,rgba(10,31,77,.78) 60%,{NAVY} 84%)"></div>')
+    P.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(21,24,30,.7),rgba(21,24,30,.3) 10%,rgba(21,24,30,0) 20%,rgba(21,24,30,0) 38%,rgba(21,24,30,.45) 50%,rgba(21,24,30,.78) 60%,{NAVY} 84%)"></div>')
     t=T[i]
     P.append(f'<img src="{LB}" style="left:{x+96}px;top:90px;width:130px">')
     P.append(f'<div style="left:{x+W-96-500}px;width:500px;text-align:right;top:140px;font-size:30px;font-weight:600;letter-spacing:.04em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)">@msm.domingues</div>')
