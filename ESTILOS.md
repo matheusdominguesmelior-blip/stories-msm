@@ -102,3 +102,8 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 
 ## Proibido: cartas de R$ 50 mil (pedido do Matheus em 09/12/2026)
 - NAO usar carta de R$ 50 mil (nem o exemplo oficial de veiculo R$ 50 mil / 100 meses / R$ 580 / R$ 290) em arte nem legenda. Para veiculo, usar creditos de R$ 100 mil a R$ 300 mil (120 meses) ou pesados ate R$ 800 mil (140 meses).
+
+## Meia parcela: sempre "ate a contemplacao" (decisao do Matheus em 11/12/2026)
+- Em arte e legenda com meia parcela, escrever "meia parcela até a contemplação" (nao mais "no inicio do plano").
+- Substitui, so neste ponto, a regra "nao cite contemplacao". Continuam proibidos: sorteio, lance e prometer data ou contemplacao.
+- Itens ja aprovados nao mudam, a menos que ele peca.
