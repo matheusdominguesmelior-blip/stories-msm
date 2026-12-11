@@ -43,7 +43,7 @@ def T(titulo,apoio,tam=124):
 G1='linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.62) 42%,rgba(0,0,0,.15) 58%,rgba(0,0,0,.15) 68%,rgba(0,0,0,.65))'
 itens=[
  D('imoveis/casa-moderna-branca-02.jpg','50% 80%','Em 2027: trocar<br>de carro ou sair<br>do <em>aluguel?</em>','Vota aí embaixo.',size=100,grad=G1),
- D('veiculos/carro-suv-campo-04.jpg','50% 55%','Consórcio:<br>começa com<br><em>meia parcela</em>','Meia parcela no início do plano,<br>sem taxa de adesão.',grad=G1),
+ D('veiculos/carro-suv-campo-04.jpg','50% 55%','Com consórcio<br>dá pra planejar<br>sem taxa de<br>adesão e com<br><em>meia parcela</em><br>no começo.','',size=96,top=450,grad='linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.55) 50%,rgba(0,0,0,.1) 68%,rgba(0,0,0,.55))'),
  D('imoveis/rural-casa-colina-12.jpg','50% 60%','Imóvel de<br>R$ 100 mil a<br><em>R$ 2 milhões</em>','Crédito no consórcio, urbano ou rural.<br>Sem juros, com taxa de administração.',size=108,grad=G1),
  T('Quer uma<br>simulação de<br><em>consórcio?</em>','Responde SIMULAÇÃO aqui<br>ou chama no WhatsApp.',116),
 ]
