@@ -48,9 +48,9 @@ def D6(foto,pos,titulo,apoio):
 .ap{left:96px;top:1350px;font-size:40px;line-height:1.4;color:#c9d3ee}.cta{background:#d5101f}''',
 f'<img class=ft src="{b("fotos/banco/"+foto)}" style="object-position:{pos}"><div class=g></div><div class=bar></div><h1>{titulo}</h1><div class=ap>{apoio}</div>')
 itens=[
- D6('imoveis/apartamento-predio-moderno-07.jpg','50% 40%','Imóvel pra<br>alugar também<br>cabe no <em>plano</em>','Consórcio de imóvel: compra à vista<br>com a carta de crédito, sem juros.'),
+ D6('imoveis/apartamento-predio-moderno-07.jpg','50% 40%','Já pensou em<br>ter um imóvel<br>pra <em>alugar?</em>','Com o consórcio de imóvel, tu planeja<br>a compra mês a mês, sem juros.'),
  C('veiculos/carro-estrada-terra-05.jpg','50% 100%','VEÍCULOS','Consórcio de<br>veículo: taxa<br>de <em>15%</em> no<br>plano todo','Mais 1% de fundo de reserva,<br>que volta no fim do grupo.<br>Sem juros.',stop=985,ov='rgba(7,11,36,.9),rgba(7,11,36,.78) 50%,rgba(7,11,36,.62) 62%,rgba(7,11,36,.2) 72%,rgba(7,11,36,.75)'),
- D('imoveis/casa-fachada-amarela-05.jpg','50% 60%','Imóvel de<br>R$ 300 mil:<br>meia parcela<br>de <em>R$ 922,50</em>','Grupo de 200 meses.<br>Parcela cheia: R$ 1.845.<br>Meia parcela no início do plano.',top=450,size=100,grad='linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.68) 40%,rgba(0,0,0,.62) 58%,rgba(0,0,0,.2) 70%,rgba(0,0,0,.6))'),
+ D('imoveis/casa-fachada-amarela-05.jpg','50% 60%','Imóvel de<br>R$ 300 mil:<br>meia parcela<br>de <em>R$ 922,50</em>','Grupo de 200 meses.<br>Parcela cheia: R$ 1.845.<br>Meia parcela até a contemplação.',top=450,size=100,grad='linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.68) 40%,rgba(0,0,0,.62) 58%,rgba(0,0,0,.2) 70%,rgba(0,0,0,.6))'),
  A('imoveis/casas-rua-residencial-04.jpg','50% 100%','CARTA DE CRÉDITO','No consórcio,<br>casa ou<br>apartamento tu<br><em>escolhe depois</em>','A carta de crédito de imóvel serve para casa, apartamento ou terreno.'),
  T('Adiar a casa<br>própria não<br>para o <em>tempo</em>','Daqui a um ano, tu vai querer<br>ter começado hoje.',116),
 ]
