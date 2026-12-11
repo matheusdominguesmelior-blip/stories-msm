@@ -10,7 +10,7 @@ LB=b('logo-melior.png')
 NAVY,RED,EM,SOFT='#0a1f4d','#d5101f','#ff3b47','#c9d3ee'
 W,H=1080,1350
 PW=1662   # largura da foto: 65% (1080) na tela A e 35% (582) na tela B
-FOTOS=[('casa-fachada-amarela-05.jpg','50% 35%'),('casa-moderna-sobrado-03.jpg','50% 55%'),('casa-fachada-azul-01.jpg','50% 40%'),('casa-moderna-jardim-06.jpg','50% 50%')]
+FOTOS=[('comercial/predio-comercial-vidro-05.jpg','50% 62%'),('comercial/predio-comercial-fachada-moderna-04.jpg','50% 45%'),('comercial/predio-comercial-torre-03.jpg','50% 55%'),('comercial/predio-comercial-ceu-azul-01.jpg','50% 100%')]
 T=[
 ('IMÓVEL EM 2027','Imóvel em 2027: o que tu precisa saber <em>antes</em>','Arrasta pro lado e vê os números.',''),
 ('SELIC','Selic parada em <em>13,75%</em>','Em 9/12 o Copom manteve a taxa pela segunda vez seguida e não disse quando os cortes voltam.','Fonte: Agência Brasil, 09/12/2026'),
@@ -26,15 +26,15 @@ for i in range(8): P.append(f'<div style="left:{i*W}px;top:0;width:{W}px;height:
 # fotos: comecam na borda esquerda da tela A (65% nela) e terminam 582px dentro da tela B (35%), com a ponta final esfumada
 for k,(f,pos) in enumerate(FOTOS):
     x=2*k*W
-    P.append(f'<div style="left:{x}px;top:0;width:{PW}px;height:{H}px;background:url({b("fotos/banco/imoveis/"+f)}) {pos}/cover;-webkit-mask-image:linear-gradient(to right,#000 80%,transparent 100%);mask-image:linear-gradient(to right,#000 80%,transparent 100%)"></div>')
+    P.append(f'<div style="left:{x}px;top:0;width:{PW}px;height:{H}px;background:url({b("fotos/banco/"+f)}) {pos}/cover;-webkit-mask-image:linear-gradient(to right,#000 80%,transparent 100%);mask-image:linear-gradient(to right,#000 80%,transparent 100%)"></div>')
 for i in range(8):
     x=i*W
     # degrade longo (floor fade) + escurecimento no topo para logo e @
-    P.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(10,31,77,.9),rgba(10,31,77,.55) 12%,rgba(10,31,77,0) 26%,rgba(10,31,77,0) 34%,rgba(10,31,77,.8) 52%,{NAVY} 74%)"></div>')
+    P.append(f'<div style="left:{x}px;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(10,31,77,.7),rgba(10,31,77,.3) 10%,rgba(10,31,77,0) 20%,rgba(10,31,77,0) 38%,rgba(10,31,77,.45) 50%,rgba(10,31,77,.78) 60%,{NAVY} 84%)"></div>')
     t=T[i]
     P.append(f'<img src="{LB}" style="left:{x+96}px;top:90px;width:130px">')
     P.append(f'<div style="left:{x+W-96-500}px;width:500px;text-align:right;top:140px;font-size:30px;font-weight:600;letter-spacing:.04em;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.6)">@msm.domingues</div>')
-    P.append(f'<div style="left:{x+96}px;width:888px;bottom:{H-(1230 if i<7 else 1060)}px"><div style="position:static;font-size:24px;letter-spacing:.3em;font-weight:700;color:{EM};margin-bottom:22px">{t[0]}</div><div style="position:static;width:120px;height:10px;background:{RED};margin-bottom:28px"></div><div class=h>{t[1]}</div><div class=p>{t[2]}</div></div>')
+    P.append(f'<div style="left:{x+96}px;width:888px;bottom:{H-(1230 if i<7 else 1060)}px"><div style="position:static;font-size:24px;letter-spacing:.3em;font-weight:700;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.85);margin-bottom:22px">{t[0]}</div><div style="position:static;width:120px;height:10px;background:{RED};margin-bottom:28px"></div><div class=h>{t[1]}</div><div class=p>{t[2]}</div></div>')
     if t[3]: P.append(f'<div style="left:{x+96}px;top:1290px;width:700px;font-size:22px;color:{SOFT};opacity:.9">{t[3]}</div>')
     P.append(f'<div style="left:{x+W-96-200}px;width:200px;text-align:right;top:1288px;font-size:26px;font-weight:700;color:#fff">{i+1:02d}/08{"  →" if i<7 else ""}</div>')
 P.append(f'<div style="left:{7*W+96}px;top:1100px;width:888px;height:110px;background:{RED};border-radius:24px;display:flex;align-items:center;justify-content:center;gap:24px;font-size:30px;color:#fff">WhatsApp<b style="font-size:42px">(53) 99945-8225</b></div>')
