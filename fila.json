@@ -551,6 +551,46 @@
    "tema": "Outro ano esta acabando, e a tua casa? (story preto, frase de impacto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-15/01.jpg",
+   "tema": "Imovel para alugar tambem se planeja com consorcio",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-15/02.jpg",
+   "tema": "Taxa de administracao do consorcio de veiculo: 15% no plano todo + 1% de fundo de reserva",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-15/03.jpg",
+   "tema": "Imovel de R$ 300 mil: meia parcela de R$ 922,50 no inicio, 200 meses (cheia R$ 1.845)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-15/04.jpg",
+   "tema": "Carta de credito de imovel: casa, apartamento ou terreno se escolhe depois",
+   "estilo": "A",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-15/05.jpg",
+   "tema": "Adiar a casa propria nao para o tempo (story preto, frase de impacto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
