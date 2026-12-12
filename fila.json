@@ -456,7 +456,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-12/03.jpg",
    "tema": "Carro com meia parcela de R$ 483,33: carta R$ 100 mil, 120 meses (cheia R$ 966,67)",
-   "status": "publicado", "media_id": "18032341235921881",
+   "status": "publicado",
+   "media_id": "18032341235921881",
    "estilo": "D"
   },
   {
@@ -464,7 +465,8 @@
    "hora": "12:30",
    "arquivo": "fila/2026-12-12/04.jpg",
    "tema": "No consorcio, o fundo de reserva volta pra ti no fim do grupo",
-   "status": "publicado", "media_id": "18386565565235614",
+   "status": "publicado",
+   "media_id": "18386565565235614",
    "estilo": "A"
   },
   {
@@ -594,6 +596,46 @@
    "tema": "Adiar a casa propria nao para o tempo (story preto, frase de impacto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-16/01.jpg",
+   "tema": "Sala ou loja propria tambem entra no consorcio de imovel",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-16/02.jpg",
+   "tema": "Vai casar? coloca a casa no plano com consorcio de imovel",
+   "estilo": "A",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-16/03.jpg",
+   "tema": "Carro de R$ 150 mil: meia parcela de R$ 725 ate a contemplacao, 120 meses (cheia R$ 1.450)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-16/04.jpg",
+   "tema": "Aposentadoria com casa propria se planeja antes",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-16/05.jpg",
+   "tema": "O aluguel deste mes nao volta (story preto, frase de impacto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
