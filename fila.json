@@ -438,7 +438,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-12/01.jpg",
    "tema": "Moto tambem entra no consorcio",
-   "status": "aprovado",
+   "status": "publicado",
+   "media_id": "18118180856273632",
    "estilo": "D"
   },
   {
@@ -446,7 +447,8 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-12/02.jpg",
    "tema": "Trator e colheitadeira no consorcio: maquinas agricolas",
-   "status": "aprovado",
+   "status": "falhou",
+   "erro": "Error calling tool 'execute_action': Instagram write action failed for account 17841426399257741: The requested resource does not exist: Das Medium mit der ID 18.132.468.883.879.976 kann nicht gefunden werden.",
    "estilo": "C"
   },
   {
