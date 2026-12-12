@@ -603,7 +603,7 @@
    "arquivo": "fila/2026-12-16/01.jpg",
    "tema": "Sala ou loja propria tambem entra no consorcio de imovel",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-16",
@@ -611,7 +611,7 @@
    "arquivo": "fila/2026-12-16/02.jpg",
    "tema": "Vai casar? coloca a casa no plano com consorcio de imovel",
    "estilo": "A",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-16",
@@ -619,7 +619,7 @@
    "arquivo": "fila/2026-12-16/03.jpg",
    "tema": "Carro de R$ 150 mil: meia parcela de R$ 725 ate a contemplacao, 120 meses (cheia R$ 1.450)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-16",
@@ -627,7 +627,7 @@
    "arquivo": "fila/2026-12-16/04.jpg",
    "tema": "Aposentadoria com casa propria se planeja antes",
    "estilo": "C",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-16",
@@ -635,7 +635,7 @@
    "arquivo": "fila/2026-12-16/05.jpg",
    "tema": "O aluguel deste mes nao volta (story preto, frase de impacto)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   }
  ]
 }
