@@ -456,7 +456,7 @@
    "hora": "06:30",
    "arquivo": "fila/2026-12-12/03.jpg",
    "tema": "Carro com meia parcela de R$ 483,33: carta R$ 100 mil, 120 meses (cheia R$ 966,67)",
-   "status": "aprovado",
+   "status": "publicado", "media_id": "18032341235921881",
    "estilo": "D"
   },
   {
@@ -464,7 +464,7 @@
    "hora": "12:30",
    "arquivo": "fila/2026-12-12/04.jpg",
    "tema": "No consorcio, o fundo de reserva volta pra ti no fim do grupo",
-   "status": "aprovado",
+   "status": "publicado", "media_id": "18386565565235614",
    "estilo": "A"
   },
   {
