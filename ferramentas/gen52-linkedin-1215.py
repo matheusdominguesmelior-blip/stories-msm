@@ -17,7 +17,7 @@ h1{{left:96px;top:310px;width:1008px;font-weight:900;font-size:78px;letter-spaci
 <img class=ph src="{b('fotos/banco/imoveis/apartamento-predios-ceu-08.jpg')}"><div class=g></div>
 <img class=logo src="{b('logo-melior.png')}"><div class=at>@msm.domingues</div>
 <div class=bar></div><h1>Aluguel em Porto Alegre:<br><em>+9,51%</em> em 12 meses</h1>
-<div class=s>No mesmo período, o IPCA foi de 4,63%.<br>Em Pelotas, o índice mostrou queda de 2,61%.<br>Cada cidade pede a sua conta.</div>
+<div class=s>No mesmo período, o IPCA foi de 4,63%.<br>Em Pelotas, o índice mostrou queda de 2,61%.<br><em>Já pensou em planejar o seu imóvel?</em></div>
 <div class=f>Aluguel residencial: índice FipeZAP, 12 meses até outubro de 2026.<br>IPCA: IBGE, 12 meses até outubro de 2026.</div>
 <div class=cta>WhatsApp<b>(53) 99945-8225</b></div></body></html>'''
 os.makedirs(d+'../fila/2026-12-15/linkedin',exist_ok=True)
