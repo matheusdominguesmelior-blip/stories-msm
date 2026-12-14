@@ -50,7 +50,7 @@ f'<img class=ft src="{b("fotos/banco/"+foto)}" style="object-position:{pos}"><di
 itens=[
  D('veiculos/carro-suv-campo-04.jpg','70% 100%','Primeiro<br>carro: planeja<br>a compra<br>sem <em>juros</em>','Com o consórcio de veículo,<br>tu paga por mês e compra<br>à vista com a carta.'),
  C('imoveis/casa-moderna-sobrado-03.jpg','50% 100%','FIM DE ANO','Natal na tua<br>casa própria<br>começa com<br>um <em>plano</em>','O consórcio de imóvel é uma compra<br>planejada, mês a mês, sem juros.',stop=985,ov='rgba(7,11,36,.9),rgba(7,11,36,.8) 50%,rgba(7,11,36,.62) 62%,rgba(7,11,36,.2) 74%,rgba(7,11,36,.75)'),
- D6('imoveis/casa-fachada-azul-01.jpg','50% 50%','Imóvel de<br>R$ 200 mil:<br>meia parcela<br>de <em>R$ 559,09</em>','Até a contemplação. Grupo de 220 meses.<br>Parcela cheia: R$ 1.118,18.').replace('top:925px','top:825px').replace('h1{top:970px;font-weight:900;font-size:104px','h1{top:865px;font-weight:900;font-size:96px').replace('top:1350px','top:1320px'),
+ D6('imoveis/casa-fachada-azul-01.jpg','50% 50%','Imóvel de<br>R$ 200 mil:<br>meia parcela<br>de <em>R$ 615</em>','Até a contemplação. Grupo de 200 meses.<br>Parcela cheia: R$ 1.230.').replace('top:925px','top:825px').replace('h1{top:970px;font-weight:900;font-size:104px','h1{top:865px;font-weight:900;font-size:96px').replace('top:1350px','top:1320px'),
  A('imoveis/rural-fazenda-paisagem-13.jpg','50% 100%','COMPRA DE IMÓVEL','Imóvel com carta:<br>tu negocia como<br><em>quem paga à vista</em>','Quem vende recebe à vista. Pra ti, é uma compra planejada, sem juros.').replace('font-size:92px','font-size:82px'),
  T('Esperar sobrar<br>dinheiro pra ter<br>casa custa <em>tempo</em>','E tempo não volta.<br>Cada mês sem plano é um mês a menos.',108),
 ]
