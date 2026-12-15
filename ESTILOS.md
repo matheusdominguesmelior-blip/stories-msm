@@ -107,3 +107,7 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 - Em arte e legenda com meia parcela, escrever "meia parcela até a contemplação" (nao mais "no inicio do plano").
 - Substitui, so neste ponto, a regra "nao cite contemplacao". Continuam proibidos: sorteio, lance e prometer data ou contemplacao.
 - Itens ja aprovados nao mudam, a menos que ele peca.
+
+## Decisao do Matheus em 15/12/2026 (regra de "investimento")
+- Matheus autorizou usar a ideia de INVESTIMENTO / construir patrimonio nas artes (ex.: "Invista no seu patrimonio").
+- Continua proibido: prometer rendimento, percentual de retorno, contemplacao ou prazo; dizer que o consorcio "rende" com numeros.
