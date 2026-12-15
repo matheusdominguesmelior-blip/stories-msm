@@ -484,7 +484,8 @@
    "arquivo": "fila/2026-12-13/01.jpg",
    "tema": "Caminhao e onibus no consorcio: grupos de 140 meses, creditos ate R$ 800 mil",
    "estilo": "D",
-   "status": "publicado", "media_id": "17980004247160494"
+   "status": "publicado",
+   "media_id": "17980004247160494"
   },
   {
    "data": "2026-12-13",
@@ -492,7 +493,8 @@
    "arquivo": "fila/2026-12-13/02.jpg",
    "tema": "Imovel de alto valor: grupos de 240 meses para creditos de R$ 1 a R$ 2 milhoes",
    "estilo": "A",
-   "status": "publicado", "media_id": "17901026310685802"
+   "status": "publicado",
+   "media_id": "17901026310685802"
   },
   {
    "data": "2026-12-13",
@@ -500,7 +502,8 @@
    "arquivo": "fila/2026-12-13/03.jpg",
    "tema": "Carro pelo consorcio: grupo de 120 meses, creditos de R$ 100 mil a R$ 300 mil, compra a vista sem juros",
    "estilo": "D",
-   "status": "publicado", "media_id": "18107544935532773"
+   "status": "publicado",
+   "media_id": "18107544935532773"
   },
   {
    "data": "2026-12-13",
@@ -728,6 +731,46 @@
    "tema": "Daqui a um ano tu vai querer ter comecado o plano da casa propria (story preto, frase de impacto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-19/01.jpg",
+   "tema": "Reforma tambem entra no consorcio de imovel: planeja a obra mes a mes, sem juros",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-19/02.jpg",
+   "tema": "Junte ate 8 cartas e compre um imovel maior: juncao de cartas no consorcio de imovel",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-19/03.jpg",
+   "tema": "Objecao juros altos: consorcio de imovel nao tem juros, tem taxa de administracao (22% no plano todo)",
+   "estilo": "A",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-19/04.jpg",
+   "tema": "Carro de R$ 200 mil: meia parcela de R$ 966,67 ate a contemplacao, 120 meses (cheia R$ 1.933,33)",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-19",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-19/05.jpg",
+   "tema": "O melhor dia para planejar a casa propria foi ontem, o segundo e hoje (story preto, frase de impacto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
