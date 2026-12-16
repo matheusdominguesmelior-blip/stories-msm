@@ -31,3 +31,13 @@ Fontes: https://www.nngroup.com/articles/text-over-images/ e https://smashingmag
 - Titulo de 2 linhas dentro da margem de 96px (a 3a linha bateu no texto de apoio).
 - Modelo: ferramentas/gen37-D6-foto-degrade-longo.py (mede o contraste ao gerar). Adotado pelo Matheus em 09/12/2026 (ver ESTILOS.md).
 Nao verificado: valores exatos de opacidade (as fontes nao dao; os meus vieram de teste) e se a Meta corta/escurece algo no story.
+
+## Estudo de 16/12/2026: composicao com foto (onde pôr o assunto e o texto)
+Fontes: https://www.adobe.com/creativecloud/photography/discover/photo-composition e https://www.shutterstock.com/blog/composition-photography-tips
+- Assunto da foto num ponto de terco (grade 3x3), nao no centro: no D7 o carro fica no terco direito e o titulo ocupa o lado e a base vazios.
+- Equilibrio nao e simetria: o assunto de um lado e equilibrado pelo espaco vazio do outro. Esse vazio (escuro) e onde entram logo e @.
+- Um unico ponto focal por foto; escolher foto com bordas escuras e sem outro elemento claro competindo.
+- Linha-guia (estrada, cerca, calcada) que leve o olho do assunto ate o titulo; checar com a grade (`--guia` no gen54).
+- Escolher/recortar a foto pensando no texto: espaco vazio tem de existir ANTES de pôr o titulo. Se o assunto for pequeno, ampliar o recorte (no gen54: largura 1380px, espelhada e deslocada).
+- Modelo: ferramentas/gen54-D7-composicao-tercos.py (contraste medido: @ 7,3:1, titulo 12,1:1, apoio 10,6:1). Espelhar foto so se nao houver texto, placa ou logo legivel nela.
+Nao verificado: as fontes sao de fotografia, nao de stories; a regra dos tercos vale como guia, nao testei se muda alcance. A Adobe nao deu medidas de area segura de Stories (as nossas, y=250 a 1670, seguem as do ESTILOS.md). As paginas vieram de copia em cache (datas de 02 a 14/12).
