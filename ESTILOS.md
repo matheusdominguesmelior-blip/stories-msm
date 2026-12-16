@@ -125,3 +125,22 @@ Imóveis:
 Regras: taxa total 23% no imóvel (22% + 1%) e 16% no veículo (15% + 1%); parcela cheia = crédito × (1 + taxa) ÷ prazo; meia parcela = metade. Exemplo conferido: imóvel R$ 500 mil em 220 meses = R$ 2.795,45 (meia R$ 1.397,73).
 Substitui o resumo antigo ("imóvel 180, 200 e 220 meses de R$ 100 mil a R$ 1,5 mi"; "veículo 100 meses até R$ 50 mil, 140 meses para pesados até R$ 800 mil"). Continua proibido usar carta de R$ 50 mil em arte (regra de 09/12).
 Pontos a confirmar com o Matheus: a faixa de R$ 400 a 500 mil de imóvel não aparece na tabela; valores exatamente nas divisas (R$ 200 mil de imóvel, R$ 100 mil e R$ 400 mil de veículo) pertencem a duas faixas. Até ele responder, evitar créditos de R$ 400 a 500 mil de imóvel e usar valores dentro da faixa (não na divisa) nos exemplos novos.
+
+## Novidades HS (enviadas pelo Matheus em 16/12/2026): agrícola e pesados, náutico e placas solares
+Agrícola e pesados (cartas de veículo):
+- Bens: trator, colheitadeira, máquina gafanhoto, escavadeira, retro.
+- A própria máquina fica alienada (garantia), por carta de veículo com indexador INPC ou IPCA.
+- Válido para máquinas de até 5 anos de uso.
+Náutico (cartas de veículo):
+- Bens: lanchas, jet ski, barcos.
+- O próprio bem fica alienado, por carta de veículo com indexador INPC ou IPCA.
+- Válido para bens de até 5 anos de uso.
+Placas solares:
+- Alienação feita por carta de veículo com indexador INPC ou IPCA.
+- As placas NÃO ficam alienadas: fica alienado o veículo deixado como garantia, que deve ter até 10 anos de uso e cobrir o valor do projeto.
+Regras ao usar em arte e legenda:
+- Nestas linhas o indexador é INPC ou IPCA. NÃO escrever "reajuste fixo de 5%" para elas (o 5% fixo vale para os demais planos). Na dúvida, não citar reajuste.
+- Escrever "até 5 anos de uso" para máquinas e náutico (não confundir com os 10 anos dos veículos leves). Placas solares: o veículo de garantia tem até 10 anos de uso.
+- Placas solares é assunto novo e bom tema: "Placas solares também entram no consórcio" (sem prometer economia de conta nem retorno).
+- Prazos e taxas dessas linhas não foram informados: não inventar parcela, prazo nem taxa. Usar a tabela de prazos de veículos só se o Matheus confirmar que vale para elas.
+- Os stories antigos sobre trator, colheitadeira, lancha e linha amarela (05 e 12/12 e 18/12) não citaram a regra de idade nem o indexador; itens aprovados ficam como estão.
