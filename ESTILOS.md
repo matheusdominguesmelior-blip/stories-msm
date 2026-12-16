@@ -111,3 +111,17 @@ Pendente de confirmar com o Matheus: a tela 8 trata de reajuste da carta e da pa
 ## Decisao do Matheus em 15/12/2026 (regra de "investimento")
 - Matheus autorizou usar a ideia de INVESTIMENTO / construir patrimonio nas artes (ex.: "Invista no seu patrimonio").
 - Continua proibido: prometer rendimento, percentual de retorno, contemplacao ou prazo; dizer que o consorcio "rende" com numeros.
+
+## Tabela de prazos por faixa de crédito (ditada pelo Matheus em 16/12/2026; vale para todo cálculo e texto)
+Veículos:
+- R$ 50 a 100 mil: 100 parcelas
+- R$ 100 a 400 mil: 120 parcelas
+- R$ 400 a 800 mil: 140 parcelas
+Imóveis:
+- R$ 100 a 200 mil: 180 parcelas
+- R$ 200 a 400 mil: 200 parcelas
+- R$ 500 mil a 1 milhão: 220 parcelas
+- R$ 1 milhão a 2 milhões: 240 parcelas
+Regras: taxa total 23% no imóvel (22% + 1%) e 16% no veículo (15% + 1%); parcela cheia = crédito × (1 + taxa) ÷ prazo; meia parcela = metade. Exemplo conferido: imóvel R$ 500 mil em 220 meses = R$ 2.795,45 (meia R$ 1.397,73).
+Substitui o resumo antigo ("imóvel 180, 200 e 220 meses de R$ 100 mil a R$ 1,5 mi"; "veículo 100 meses até R$ 50 mil, 140 meses para pesados até R$ 800 mil"). Continua proibido usar carta de R$ 50 mil em arte (regra de 09/12).
+Pontos a confirmar com o Matheus: a faixa de R$ 400 a 500 mil de imóvel não aparece na tabela; valores exatamente nas divisas (R$ 200 mil de imóvel, R$ 100 mil e R$ 400 mil de veículo) pertencem a duas faixas. Até ele responder, evitar créditos de R$ 400 a 500 mil de imóvel e usar valores dentro da faixa (não na divisa) nos exemplos novos.
