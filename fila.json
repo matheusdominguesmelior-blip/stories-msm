@@ -776,6 +776,46 @@
    "tema": "O melhor dia para planejar a casa propria foi ontem, o segundo e hoje (story preto, frase de impacto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-20/01.jpg",
+   "tema": "Junte ate 5 cartas e compre um veiculo maior: juncao de cartas no consorcio de veiculo",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-20/02.jpg",
+   "tema": "No consorcio de veiculo, tu escolhe o modelo depois: carta de credito compra a vista, sem juros",
+   "estilo": "A",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-20/03.jpg",
+   "tema": "Imovel de R$ 500 mil: meia parcela de R$ 1.537,50 ate a contemplacao, 200 meses (cheia R$ 3.075)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-20/04.jpg",
+   "tema": "Patrimonio se forma em etapas, uma carta de cada vez: planeja o primeiro imovel agora e o proximo depois",
+   "estilo": "C",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-20",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-20/05.jpg",
+   "tema": "Um ano sem plano da casa propria e um ano a menos (story preto, frase de impacto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
