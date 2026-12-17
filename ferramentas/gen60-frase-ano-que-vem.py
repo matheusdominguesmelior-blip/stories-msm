@@ -14,13 +14,13 @@ div,img{{position:absolute}}.ph{{left:0;top:0;width:{W}px;height:{H}px;object-fi
 .g{{left:0;top:0;width:{W}px;height:{H}px;background:linear-gradient(rgba(5,6,11,.88),rgba(5,6,11,.8) 45%,rgba(5,6,11,.9))}}
 .logo{{width:150px;left:96px;top:{250 if s else 80}px}}.at{{right:96px;top:{305 if s else 135}px;font-size:32px;font-weight:700;letter-spacing:.05em;text-transform:none;font-stretch:100%}}
 .t{{left:70px;width:{W-140}px;text-align:center;line-height:1.08}}
-.q{{font-size:{74*k}px;letter-spacing:.01em}}.q b{{color:#E8C547;font-weight:900}}
-.p{{font-size:{128*k}px;line-height:1.02;letter-spacing:-.01em}}.p em{{font-style:normal;color:#E8C547}}
+.q{{font-size:{62*k}px;letter-spacing:.01em}}.q b{{color:#E8C547;font-weight:900}}
+.p{{font-size:{112*k}px;line-height:1.02;letter-spacing:-.01em}}.p em{{font-style:normal;color:#E8C547}}
 .w{{left:0;width:{W}px;text-align:center;font-size:36px;font-weight:700;letter-spacing:.04em;text-transform:none;font-stretch:100%}}.w b{{color:#E8C547;font-size:44px;margin-left:16px}}</style><body>
 <img class=ph src="{b(FOTO)}"><div class=g></div>
 <img class=logo src="{b('logo-melior.png')}"><div class=at>@msm.domingues</div>
-<div class="t q" style="top:{int(430*k) if s else 230}px"><b>Janeiro:</b> “esse ano eu começo.”<br><b>Dezembro:</b> “ano que vem eu começo.”</div>
-<div class="t p" style="top:{int(900*k) if s else 520}px">A tua <em>casa própria</em><br>não sai do<br>“ano que vem.”</div>
+<div class="t q" style="top:{int(500*k) if s else 270}px"><b>Março:</b> “depois da Páscoa”.<br><b>Dezembro:</b> “depois do Natal”.</div>
+<div class="t p" style="top:{int(760*k) if s else 430}px">O teu plano da<br><em>casa própria</em> tem<br>mais feriado<br>que começo.</div>
 <div class=w style="top:{1600 if s else 1210}px">WhatsApp<b>(53) 99945-8225</b></div></body></html>'''
 with sync_playwright() as p:
     br=p.chromium.launch()
