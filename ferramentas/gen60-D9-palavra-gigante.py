@@ -5,10 +5,16 @@ import base64,io,os,sys
 from playwright.sync_api import sync_playwright
 from PIL import Image
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-OUT=sys.argv[1] if len(sys.argv)>1 else 'Modelo D9.png'
+# uso: python3 gen60-D9-palavra-gigante.py [saida.png] [PALAVRA] [KICKER] [apoio com <em>destaque</em>] [foto em fotos/]
+A=sys.argv+[None]*6
+OUT=A[1] or 'Modelo D9.png'
+PALAVRA=A[2] or 'IMÓVEL'
+KICKER=A[3] or 'CONSÓRCIO DE'
+APOIO=A[4] or 'Começa com um <em>plano</em>, no teu ritmo.'
+FOTOARQ=A[5] or 'fotos/banco/imoveis/apartamento-predio-moderno-07.jpg'
 b=lambda f:f'data:image/{"png" if f.endswith("png") else "jpeg"};base64,'+base64.b64encode(open(f,'rb').read()).decode()
 L=b('logo-melior.png')
-FOTO=b('fotos/banco/imoveis/apartamento-predio-moderno-07.jpg')
+FOTO=b(FOTOARQ)
 CSS='''*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:#0a1f4d;color:#fff;font-family:Inter,sans-serif}
 div,img,h1,p,span{position:absolute}em{font-style:normal;color:#ff3b47}
 .ph{left:-200px;top:0;width:1480px;height:1920px;object-fit:cover}
@@ -20,7 +26,7 @@ div,img,h1,p,span{position:absolute}em{font-style:normal;color:#ff3b47}
 .ap{left:96px;top:1175px;width:888px;font-size:46px;line-height:1.3;color:#c9d3ee}
 .cta{left:96px;width:888px;top:1510px;height:150px;background:#d5101f;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:36px}.cta b{font-size:48px}'''
 def page(txt=True,size=300):
-    t=f'<div class=k>CONSÓRCIO DE</div><div class=rule></div><div id=w style="font-size:{size}px">IMÓVEL</div><p class=ap>Começa com um <em>plano</em>, no teu ritmo.</p><img class=logo src="{L}"><div class=at>@msm.domingues</div>' if txt else ''
+    t=f'<div class=k>{KICKER}</div><div class=rule></div><div id=w style="font-size:{size}px">{PALAVRA}</div><p class=ap>{APOIO}</p><img class=logo src="{L}"><div class=at>@msm.domingues</div>' if txt else ''
     return f'<html><meta charset="utf-8"><style>{CSS}</style><body><img class=ph src="{FOTO}"><div class=g></div>{t}<div class=cta>WhatsApp<b>(53) 99945-8225</b></div></body></html>'
 def lum(c):
     f=lambda v:(v/255/12.92) if v/255<=.03928 else ((v/255+.055)/1.055)**2.4
@@ -30,7 +36,7 @@ with sync_playwright() as p:
     # ajusta o tamanho da palavra para ocupar exatamente a largura das margens (888px)
     pg.set_content(page(True,300));pg.evaluate('document.fonts.ready');pg.wait_for_timeout(300)
     w=pg.evaluate('document.getElementById("w").getBoundingClientRect().width')
-    size=int(300*888/w);print('tamanho da palavra',size,'px (largura medida',round(w),')')
+    size=min(int(300*888/w),330);print('tamanho da palavra',size,'px (largura medida',round(w),')')
     pg.set_content(page(False));pg.wait_for_timeout(300)
     bg=Image.open(io.BytesIO(pg.screenshot())).convert('RGB')
     red=lum((0xff,0x3b,0x47));wh=lum((255,255,255));ap=lum((0xc9,0xd3,0xee))

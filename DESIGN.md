@@ -52,3 +52,4 @@ Fontes: https://www.smashingmagazine.com/2022/10/typographic-hierarchies/ e http
 - Alinhar tudo ao mesmo eixo (margem de 96px) e a uma linha fina vermelha que une kicker e palavra; cuidar do acento (Ó) sem bater na linha.
 - Modelo: ferramentas/gen60-D9-palavra-gigante.py (estrutura nova: palavra no meio, foto escura por igual; @ 9,0:1, palavra 10,7:1, apoio 6,6:1; kicker vermelho 3,1:1, vale como texto grande).
 Nao verificado: as fontes sao de web/impressao, sem medidas para Stories; a razao 5x e escolha minha. Perfis @consorciosincero e @wesley.ajo NAO vistos (navegador embutido indisponivel nesta rotina; Instagram bloqueia WebFetch). Nada deles foi registrado.
+- D9 (Matheus gostou em 17/12): a palavra gigante NAO precisa ser "IMOVEL"; vale qualquer assunto de 1 palavra (VEICULO, PLANO, CARRO...). O gerador aceita palavra, kicker, apoio e foto por argumento e ajusta o tamanho a largura. Palavras longas ficam menores; escolher foto sem placa/texto legivel.
