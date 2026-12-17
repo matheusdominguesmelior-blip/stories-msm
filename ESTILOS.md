@@ -144,3 +144,15 @@ Regras ao usar em arte e legenda:
 - Placas solares é assunto novo e bom tema: "Placas solares também entram no consórcio" (sem prometer economia de conta nem retorno).
 - Prazos e taxas dessas linhas não foram informados: não inventar parcela, prazo nem taxa. Usar a tabela de prazos de veículos só se o Matheus confirmar que vale para elas.
 - Os stories antigos sobre trator, colheitadeira, lancha e linha amarela (05 e 12/12 e 18/12) não citaram a regra de idade nem o indexador; itens aprovados ficam como estão.
+
+## Ciclo de dias: 2 dias só texto, 1 dia com imagem (regra fixa, pedido do Matheus em 17/12/2026)
+- Os dias seguem um ciclo de 3: DOIS dias com os 5 stories SÓ COM TEXTO e UM dia com imagem (mescla D, A e C com foto do banco, como nas regras acima). Âncora: 21/12 = texto (1º), 22/12 = texto (2º), 23/12 = imagem; depois repete (24 e 25 texto, 26 imagem...). Ao escolher o próximo dia livre, olhar o dia anterior no fila.json e continuar o ciclo.
+- Dia só texto (modelo: gen62/gen63 de 21/12, "casa própria", aprovado pelo Matheus):
+  - Fundo PRETO, sem foto, sem barras, formas ou ícones; logo e @msm.domingues em todos.
+  - Os 5 textos formam uma SEQUÊNCIA que se completa (gancho, como funciona, exemplo, uso, fechamento), cada um com título de assunto explícito e uma ideia.
+  - Cada story com DISPOSIÇÃO E TAMANHOS DIFERENTES (alinhamento esquerda, centro ou direita; palavra-chave gigante; número gigante; texto pequeno acima do título; títulos de 114 a 215px). Não repetir o mesmo layout em stories do mesmo dia. Uma palavra ou frase em vermelho (#ff3b47).
+  - WhatsApp (53) 99945-8225 SÓ no último story do dia (o das 19:30, ou o último do dia); nos outros quatro, só logo e @.
+  - Registrar "estilo": "D". Mesmas proibições e regras de conteúdo de sempre (sem lance/sorteio, sem prometer, meia parcela "até a contemplação", etc.).
+- Dia com imagem: segue a mescla e as regras de foto acima (WhatsApp como nos modelos anteriores).
+- O Matheus aprovou os 5 de 21/12 para 06:30; o horário de dias futuros continua o da rotina (3 às 06:30, 1 às 12:30, 1 às 19:30), salvo pedido dele. Aprovação continua explícita dele; o agente não marca "aprovado" sozinho.
+- Substitui, neste ponto, "pelo menos 2 dos 5 stories em D, A e C todo dia" e "story preto em 1 dos 5 todo dia": vale o ciclo.
