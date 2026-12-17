@@ -655,7 +655,8 @@
    "arquivo": "fila/2026-12-16/05.jpg",
    "tema": "O aluguel deste mes nao volta (story preto, frase de impacto)",
    "estilo": "D",
-   "status": "publicado", "media_id": "17945258724402140"
+   "status": "publicado",
+   "media_id": "17945258724402140"
   },
   {
    "data": "2026-12-17",
@@ -663,7 +664,8 @@
    "arquivo": "fila/2026-12-17/01.jpg",
    "tema": "Primeiro carro: planeja a compra sem juros com consorcio de veiculo",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18184543345434241"
   },
   {
    "data": "2026-12-17",
@@ -671,7 +673,8 @@
    "arquivo": "fila/2026-12-17/02.jpg",
    "tema": "Natal na tua casa propria comeca com um plano",
    "estilo": "C",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18119088863335532"
   },
   {
    "data": "2026-12-17",
@@ -679,7 +682,8 @@
    "arquivo": "fila/2026-12-17/03.jpg",
    "tema": "Imovel de R$ 200 mil: meia parcela de R$ 615 ate a contemplacao, 200 meses (cheia R$ 1.230)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18233898349329186"
   },
   {
    "data": "2026-12-17",
