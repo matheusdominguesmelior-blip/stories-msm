@@ -20,7 +20,7 @@ div,img{{position:absolute}}.ph{{left:0;top:0;width:{W}px;height:{H}px;object-fi
 <img class=ph src="{b(FOTO)}"><div class=g></div>
 <img class=logo src="{b('logo-melior.png')}"><div class=at>@msm.domingues</div>
 <div class="t q" style="top:{int(600*k) if s else 290}px">“<b>Depois</b> eu vejo.”<br>“<b>Depois</b> eu faço.”<br>“<b>Depois</b> eu começo.”</div>
-<div class="t p" style="top:{int(990*k) if s else 615}px">A tua <em>vida nova</em><br>ainda mora<br>no <em>“depois”.</em></div>
+<div class="t p" style="top:{int(990*k) if s else 615}px"><em>“Depois”</em> é o jeito<br>educado de dizer<br><em>“nunca”.</em></div>
 <div class=w style="top:{1600 if s else 1210}px">WhatsApp<b>(53) 99945-8225</b></div></body></html>'''
 with sync_playwright() as p:
     br=p.chromium.launch()
