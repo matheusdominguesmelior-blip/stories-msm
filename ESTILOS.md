@@ -156,3 +156,8 @@ Regras ao usar em arte e legenda:
 - Dia com imagem: segue a mescla e as regras de foto acima (WhatsApp como nos modelos anteriores).
 - O Matheus aprovou os 5 de 21/12 para 06:30; o horário de dias futuros continua o da rotina (3 às 06:30, 1 às 12:30, 1 às 19:30), salvo pedido dele. Aprovação continua explícita dele; o agente não marca "aprovado" sozinho.
 - Substitui, neste ponto, "pelo menos 2 dos 5 stories em D, A e C todo dia" e "story preto em 1 dos 5 todo dia": vale o ciclo.
+
+## Dias só texto: preferir CONSCIENTIZAÇÃO (pedido do Matheus em 17/12/2026)
+- O Matheus aprovou o dia 22/12 (conscientização, só texto) e pediu "mais desse tipo". Nos dias só texto, priorizar sequências de conscientização: dinheiro que sobra sem plano, patrimônio como hábito, o tempo que não volta, aluguel x plano, onde tu quer estar daqui a 10 anos, planejar cedo.
+- Evitar sequências de produto (veículo, tabelas de valores) nos dias só texto, a menos que ele peça; no máximo 1 story do dia com exemplo numérico. Veículo ficou de fora em 22/12 por pedido dele.
+- Mesmas regras: escassez só do TEMPO, sem prometer nada, sem números inventados, sem lance/sorteio, sem "o consórcio aumenta", sem apresentação pessoal.

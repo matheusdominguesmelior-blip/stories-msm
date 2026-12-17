@@ -879,7 +879,7 @@
    "arquivo": "fila/2026-12-22/01.jpg",
    "tema": "Conscientizacao 1/5 (so texto): o dinheiro que sobra no fim do mes some sem um plano",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-22",
@@ -887,7 +887,7 @@
    "arquivo": "fila/2026-12-22/02.jpg",
    "tema": "Conscientizacao 2/5 (so texto): patrimonio se forma com habito e nao com sorte, guardar todo mes e o comeco",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-22",
@@ -895,7 +895,7 @@
    "arquivo": "fila/2026-12-22/03.jpg",
    "tema": "Conscientizacao 3/5 (so texto): quem comeca cedo tem mais tempo para o plano caber no mes, o tempo nao volta",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-22",
@@ -903,7 +903,7 @@
    "arquivo": "fila/2026-12-22/04.jpg",
    "tema": "Conscientizacao 4/5 (so texto): aluguel paga a casa de outra pessoa, um plano constroi a tua (consorcio de imovel, compra planejada, sem juros)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-22",
@@ -911,7 +911,7 @@
    "arquivo": "fila/2026-12-22/05.jpg",
    "tema": "Conscientizacao 5/5 (so texto): tu ja decidiu o que quer ter daqui a 10 anos? comeca o plano",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   }
  ]
 }
