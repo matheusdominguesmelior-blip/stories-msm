@@ -877,7 +877,7 @@
    "data": "2026-12-22",
    "hora": "06:30",
    "arquivo": "fila/2026-12-22/01.jpg",
-   "tema": "Sequencia do carro 1/5 (so texto): tem um carro na tua lista? planeja a compra, sem pressa e sem juros",
+   "tema": "Conscientizacao 1/5 (so texto): o dinheiro que sobra no fim do mes some sem um plano",
    "estilo": "D",
    "status": "aguardando_aprovacao"
   },
@@ -885,7 +885,7 @@
    "data": "2026-12-22",
    "hora": "06:30",
    "arquivo": "fila/2026-12-22/02.jpg",
-   "tema": "Sequencia do carro 2/5 (so texto): no consorcio de veiculo todos pagam parcelas mensais e a carta de credito compra o carro a vista",
+   "tema": "Conscientizacao 2/5 (so texto): patrimonio se forma com habito e nao com sorte, guardar todo mes e o comeco",
    "estilo": "D",
    "status": "aguardando_aprovacao"
   },
@@ -893,7 +893,7 @@
    "data": "2026-12-22",
    "hora": "06:30",
    "arquivo": "fila/2026-12-22/03.jpg",
-   "tema": "Sequencia do carro 3/5 (so texto): carro de R$ 300 mil, meia parcela de R$ 1.450 ate a contemplacao, 120 meses (cheia R$ 2.900)",
+   "tema": "Conscientizacao 3/5 (so texto): quem comeca cedo tem mais tempo para o plano caber no mes, o tempo nao volta",
    "estilo": "D",
    "status": "aguardando_aprovacao"
   },
@@ -901,7 +901,7 @@
    "data": "2026-12-22",
    "hora": "06:30",
    "arquivo": "fila/2026-12-22/04.jpg",
-   "tema": "Sequencia do carro 4/5 (so texto): carro, moto, picape e caminhao entram no consorcio de veiculo (leves ate 10 anos de uso)",
+   "tema": "Conscientizacao 4/5 (so texto): aluguel paga a casa de outra pessoa, um plano constroi a tua (consorcio de imovel, compra planejada, sem juros)",
    "estilo": "D",
    "status": "aguardando_aprovacao"
   },
@@ -909,7 +909,7 @@
    "data": "2026-12-22",
    "hora": "06:30",
    "arquivo": "fila/2026-12-22/05.jpg",
-   "tema": "Sequencia do carro 5/5 (so texto): teu proximo carro comeca num plano, cada mes de espera e um mes a menos",
+   "tema": "Conscientizacao 5/5 (so texto): tu ja decidiu o que quer ter daqui a 10 anos? comeca o plano",
    "estilo": "D",
    "status": "aguardando_aprovacao"
   }
