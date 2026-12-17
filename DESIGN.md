@@ -42,3 +42,13 @@ Fontes: https://www.adobe.com/creativecloud/photography/discover/photo-compositi
 - Modelo: ferramentas/gen54-D7-composicao-tercos.py (contraste medido: @ 7,3:1, titulo 12,1:1, apoio 10,6:1). Espelhar foto so se nao houver texto, placa ou logo legivel nela.
 Nao verificado: as fontes sao de fotografia, nao de stories; a regra dos tercos vale como guia, nao testei se muda alcance. A Adobe nao deu medidas de area segura de Stories (as nossas, y=250 a 1670, seguem as do ESTILOS.md). As paginas vieram de copia em cache (datas de 02 a 14/12).
 - Feedback do Matheus (17/12): o D7 ficou parecido demais com o D1/D6 (foto em cima, titulo embaixo). Variacao de verdade muda a ESTRUTURA: D8 (ferramentas/gen55-D8-titulo-topo.py) poe o titulo no topo, foto de fundo inteiro e o carro no terco inferior; placa desfocada.
+
+## Estudo de 17/12/2026: hierarquia tipografica (escala, caixa alta, cor)
+Fontes: https://www.smashingmagazine.com/2022/10/typographic-hierarchies/ e https://toptal.com/designers/typography/typographic-hierarchy
+- 3 niveis bastam: palavra-titulo, kicker/apoio, botao. Diferenca de 1-2 pontos nao cria contraste: o salto tem de ser grande (no D9, palavra de 234px contra apoio de 46px, ~5x).
+- Deixar UMA palavra (o assunto) gigante, ajustada a largura das margens (888px): le na miniatura sem depender do resto.
+- Kicker em CAIXA ALTA com espacamento largo (tracking) e em vermelho; caixa alta so em rotulos curtos, nunca no apoio.
+- Cor viva so no foco (kicker + 1 palavra do apoio); o resto branco e #c9d3ee. Espaco em volta da palavra a destaca mais que negrito extra.
+- Alinhar tudo ao mesmo eixo (margem de 96px) e a uma linha fina vermelha que une kicker e palavra; cuidar do acento (Ó) sem bater na linha.
+- Modelo: ferramentas/gen60-D9-palavra-gigante.py (estrutura nova: palavra no meio, foto escura por igual; @ 9,0:1, palavra 10,7:1, apoio 6,6:1; kicker vermelho 3,1:1, vale como texto grande).
+Nao verificado: as fontes sao de web/impressao, sem medidas para Stories; a razao 5x e escolha minha. Perfis @consorciosincero e @wesley.ajo NAO vistos (navegador embutido indisponivel nesta rotina; Instagram bloqueia WebFetch). Nada deles foi registrado.
