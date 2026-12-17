@@ -161,3 +161,7 @@ Regras ao usar em arte e legenda:
 - O Matheus aprovou o dia 22/12 (conscientização, só texto) e pediu "mais desse tipo". Nos dias só texto, priorizar sequências de conscientização: dinheiro que sobra sem plano, patrimônio como hábito, o tempo que não volta, aluguel x plano, onde tu quer estar daqui a 10 anos, planejar cedo.
 - Evitar sequências de produto (veículo, tabelas de valores) nos dias só texto, a menos que ele peça; no máximo 1 story do dia com exemplo numérico. Veículo ficou de fora em 22/12 por pedido dele.
 - Mesmas regras: escassez só do TEMPO, sem prometer nada, sem números inventados, sem lance/sorteio, sem "o consórcio aumenta", sem apresentação pessoal.
+
+## Ajuste do ciclo (17/12/2026)
+- A pedido do Matheus, a sequência de conscientização (só texto) foi para 18/12 06:30 (aprovada), e os stories com foto que estavam em 18/12 foram para 22/12, mantidos os horários e a aprovação. O texto "casa própria" continua em 21/12.
+- O ciclo segue assim: 21/12 texto, 22/12 imagem (os antigos de 18/12), depois 23 e 24/12 texto, 25/12 imagem, e repete (2 texto, 1 imagem).
