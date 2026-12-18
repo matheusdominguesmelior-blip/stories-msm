@@ -918,6 +918,46 @@
    "estilo": "D",
    "status": "publicado",
    "media_id": "18131166023295948"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-23/01.jpg",
+   "tema": "Promessa de ano novo sem plano vira so desejo (sequencia 1/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-23/02.jpg",
+   "tema": "Plano de verdade tem parcela mensal e dia para pagar: no consorcio o vencimento e todo dia 10 (sequencia 2/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-23/03.jpg",
+   "tema": "Consorcio de imovel e o plano da casa propria: carta de credito, sem juros, com taxa de administracao (sequencia 3/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-23/04.jpg",
+   "tema": "Decide o plano da casa em dezembro, comeca em janeiro (sequencia 4/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-23/05.jpg",
+   "tema": "O plano da tua casa propria comeca antes de 2027, o tempo nao volta (sequencia 5/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
