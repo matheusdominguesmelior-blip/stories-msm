@@ -880,7 +880,8 @@
    "arquivo": "fila/2026-12-18/01.jpg",
    "tema": "Conscientizacao 1/5 (so texto): o dinheiro que sobra no fim do mes some sem um plano",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18135864757830229"
   },
   {
    "data": "2026-12-18",
@@ -888,7 +889,8 @@
    "arquivo": "fila/2026-12-18/02.jpg",
    "tema": "Conscientizacao 2/5 (so texto): patrimonio se forma com habito e nao com sorte, guardar todo mes e o comeco",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18129276622938778"
   },
   {
    "data": "2026-12-18",
@@ -896,7 +898,8 @@
    "arquivo": "fila/2026-12-18/03.jpg",
    "tema": "Conscientizacao 3/5 (so texto): quem comeca cedo tem mais tempo para o plano caber no mes, o tempo nao volta",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18169629643495769"
   },
   {
    "data": "2026-12-18",
