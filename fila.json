@@ -907,7 +907,8 @@
    "arquivo": "fila/2026-12-18/04.jpg",
    "tema": "Conscientizacao 4/5 (so texto): aluguel paga a casa de outra pessoa, um plano constroi a tua (consorcio de imovel, compra planejada, sem juros)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "17887631181628739"
   },
   {
    "data": "2026-12-18",
@@ -915,7 +916,8 @@
    "arquivo": "fila/2026-12-18/05.jpg",
    "tema": "Conscientizacao 5/5 (so texto): tu ja decidiu o que quer ter daqui a 10 anos? comeca o plano",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18131166023295948"
   }
  ]
 }
