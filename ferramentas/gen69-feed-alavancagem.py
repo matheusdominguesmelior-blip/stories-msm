@@ -16,7 +16,7 @@ h1{{left:96px;width:888px;top:470px;font-size:92px;white-space:nowrap;line-heigh
 <img class=logo src="{b('logo-melior.png')}"><div class=at>@msm.domingues</div>
 <div class=bar></div><h1>Investir e <em>alavancar</em><br>o seu patrimônio</h1>
 <div class=p>Consórcio: use a carta de crédito, sem juros, e planeje uma carta após a outra.</div>
-<div class=cta>WhatsApp<b>(53) 99945-8225</b></div></body></html>'''
+</body></html>'''
 os.makedirs(d+'../fila/avulsos/whatsapp-alavancagem-patrimonial',exist_ok=True)
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1350})
