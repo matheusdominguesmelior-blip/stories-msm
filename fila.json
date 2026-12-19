@@ -760,7 +760,8 @@
    "arquivo": "fila/2026-12-19/01.jpg",
    "tema": "Reforma tambem entra no consorcio de imovel: planeja a obra mes a mes, sem juros",
    "estilo": "C",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18235009789327345"
   },
   {
    "data": "2026-12-19",
@@ -768,7 +769,8 @@
    "arquivo": "fila/2026-12-19/02.jpg",
    "tema": "Junte ate 8 cartas e compre um imovel maior: juncao de cartas no consorcio de imovel",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18016132242013940"
   },
   {
    "data": "2026-12-19",
@@ -776,7 +778,8 @@
    "arquivo": "fila/2026-12-19/03.jpg",
    "tema": "Objecao juros altos: consorcio de imovel nao tem juros, tem taxa de administracao (22% no plano todo)",
    "estilo": "A",
-   "status": "aprovado"
+   "status": "publicado",
+   "media_id": "18143015197641620"
   },
   {
    "data": "2026-12-19",
