@@ -787,7 +787,8 @@
    "arquivo": "fila/2026-12-19/04.jpg",
    "tema": "Carro de R$ 200 mil: meia parcela de R$ 966,67 ate a contemplacao, 120 meses (cheia R$ 1.933,33)",
    "estilo": "C",
-   "status": "aprovado"
+   "status": "falhou",
+   "erro": "Instagram/Windsor: token de acesso invalidado (senha alterada ou sessao do Facebook invalidada). Reconectar a conta no Windsor.ai."
   },
   {
    "data": "2026-12-19",
