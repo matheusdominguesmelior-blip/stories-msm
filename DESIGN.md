@@ -53,3 +53,12 @@ Fontes: https://www.smashingmagazine.com/2022/10/typographic-hierarchies/ e http
 - Modelo: ferramentas/gen60-D9-palavra-gigante.py (estrutura nova: palavra no meio, foto escura por igual; @ 9,0:1, palavra 10,7:1, apoio 6,6:1; kicker vermelho 3,1:1, vale como texto grande).
 Nao verificado: as fontes sao de web/impressao, sem medidas para Stories; a razao 5x e escolha minha. Perfis @consorciosincero e @wesley.ajo NAO vistos (navegador embutido indisponivel nesta rotina; Instagram bloqueia WebFetch). Nada deles foi registrado.
 - D9 (Matheus gostou em 17/12): a palavra gigante NAO precisa ser "IMOVEL"; vale qualquer assunto de 1 palavra (VEICULO, PLANO, CARRO...). O gerador aceita palavra, kicker, apoio e foto por argumento e ajusta o tamanho a largura. Palavras longas ficam menores; escolher foto sem placa/texto legivel.
+
+## Estudo de 19/12/2026: uso do vermelho (cor em area, regra 60-30-10)
+Fontes: https://www.nngroup.com/articles/color-enhance-design/ , https://www.freecodecamp.org/news/the-60-30-10-rule-in-design/ , https://accessibility.gwu.edu/color-contrast-text-instagram-stories
+- 60-30-10: ~60% marinho/foto escura, ~30% branco e #c9d3ee, ~10% vermelho. O vermelho guia o olho; se aparece em tudo, deixa de destacar.
+- Cor com o mesmo papel sempre: vermelho = foco/acao (tarja do titulo e botao WhatsApp); nao usar vermelho em enfeite.
+- Vermelho pode ser AREA (tarja), nao so palavra: branco sobre #d5101f da 5,4:1 e dispensa vermelho sobre foto (palavra vermelha sobre arvore/ceu claro perdia leitura).
+- No maximo 3 cores na arte (marinho, branco, vermelho); com tarja vermelha, o resto do titulo vai todo branco.
+- Modelo: ferramentas/gen70-D10-tarja-diagonal.py (estrutura nova: tarja inclinada -5 graus cruzando a foto; @ 6,5:1, apoio 6,7:1). Foto de carro com marca/placa legivel foi descartada.
+Nao verificado: fontes sao de UI/web; a proporcao 10% e guia, a tarja do D10 ocupa ~10% por conta propria; a GWU nao trata de faixas atras do texto (o contraste da tarja medi eu). Perfis @consorciosincero e @wesley.ajo NAO vistos (rotina sem acesso ao computador; Instagram bloqueia WebFetch). Nada deles registrado.
