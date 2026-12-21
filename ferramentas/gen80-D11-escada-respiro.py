@@ -1,6 +1,7 @@
 # D11 (modelo, 21/12/2026): ESTRUTURA nova. Foto de fundo inteiro e NITIDA no terco superior (o respiro e a propria foto: espaco macro vazio);
 # titulo em ESCADA (cada linha recuada 64px a mais que a anterior, a ultima em vermelho) descendo ate o botao; fio vermelho vertical na margem
 # liga logo, titulo e botao (espaco ativo que guia o olho). Licao: DESIGN.md, estudo de 21/12 (respiro ativo, macro x micro).
+# Balao do WhatsApp (ajuste do Matheus, 21/12): balao branco com canto inferior esquerdo reto (cara de mensagem), texto marinho e numero vermelho.
 # uso: python3 gen80-D11-escada-respiro.py [saida.png] [linha1] [linha2] [linha3 vermelha] [apoio] [foto]
 import base64,io,os,sys
 from playwright.sync_api import sync_playwright
@@ -22,10 +23,10 @@ div,img,p{position:absolute}
 .t{left:168px;font-size:122px;font-weight:900;letter-spacing:-3.5px;line-height:1.05;white-space:nowrap;text-shadow:0 3px 22px rgba(0,0,0,.45)}
 .t3{color:#ff3b47}
 .ap{left:232px;top:1270px;width:700px;font-size:42px;line-height:1.32;color:#c9d3ee}
-.cta{left:96px;width:888px;top:1510px;height:150px;background:#d5101f;border-radius:24px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:36px}.cta b{font-size:48px}'''
+.cta{left:96px;width:888px;top:1510px;height:150px;background:#fff;color:#0a1f4d;border-radius:75px 75px 75px 14px;display:flex;align-items:center;justify-content:center;gap:28px;font-size:36px;font-weight:600;box-shadow:0 8px 30px rgba(0,0,0,.35)}.cta b{font-size:48px;font-weight:900;color:#d5101f}.cta i{width:14px;height:14px;border-radius:50%;background:#d5101f;position:static;display:block}'''
 html=f'''<html><meta charset="utf-8"><style>{CSS}</style><body><img class=ph src="{FOTO}"><div class=g></div><img class=logo src="{LOGO}"><div class=at>@msm.domingues</div>
 <div class=fio></div><div class=t style="top:880px;left:168px">{L1}</div><div class=t style="top:1010px;left:232px">{L2}</div><div class="t t3" style="top:1140px;left:296px">{L3}</div>
-<p class=ap style="top:1300px;left:168px">{APOIO}</p><div class=cta>WhatsApp<b>(53) 99945-8225</b></div></body></html>'''
+<p class=ap style="top:1300px;left:168px">{APOIO}</p><div class=cta><i></i>WhatsApp<b>(53) 99945-8225</b></div></body></html>'''
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1920})
     pg.set_content(html);pg.evaluate('document.fonts.ready');pg.wait_for_timeout(400)
