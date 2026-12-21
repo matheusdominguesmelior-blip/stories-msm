@@ -62,3 +62,13 @@ Fontes: https://www.nngroup.com/articles/color-enhance-design/ , https://www.fre
 - No maximo 3 cores na arte (marinho, branco, vermelho); com tarja vermelha, o resto do titulo vai todo branco.
 - Modelo: ferramentas/gen70-D10-tarja-diagonal.py (estrutura nova: tarja inclinada -5 graus cruzando a foto; @ 6,5:1, apoio 6,7:1). Foto de carro com marca/placa legivel foi descartada.
 Nao verificado: fontes sao de UI/web; a proporcao 10% e guia, a tarja do D10 ocupa ~10% por conta propria; a GWU nao trata de faixas atras do texto (o contraste da tarja medi eu). Perfis @consorciosincero e @wesley.ajo NAO vistos (rotina sem acesso ao computador; Instagram bloqueia WebFetch). Nada deles registrado.
+
+## Estudo de 21/12/2026: ritmo e respiro (espaço ativo, macro x micro)
+Fontes: https://ixdf.org/literature/article/the-power-of-white-space e https://blog.hootsuite.com/Storyboard-instagram-Stories/ (+ https://www.oberlo.com/blog/instagram-story-design-tips, só consistência e 1080x1920)
+- Espaço vazio não precisa ser branco: pode ser foto calma ou marinho liso. Macro = margens e vazio entre blocos; micro = entrelinhas e distância entre título e apoio.
+- Espaço ATIVO guia o olho: no D11 o terço superior fica só com a foto (respiro) e um fio vermelho na margem liga título e botão.
+- Variar o espaço em volta do item principal o destaca: título em ESCADA (cada linha recuada 64px, a última em vermelho) cria ritmo sem peso extra.
+- Micro: entrelinha ~1,05 no título e ~1,3 no apoio; apoio recuado no mesmo eixo do título.
+- Sequência: manter identidade (paleta, fonte, logo) e variar a disposição; até 10 telas (conclusão maior segundo a Hootsuite); começar e terminar com a marca.
+- Modelo: ferramentas/gen80-D11-escada-respiro.py (estrutura nova: respiro em cima, escada + fio vertical; @ 4,8:1, título 5,5:1, vermelho 3,6:1 e apoio 9,5:1, medidos).
+Não verificado: o IxDF não dá medidas e diz não haver regra fixa; os 64px, o terço vazio e as entrelinhas são escolha minha; a Hootsuite não trata de ritmo (só consistência/até 10 telas). Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem acesso ao navegador do computador; Instagram bloqueia WebFetch). Nada deles registrado.
