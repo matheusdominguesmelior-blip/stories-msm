@@ -49,7 +49,7 @@ def D6(foto,pos,titulo,apoio):
 .ap{left:96px;top:1350px;font-size:40px;line-height:1.4;color:#c9d3ee}.cta{background:#d5101f}''',
 f'<img class=ft src="{b("fotos/banco/"+foto)}" style="object-position:{pos}"><div class=g></div><div class=bar></div><h1>{titulo}</h1><div class=ap>{apoio}</div>')
 itens=[
- T('Esta semana<br>começou.<br>Já deu um passo<br>pela <em>tua casa?</em>','Consórcio de imóvel: o plano começa<br>com uma conversa. O tempo não volta.',104).replace('top:600px','top:520px').replace('top:1180px','top:1130px').replace('.cta{background:none}','.cta{background:#d5101f}'),
+ D('imoveis/casas-rua-residencial-04.jpg','50% 50%','Esta semana<br>começou.<br>Já deu um passo<br>pela <em>tua casa?</em>','O tempo não volta.<br>Cada semana sem plano é uma a menos.',top=430,size=108,grad='linear-gradient(rgba(0,0,0,.78),rgba(0,0,0,.66) 45%,rgba(0,0,0,.5) 62%,rgba(0,0,0,.15) 75%,rgba(0,0,0,.45))').replace('</style>','.cta{display:none}</style>',1),
 ]
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1920})
