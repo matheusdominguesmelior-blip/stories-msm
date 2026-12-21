@@ -1026,7 +1026,7 @@
    "arquivo": "fila/2026-12-25/01.jpg",
    "tema": "Placas solares tambem entram no consorcio (carta de veiculo, indexador INPC ou IPCA, veiculo de garantia com ate 10 anos de uso)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-25",
@@ -1034,7 +1034,7 @@
    "arquivo": "fila/2026-12-25/02.jpg",
    "tema": "Compra a vista sem se descapitalizar: carta de credito, compra planejada e sem juros",
    "estilo": "A",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-25",
@@ -1042,7 +1042,7 @@
    "arquivo": "fila/2026-12-25/03.jpg",
    "tema": "Imovel de R$ 100 mil: meia parcela de R$ 341,67 ate a contemplacao, 180 meses (cheia R$ 683,33)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-25",
@@ -1050,7 +1050,7 @@
    "arquivo": "fila/2026-12-25/04.jpg",
    "tema": "Consorcio sem taxa de adesao: a parcela tem fundo comum, taxa de administracao e fundo de reserva",
    "estilo": "C",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-25",
@@ -1058,7 +1058,7 @@
    "arquivo": "fila/2026-12-25/05.jpg",
    "tema": "Carro de R$ 250 mil: meia parcela de R$ 1.208,33 ate a contemplacao, 120 meses (cheia R$ 2.416,67)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   }
  ]
 }
