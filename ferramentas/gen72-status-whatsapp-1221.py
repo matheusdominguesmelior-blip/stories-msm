@@ -49,7 +49,7 @@ def D6(foto,pos,titulo,apoio):
 .ap{left:96px;top:1350px;font-size:40px;line-height:1.4;color:#c9d3ee}.cta{background:#d5101f}''',
 f'<img class=ft src="{b("fotos/banco/"+foto)}" style="object-position:{pos}"><div class=g></div><div class=bar></div><h1>{titulo}</h1><div class=ap>{apoio}</div>')
 itens=[
- D('imoveis/apartamento-predios-ceu-08.jpg','50% 50%','Investir no<br>teu <em>patrimônio</em><br>começa com<br>um plano','Consórcio de imóvel: uma carta de crédito<br>por etapa, sem juros.<br>O tempo não volta.',top=430,size=108,grad='linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.7) 45%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.2) 76%,rgba(0,0,0,.5))').replace('</style>','.cta{display:none}</style>',1),
+ D('comercial/predio-comercial-vidro-nuvens-02.jpg','50% 50%','Investir no<br>teu <em>patrimônio</em><br>começa com<br>um plano','Consórcio de imóvel: uma carta de crédito<br>por etapa, sem juros.<br>O tempo não volta.',top=430,size=108,grad='linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.7) 45%,rgba(0,0,0,.55) 62%,rgba(0,0,0,.2) 76%,rgba(0,0,0,.5))').replace('</style>','.cta{display:none}</style>',1),
 ]
 with sync_playwright() as p:
     br=p.chromium.launch();pg=br.new_page(viewport={'width':1080,'height':1920})
