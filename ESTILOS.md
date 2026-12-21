@@ -7,7 +7,7 @@ Referencia: ferramentas/gen11-modelos-D.py (D1, D2, D3). Registrar "estilo": "D"
 - D2 titulo, faixa de foto, dados grandes em colunas.
 - D3 titulo com muito respiro e objeto em destaque.
 - D6 (adotado pelo Matheus em 09/12/2026): variacao do D1 com foto grande ate atras do titulo, degrade longo marinho, titulo de 2 linhas. Gerador: ferramentas/gen37-D6-foto-degrade-longo.py (mede o contraste); exemplo em modelos/D6-foto-degrade-longo/D6.jpg. Foto clara exige scrim mais forte no topo (logo e @). Vale como modelo de estilo D com foto; o padrao novo de 05/12 (foto de fundo inteiro, sem faixa) continua mandando em conflito.
-- D11 (adotado pelo Matheus em 21/12/2026): respiro em cima (foto calma), titulo em ESCADA (linhas recuadas 64px, a ultima em vermelho), fio vermelho vertical na margem. Balao do WhatsApp trocado a pedido dele: balao BRANCO com canto inferior esquerdo reto, texto marinho e numero vermelho. Gerador: ferramentas/gen80-D11-escada-respiro.py.
+- D11 (adotado pelo Matheus em 21/12/2026): respiro em cima (foto calma), titulo em ESCADA (linhas recuadas 64px, a ultima em vermelho), fio vermelho vertical na margem que desce ate o contato. SEM balao/botao do WhatsApp (ele recusou o botao vermelho e o balao branco): so texto no eixo do titulo, rotulo vermelho 'CHAMA NO WHATSAPP' em caixa alta + numero grande branco. Gerador: ferramentas/gen80-D11-escada-respiro.py.
 
 ## Regras de design
 - Area segura: logo, texto e botao entre y=250 e y=1670.
