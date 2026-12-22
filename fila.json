@@ -1103,6 +1103,46 @@
    "tema": "De destino a sobra do teu mes: monta o plano do teu patrimonio (sequencia 5/5, so texto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-27/01.jpg",
+   "tema": "Prazo 1/5 (so texto): patrimonio grande se divide em parcelas pequenas",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-27/02.jpg",
+   "tema": "Prazo 2/5 (so texto): no consorcio de imovel, o prazo longo faz a parcela caber no mes",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-27/03.jpg",
+   "tema": "Imovel de R$ 300 mil: meia parcela de R$ 922,50 ate a contemplacao, 200 meses (cheia R$ 1.845) (prazo 3/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-27/04.jpg",
+   "tema": "No consorcio, tu escolhe o credito e o prazo que cabem no teu mes (prazo 4/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-27",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-27/05.jpg",
+   "tema": "Descobre quanto cabe no teu mes e monta o plano do teu imovel (prazo 5/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
