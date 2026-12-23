@@ -991,7 +991,8 @@
    "arquivo": "fila/2027-01-05/01.jpg",
    "tema": "Natal 1/5 (so texto): neste Natal, planeja o imovel da tua familia (consorcio de imovel, compra planejada, sem juros)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 05/01"
   },
   {
    "data": "2027-01-05",
@@ -999,7 +1000,8 @@
    "arquivo": "fila/2027-01-05/02.jpg",
    "tema": "Natal 2/5 (so texto): da para comprar o imovel a vista sem juntar tudo antes, a carta de credito compra a vista",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 05/01"
   },
   {
    "data": "2027-01-05",
@@ -1007,7 +1009,8 @@
    "arquivo": "fila/2027-01-05/03.jpg",
    "tema": "Natal 3/5 (so texto): com pressa de ter o imovel? e vontade ou necessidade? compensa pagar juros?",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 05/01"
   },
   {
    "data": "2027-01-05",
@@ -1015,7 +1018,8 @@
    "arquivo": "fila/2027-01-05/04.jpg",
    "tema": "Natal 4/5 (so texto): imovel de R$ 150 mil, meia parcela de R$ 461,25 ate a contemplacao, 200 meses (cheia R$ 922,50)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 05/01"
   },
   {
    "data": "2027-01-05",
@@ -1023,7 +1027,8 @@
    "arquivo": "fila/2027-01-05/05.jpg",
    "tema": "Natal 5/5 (so texto): neste Natal, da o primeiro passo do plano do teu imovel",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 05/01"
   },
   {
    "data": "2026-12-25",
@@ -1031,7 +1036,8 @@
    "arquivo": "fila/2026-12-25/01.jpg",
    "tema": "Placas solares tambem entram no consorcio (carta de veiculo, indexador INPC ou IPCA, veiculo de garantia com ate 10 anos de uso)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts em 25/12 (22/12)"
   },
   {
    "data": "2026-12-25",
@@ -1039,7 +1045,8 @@
    "arquivo": "fila/2026-12-25/02.jpg",
    "tema": "Compra a vista sem se descapitalizar: carta de credito, compra planejada e sem juros",
    "estilo": "A",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts em 25/12 (22/12)"
   },
   {
    "data": "2026-12-25",
@@ -1047,7 +1054,8 @@
    "arquivo": "fila/2026-12-25/03.jpg",
    "tema": "Imovel de R$ 100 mil: meia parcela de R$ 341,67 ate a contemplacao, 180 meses (cheia R$ 683,33)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts em 25/12 (22/12)"
   },
   {
    "data": "2026-12-25",
@@ -1055,7 +1063,8 @@
    "arquivo": "fila/2026-12-25/04.jpg",
    "tema": "Consorcio sem taxa de adesao: a parcela tem fundo comum, taxa de administracao e fundo de reserva",
    "estilo": "C",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts em 25/12 (22/12)"
   },
   {
    "data": "2026-12-25",
@@ -1063,7 +1072,8 @@
    "arquivo": "fila/2026-12-25/05.jpg",
    "tema": "Carro de R$ 250 mil: meia parcela de R$ 1.208,33 ate a contemplacao, 120 meses (cheia R$ 2.416,67)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts em 25/12 (22/12)"
   },
   {
    "data": "2026-12-26",
@@ -1071,7 +1081,8 @@
    "arquivo": "fila/2026-12-26/01.jpg",
    "tema": "Sobra do mes sem destino: o dinheiro que sobra no fim do mes some (sequencia 1/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 26/12 (sem parcela, sem venda)"
   },
   {
    "data": "2026-12-26",
@@ -1079,7 +1090,8 @@
    "arquivo": "fila/2026-12-26/02.jpg",
    "tema": "Consorcio vira a sobra do mes em habito: parcela mensal, vencimento dia 10, sem juros (sequencia 2/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 26/12 (sem parcela, sem venda)"
   },
   {
    "data": "2026-12-26",
@@ -1087,7 +1099,8 @@
    "arquivo": "fila/2026-12-26/03.jpg",
    "tema": "Imovel de R$ 200 mil: meia parcela de R$ 615 ate a contemplacao, 200 meses (cheia R$ 1.230) (sequencia 3/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 26/12 (sem parcela, sem venda)"
   },
   {
    "data": "2026-12-26",
@@ -1095,7 +1108,8 @@
    "arquivo": "fila/2026-12-26/04.jpg",
    "tema": "Cada mes sem plano e um mes que nao volta (sequencia 4/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 26/12 (sem parcela, sem venda)"
   },
   {
    "data": "2026-12-26",
@@ -1103,7 +1117,8 @@
    "arquivo": "fila/2026-12-26/05.jpg",
    "tema": "De destino a sobra do teu mes: monta o plano do teu patrimonio (sequencia 5/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "substituido pelo roteiro de conscientizacao de 26/12 (sem parcela, sem venda)"
   },
   {
    "data": "2026-12-27",
@@ -1111,7 +1126,8 @@
    "arquivo": "fila/2026-12-27/01.jpg",
    "tema": "Prazo 1/5 (so texto): patrimonio grande se divide em parcelas pequenas",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts aos domingos (22/12)"
   },
   {
    "data": "2026-12-27",
@@ -1119,7 +1135,8 @@
    "arquivo": "fila/2026-12-27/02.jpg",
    "tema": "Prazo 2/5 (so texto): no consorcio de imovel, o prazo longo faz a parcela caber no mes",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts aos domingos (22/12)"
   },
   {
    "data": "2026-12-27",
@@ -1127,7 +1144,8 @@
    "arquivo": "fila/2026-12-27/03.jpg",
    "tema": "Imovel de R$ 300 mil: meia parcela de R$ 922,50 ate a contemplacao, 200 meses (cheia R$ 1.845) (prazo 3/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts aos domingos (22/12)"
   },
   {
    "data": "2026-12-27",
@@ -1135,7 +1153,8 @@
    "arquivo": "fila/2026-12-27/04.jpg",
    "tema": "No consorcio, tu escolhe o credito e o prazo que cabem no teu mes (prazo 4/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts aos domingos (22/12)"
   },
   {
    "data": "2026-12-27",
@@ -1143,7 +1162,8 @@
    "arquivo": "fila/2026-12-27/05.jpg",
    "tema": "Descobre quanto cabe no teu mes e monta o plano do teu imovel (prazo 5/5, so texto)",
    "estilo": "D",
-   "status": "aprovado"
+   "status": "cancelado",
+   "obs": "cancelado: Matheus nao quer posts aos domingos (22/12)"
   },
   {
    "data": "2026-12-24",
@@ -1151,7 +1171,8 @@
    "arquivo": "fila/2026-12-24/01.jpg",
    "tema": "Familia 1/5 (so texto): patrimonio e o que tu constroi para a tua familia",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "reprovado",
+   "obs": "Matheus nao gostou (22/12); refeito como roteiro de conscientizacao"
   },
   {
    "data": "2026-12-24",
@@ -1159,7 +1180,8 @@
    "arquivo": "fila/2026-12-24/02.jpg",
    "tema": "Familia 2/5 (so texto): consorcio de imovel transforma o sonho em parcela, vencimento todo dia 10",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "reprovado",
+   "obs": "Matheus nao gostou (22/12); refeito como roteiro de conscientizacao"
   },
   {
    "data": "2026-12-24",
@@ -1167,7 +1189,8 @@
    "arquivo": "fila/2026-12-24/03.jpg",
    "tema": "Imovel de R$ 350 mil: meia parcela de R$ 1.076,25 ate a contemplacao, 200 meses (cheia R$ 2.152,50) (familia 3/5, so texto)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "reprovado",
+   "obs": "Matheus nao gostou (22/12); refeito como roteiro de conscientizacao"
   },
   {
    "data": "2026-12-24",
@@ -1175,13 +1198,55 @@
    "arquivo": "fila/2026-12-24/04.jpg",
    "tema": "Terreno, imovel rural, construcao ou quitacao de financiamento: o consorcio de imovel serve (familia 4/5, so texto)",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "reprovado",
+   "obs": "Matheus nao gostou (22/12); refeito como roteiro de conscientizacao"
   },
   {
    "data": "2026-12-24",
    "hora": "19:30",
    "arquivo": "fila/2026-12-24/05.jpg",
    "tema": "Monta o plano do imovel da tua familia (familia 5/5, so texto)",
+   "estilo": "D",
+   "status": "reprovado",
+   "obs": "Matheus nao gostou (22/12); refeito como roteiro de conscientizacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "arquivo": "fila/2026-12-24/01.jpg",
+   "tema": "Conscientizacao 24/12 (1/5): antes de planejar o ano novo, olha para o que passou",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "arquivo": "fila/2026-12-24/02.jpg",
+   "tema": "Conscientizacao 24/12 (2/5): ganhar bem nao e o mesmo que ficar com algo",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "arquivo": "fila/2026-12-24/03.jpg",
+   "tema": "Conscientizacao 24/12 (3/5): gasto sem nome e decisao que ninguem tomou",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "arquivo": "fila/2026-12-24/04.jpg",
+   "tema": "Conscientizacao 24/12 (4/5): fazer balanco nao e se cobrar, e se enxergar",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "07:00",
+   "arquivo": "fila/2026-12-24/05.jpg",
+   "tema": "Conscientizacao 24/12 (5/5): neste Natal, agradece o que ja construiu antes de planejar o que vem",
    "estilo": "D",
    "status": "aguardando_aprovacao"
   }

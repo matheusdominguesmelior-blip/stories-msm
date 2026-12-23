@@ -1,5 +1,7 @@
 # Roteiros de conscientização, 24/12/2026 a 05/01/2027
 
+AJUSTE DO MATHEUS (22/12/2026): sem posts aos domingos (27/12 e 03/01), nem em 25/12 e 01/01 (os roteiros desses dias ficam de reserva). Todos os stories do dia saem JUNTOS, por volta das 07:00 (campo "hora": "07:00" no fila.json). Dias com post: 24, 26, 28, 29, 30, 31/12 e 02, 04, 05/01. A hora de 07:00 vale para estes; o dia 23/12 já aprovado segue como está.
+
 Pedido do Matheus em 22/12/2026: só conscientização; nada de parcelas, valores de plano, venda, WhatsApp ou chamada parecida. Só logo Melior e @msm.domingues. Fluxo didático em 3 atos, 13 dias, 5 stories por dia (3 às 06:30, 1 às 12:30, 1 às 19:30). Tom direto, "tu". Sem números inventados, sem promessa, sem produto. Status: aguardando aprovação dos roteiros; as artes só são criadas depois.
 
 Ato 1 (24 a 27/12): olhar para trás. Ato 2 (28/12 a 01/01): entender. Ato 3 (02 a 05/01): decidir.
