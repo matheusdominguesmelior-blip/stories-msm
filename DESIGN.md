@@ -72,3 +72,12 @@ Fontes: https://ixdf.org/literature/article/the-power-of-white-space e https://b
 - Sequência: manter identidade (paleta, fonte, logo) e variar a disposição; até 10 telas (conclusão maior segundo a Hootsuite); começar e terminar com a marca.
 - Modelo: ferramentas/gen80-D11-escada-respiro.py (estrutura nova: respiro em cima, escada + fio vertical; @ 4,8:1, título 5,5:1, vermelho 3,6:1 e apoio 9,5:1, medidos).
 Não verificado: o IxDF não dá medidas e diz não haver regra fixa; os 64px, o terço vazio e as entrelinhas são escolha minha; a Hootsuite não trata de ritmo (só consistência/até 10 telas). Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem acesso ao navegador do computador; Instagram bloqueia WebFetch). Nada deles registrado.
+
+## Estudo de 23/12/2026: alinhamento e eixo único (grade, lado direito)
+Fontes: https://blog.thenounproject.com/?p=8085 (alinhamento e grades) e https://helpx.adobe.com/express/mobile/publish-and-share/set-safe-zones.html (zonas seguras)
+- Um EIXO só: título, apoio e contato presos à mesma margem. Alinhar à direita desacelera a leitura e dá ênfase; só vale para texto curto (4 linhas de 1-2 palavras), nunca para parágrafo.
+- Objeto-âncora: o fio vermelho na margem (x=976) é o eixo fixo; o resto se alinha a ele. Alinhamento à esquerda segue o padrão (D11); o da direita é a variação.
+- Estrutura nova: degradê HORIZONTAL (da direita para a esquerda) em vez de vertical; foto espelhada põe o assunto à esquerda e o texto na coluna escura da direita. Espelhar só foto sem placa ou texto.
+- Quebrar a grade sem critério prejudica a coesão (Noun Project): quando variar o eixo, variar tudo junto (título, apoio, contato, fio).
+- Modelo: ferramentas/gen90-D12-eixo-direita.py (medido: @ 13,6:1, título 11,9:1, vermelho 3,6:1, apoio 7,8:1, número 11,4:1).
+Não verificado: a Adobe não dá medidas das zonas seguras (só liga as guias no editor); mantive y=250 a 1670 do ESTILOS.md. O Noun Project é de impressão/web, sem dados de Stories; o efeito do alinhamento à direita no alcance não foi testado. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; Instagram bloqueia WebFetch). Nada deles registrado.
