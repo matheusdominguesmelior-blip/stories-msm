@@ -1216,7 +1216,7 @@
    "arquivo": "fila/2026-12-24/01.jpg",
    "tema": "Conscientizacao 24/12 (1/5): antes de planejar o ano novo, olha para o que passou",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-24",
@@ -1224,7 +1224,7 @@
    "arquivo": "fila/2026-12-24/02.jpg",
    "tema": "Conscientizacao 24/12 (2/5): ganhar bem nao e o mesmo que ficar com algo",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-24",
@@ -1232,7 +1232,7 @@
    "arquivo": "fila/2026-12-24/03.jpg",
    "tema": "Conscientizacao 24/12 (3/5): gasto sem nome e decisao que ninguem tomou",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-24",
@@ -1240,7 +1240,7 @@
    "arquivo": "fila/2026-12-24/04.jpg",
    "tema": "Conscientizacao 24/12 (4/5): fazer balanco nao e se cobrar, e se enxergar",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   },
   {
    "data": "2026-12-24",
@@ -1248,7 +1248,7 @@
    "arquivo": "fila/2026-12-24/05.jpg",
    "tema": "Conscientizacao 24/12 (5/5): neste Natal, agradece o que ja construiu antes de planejar o que vem",
    "estilo": "D",
-   "status": "aguardando_aprovacao"
+   "status": "aprovado"
   }
  ]
 }
