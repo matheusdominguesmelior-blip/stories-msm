@@ -1144,6 +1144,46 @@
    "tema": "Descobre quanto cabe no teu mes e monta o plano do teu imovel (prazo 5/5, so texto)",
    "estilo": "D",
    "status": "aprovado"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-24/01.jpg",
+   "tema": "Familia 1/5 (so texto): patrimonio e o que tu constroi para a tua familia",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-24/02.jpg",
+   "tema": "Familia 2/5 (so texto): consorcio de imovel transforma o sonho em parcela, vencimento todo dia 10",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "06:30",
+   "arquivo": "fila/2026-12-24/03.jpg",
+   "tema": "Imovel de R$ 350 mil: meia parcela de R$ 1.076,25 ate a contemplacao, 200 meses (cheia R$ 2.152,50) (familia 3/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "12:30",
+   "arquivo": "fila/2026-12-24/04.jpg",
+   "tema": "Terreno, imovel rural, construcao ou quitacao de financiamento: o consorcio de imovel serve (familia 4/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
+  },
+  {
+   "data": "2026-12-24",
+   "hora": "19:30",
+   "arquivo": "fila/2026-12-24/05.jpg",
+   "tema": "Monta o plano do imovel da tua familia (familia 5/5, so texto)",
+   "estilo": "D",
+   "status": "aguardando_aprovacao"
   }
  ]
 }
