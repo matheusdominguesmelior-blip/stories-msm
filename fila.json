@@ -1625,7 +1625,7 @@
    "hora": "06:30",
    "arquivo": "fila/2027-01-07/01.jpg",
    "tema": "Aluguel x plano 1/5 (so texto): aluguel nao e erro, sem plano para o depois e",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "D"
   },
   {
@@ -1633,7 +1633,7 @@
    "hora": "06:30",
    "arquivo": "fila/2027-01-07/02.jpg",
    "tema": "Aluguel x plano 2/5 (so texto): todo mes sai o aluguel, a pergunta e o que fica",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "D"
   },
   {
@@ -1641,7 +1641,7 @@
    "hora": "06:30",
    "arquivo": "fila/2027-01-07/03.jpg",
    "tema": "Aluguel x plano 3/5 (so texto): quem paga aluguel ja tem o habito de separar um valor todo mes",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "D"
   },
   {
@@ -1649,7 +1649,7 @@
    "hora": "12:30",
    "arquivo": "fila/2027-01-07/04.jpg",
    "tema": "Aluguel x plano 4/5 (so texto): anos de aluguel, onde tu quer estar depois deles",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "D"
   },
   {
@@ -1657,7 +1657,7 @@
    "hora": "19:30",
    "arquivo": "fila/2027-01-07/05.jpg",
    "tema": "Aluguel x plano 5/5 (so texto): da ao habito mensal um destino que seja teu (WhatsApp em texto)",
-   "status": "aguardando_aprovacao",
+   "status": "aprovado",
    "estilo": "D"
   }
  ]
