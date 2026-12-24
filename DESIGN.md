@@ -81,3 +81,4 @@ Fontes: https://blog.thenounproject.com/?p=8085 (alinhamento e grades) e https:/
 - Quebrar a grade sem critério prejudica a coesão (Noun Project): quando variar o eixo, variar tudo junto (título, apoio, contato, fio).
 - Modelo: ferramentas/gen90-D12-eixo-direita.py (medido: @ 13,6:1, título 11,9:1, vermelho 3,6:1, apoio 7,8:1, número 11,4:1).
 Não verificado: a Adobe não dá medidas das zonas seguras (só liga as guias no editor); mantive y=250 a 1670 do ESTILOS.md. O Noun Project é de impressão/web, sem dados de Stories; o efeito do alinhamento à direita no alcance não foi testado. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; Instagram bloqueia WebFetch). Nada deles registrado.
+- D12 adotado pelo Matheus em 24/12/2026 (ver ESTILOS.md).
