@@ -82,3 +82,11 @@ Fontes: https://blog.thenounproject.com/?p=8085 (alinhamento e grades) e https:/
 - Modelo: ferramentas/gen90-D12-eixo-direita.py (medido: @ 13,6:1, título 11,9:1, vermelho 3,6:1, apoio 7,8:1, número 11,4:1).
 Não verificado: a Adobe não dá medidas das zonas seguras (só liga as guias no editor); mantive y=250 a 1670 do ESTILOS.md. O Noun Project é de impressão/web, sem dados de Stories; o efeito do alinhamento à direita no alcance não foi testado. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; Instagram bloqueia WebFetch). Nada deles registrado.
 - D12 adotado pelo Matheus em 24/12/2026 (ver ESTILOS.md).
+
+## Estudo de 25/12/2026: padrão de leitura em Z (onde o olho passa)
+Fonte lida: https://www.freecodecamp.org/news/how-to-use-viewing-patterns-in-your-website-design (a página do IxDF sobre o mesmo tema apareceu na busca, mas não consegui abrir)
+- Z: o olho vai em linha no topo, desce na diagonal e termina em linha na base. Pôr os itens ao longo desse caminho: marca e título no topo, imagem na diagonal, chamada final na base. A fonte indica o Z para landing page e apresentação; F (título e CTA no topo e à esquerda) é para muito texto.
+- Para Stories, que têm pouco texto, o Z serve: título no alto à esquerda, foto deslocada para a direita (cria a diagonal), apoio embaixo à esquerda e contato embaixo à direita (fim do Z).
+- Estrutura nova: fundo marinho LISO, foto em MOLDURA (não full-bleed) com bloco vermelho deslocado atrás; o vermelho é área de apoio da foto, sem texto sobre ele.
+- Modelo: ferramentas/gen100-D13-percurso-z.py (texto só sobre marinho liso: branco 16:1, apoio 10,7:1, vermelho #ff3b47 4,5:1).
+Não verificado: a fonte é de web, sem dados de Stories nem de alcance; a posição de cada item no Z é escolha minha; o ESTILOS.md manda foto de fundo inteiro quando há foto, então o D13 é só variação para o Matheus decidir. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; ligar "Require this computer" na rotina). Nada deles registrado.
