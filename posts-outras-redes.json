@@ -112,6 +112,20 @@
       ],
       "buffer_post_id": "6b2e4b006a8dfd2bf7bbece6",
       "agendado_para": "2026-12-25T11:00:00-03:00"
+    },
+    {
+      "data": "2026-12-26",
+      "plataforma": "linkedin",
+      "arquivo": "fila/2026-12-26/linkedin/01.jpg",
+      "tema": "Financiamento acima de 12% a.a. sai do SFH e perde o FGTS (taxas minimas 12,49% a 15% + TR, Selic 13,75%); R$ 250 mil em 30 anos a 12,49% = ~R$ 664 mil de juros x carta de R$ 250 mil em 200 meses (parcela inicial R$ 1.537,50)",
+      "estilo": "C",
+      "status": "aguardando_aprovacao",
+      "legenda": "Quando a taxa do financiamento passa de 12% ao ano, o FGTS sai da conta.\n\nSegundo a Exame (05/11/2026), três grandes bancos privados passaram a cobrar taxas mínimas entre 12,49% e 15% ao ano, mais TR. Acima de 12%, a operação deixa o SFH e o comprador perde o direito de usar o FGTS. A Selic seguiu em 13,75% na reunião de dezembro (CBIC).\n\nUma conta simples: R$ 250 mil financiados em 30 anos a 12,49% ao ano (tabela Price, sem TR, seguros e taxas) começam em cerca de R$ 2.538 por mês. Só de juros, são aproximadamente R$ 664 mil ao final.\n\nNo consórcio de imóvel, uma carta de R$ 250 mil em 200 meses tem parcela inicial de R$ 1.537,50. Não há juros: o custo é a taxa de administração (22% no plano todo, ou R$ 55 mil) mais 1% de fundo de reserva, que volta ao cliente no fim do grupo. Parcela e crédito são reajustados em 5% ao ano.\n\nOs caminhos são diferentes: o financiamento libera o imóvel na hora; o consórcio pede planejamento e não garante data de compra.\n\nQuanto do seu patrimônio você aceita pagar em juros? Se quiser simular o seu caso, me chame por mensagem.\n\n#consorcio #imoveis #planejamentopatrimonial",
+      "fontes": [
+        "https://exame.com/mercado-imobiliario/selic-estaciona-em-1375-mas-bancos-ja-cobram-ate-15-na-casa-propria/",
+        "https://condominiointerativo.com.br/gestao/selic-estacionada-em-13-75-por-cento-leva-bancos-a-cobrar-ate-15-por-cento-no-financiamento-imobiliario",
+        "https://cbic.org.br/juros-seguem-em-1375-e-cbic-avalia-cenario-restritivo-para-a-construcao/"
+      ]
     }
   ]
 }

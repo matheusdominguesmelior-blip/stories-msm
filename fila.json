@@ -1664,6 +1664,46 @@
    "tema": "Aluguel x plano 5/5 (so texto): da ao habito mensal um destino que seja teu (WhatsApp em texto)",
    "status": "aprovado",
    "estilo": "D"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "06:30",
+   "arquivo": "fila/2027-01-08/01.jpg",
+   "tema": "Pressa x plano 1/5 (so texto): comprar com pressa tem um preco, sobra pouco tempo para comparar",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "06:30",
+   "arquivo": "fila/2027-01-08/02.jpg",
+   "tema": "Pressa x plano 2/5 (so texto): planejar antes e ganhar tempo para escolher valor, prazo e o que cabe no mes",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "06:30",
+   "arquivo": "fila/2027-01-08/03.jpg",
+   "tema": "Pressa x plano 3/5 (so texto): antes de comprar, vontade ou necessidade?",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "12:30",
+   "arquivo": "fila/2027-01-08/04.jpg",
+   "tema": "Pressa x plano 4/5 (so texto): compra planejada e a que se decide com calma; consorcio sem juros, com taxa de administracao",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
+  },
+  {
+   "data": "2027-01-08",
+   "hora": "19:30",
+   "arquivo": "fila/2027-01-08/05.jpg",
+   "tema": "Pressa x plano 5/5 (so texto): comeca a planejar hoje para nao decidir com pressa amanha (WhatsApp em texto)",
+   "status": "aguardando_aprovacao",
+   "estilo": "D"
   }
  ]
 }
