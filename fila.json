@@ -1709,6 +1709,46 @@
       "tema": "Pressa x plano 5/5 (so texto): comeca a planejar hoje para nao decidir com pressa amanha (WhatsApp em texto)",
       "status": "aguardando_aprovacao",
       "estilo": "D"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-01/01.jpg",
+      "tema": "Maquinas de obra e trator tambem entram no consorcio: escavadeira, retro e trator, a propria maquina fica como garantia, ate 5 anos de uso (escada D11)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-01/02.jpg",
+      "tema": "Veiculo: com a carta de credito tu escolhe o modelo depois, compra a vista sem juros, leves ate 10 anos de uso (cartao creme)",
+      "status": "aguardando_aprovacao",
+      "estilo": "A"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-01/03.jpg",
+      "tema": "Imovel de R$ 600 mil: meia parcela de R$ 1.677,27 ate a contemplacao, 220 meses (cheia R$ 3.354,55)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "12:30",
+      "arquivo": "fila/2027-01-01/04.jpg",
+      "tema": "Patrimonio se forma em etapas: uma carta de cada vez, primeiro imovel agora e o proximo depois",
+      "status": "aguardando_aprovacao",
+      "estilo": "C"
+    },
+    {
+      "data": "2027-01-01",
+      "hora": "19:30",
+      "arquivo": "fila/2027-01-01/05.jpg",
+      "tema": "Juncao de ate 5 cartas de veiculo para um veiculo maior (D12 eixo a direita)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
     }
   ]
 }
