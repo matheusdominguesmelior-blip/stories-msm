@@ -90,3 +90,13 @@ Fonte lida: https://www.freecodecamp.org/news/how-to-use-viewing-patterns-in-you
 - Estrutura nova: fundo marinho LISO, foto em MOLDURA (não full-bleed) com bloco vermelho deslocado atrás; o vermelho é área de apoio da foto, sem texto sobre ele.
 - Modelo: ferramentas/gen100-D13-percurso-z.py (texto só sobre marinho liso: branco 16:1, apoio 10,7:1, vermelho #ff3b47 4,5:1).
 Não verificado: a fonte é de web, sem dados de Stories nem de alcance; a posição de cada item no Z é escolha minha; o ESTILOS.md manda foto de fundo inteiro quando há foto, então o D13 é só variação para o Matheus decidir. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; ligar "Require this computer" na rotina). Nada deles registrado.
+
+## Estudo de 27/12/2026: foto em duotone (tratamento de cor da foto)
+Fontes: https://learn.g2.com/duotone-effect (cópia em cache de 20/12) e https://communications.uoregon.edu/uo-brand/visual-identity/photo-color-treatments
+- Duotone = só 2 cores, de tom bem diferente (aqui marinho #061233 nas sombras e #c9d3ee nas luzes, com #1f3f8f no meio): a foto passa a ter a paleta da marca e perde cor que compete (verde, laranja, céu).
+- Converter para tons de cinza e subir o contraste ANTES de colorir; o duotone ajuda o texto sobre foto e unifica uma série de fotos de bancos diferentes.
+- Escolher foto pouco detalhada; o duotone apoia, não é o foco. A UO evita duotone em rosto nítido (nas nossas fotos de imóvel/veículo não há).
+- Duotone NÃO dispensa scrim: luzes da foto (#c9d3ee) continuam claras; mantive degradê marinho na base e no topo.
+- Estrutura nova (D14): foto em coluna de altura total à direita, coluna marinha à esquerda com o TÍTULO GIRADO 90° (2 palavras, a última em vermelho, ~236px); o vermelho é só o fio e a palavra.
+- Modelo: ferramentas/gen110-D14-duotone-lateral.py (medido no pior pixel: @ 14,4:1; kicker vermelho 4,6:1; apoio 11,1:1; número 18,4:1). Título girado só com 2 palavras curtas (lê-se de baixo para cima; não usar em frase longa).
+Não verificado: as fontes são de design/branding web, sem dados de Stories nem de alcance; o G2 quase não trata de legibilidade; as cores intermediárias e o título girado são escolha minha (leitura do título girado no celular não testada). Perfis @consorciosincero e @wesley.ajo NÃO vistos (sem o navegador do computador nesta rotina; ligar "Require this computer"; Instagram bloqueia WebFetch). Nada deles registrado.
