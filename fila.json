@@ -1361,7 +1361,8 @@
       "arquivo": "fila/2026-12-29/01.jpg",
       "tema": "Conscientizacao 29/12 (1/5, so texto): Dinheiro sem destino escorre",
       "estilo": "D",
-      "status": "publicado", "media_id": "18091623296317138"
+      "status": "publicado",
+      "media_id": "18091623296317138"
     },
     {
       "data": "2026-12-29",
@@ -1369,7 +1370,8 @@
       "arquivo": "fila/2026-12-29/02.jpg",
       "tema": "Conscientizacao 29/12 (2/5, so texto): Dar nome ao dinheiro muda como tu usa",
       "estilo": "D",
-      "status": "publicado", "media_id": "18187407766426985"
+      "status": "publicado",
+      "media_id": "18187407766426985"
     },
     {
       "data": "2026-12-29",
@@ -1377,7 +1379,8 @@
       "arquivo": "fila/2026-12-29/03.jpg",
       "tema": "Conscientizacao 29/12 (3/5, so texto): Três destinos simples: o mês, o imprevisto e o futuro",
       "estilo": "D",
-      "status": "publicado", "media_id": "18240451210324264"
+      "status": "publicado",
+      "media_id": "18240451210324264"
     },
     {
       "data": "2026-12-29",
@@ -1385,7 +1388,8 @@
       "arquivo": "fila/2026-12-29/04.jpg",
       "tema": "Conscientizacao 29/12 (4/5, so texto): Quem define o destino gasta com menos culpa",
       "estilo": "D",
-      "status": "publicado", "media_id": "18410946901204393"
+      "status": "publicado",
+      "media_id": "18410946901204393"
     },
     {
       "data": "2026-12-29",
@@ -1393,7 +1397,8 @@
       "arquivo": "fila/2026-12-29/05.jpg",
       "tema": "Conscientizacao 29/12 (5/5, so texto): Dinheiro com nome tem direção, sem nome, some",
       "estilo": "D",
-      "status": "publicado", "media_id": "18143912365629088"
+      "status": "publicado",
+      "media_id": "18143912365629088"
     },
     {
       "data": "2026-12-30",
@@ -1834,6 +1839,16 @@
       "tema": "Pagar a si mesmo primeiro 5/5 (so texto): o teu futuro merece ser a primeira conta do mes (WhatsApp em texto)",
       "status": "aprovado",
       "estilo": "D"
+    },
+    {
+      "data": "2026-12-29",
+      "hora": "12:00",
+      "arquivo": "fila/reels/2026-12-29-video03.mp4",
+      "tipo": "reel",
+      "share_to_feed": true,
+      "tema": "Reel: consorcio comeca no planejamento (pedido do Matheus 29/12, na grade)",
+      "legenda": "Consórcio não começa na hora de comprar. Começa no planejamento.\n\nAntes de entrar, é importante entender o que tu quer conquistar, qual é o teu prazo e como essa decisão se encaixa na tua realidade financeira.\n\nCom planejamento, tu deixa de decidir por impulso e começa a construir as tuas conquistas com mais consciência.\n\nMe chama no WhatsApp: (53) 99945-8225\n\n#consorcio #consorciodeimoveis #consorciodeveiculos #planejamentofinanceiro #educacaofinanceira #patrimonio #investimentos #melior #pelotas #riograndedosul",
+      "status": "aprovado"
     }
   ]
 }
