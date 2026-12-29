@@ -101,3 +101,13 @@ Fontes: https://learn.g2.com/duotone-effect (cópia em cache de 20/12) e https:/
 - Modelo: ferramentas/gen110-D14-duotone-lateral.py (medido no pior pixel: @ 14,4:1; kicker vermelho 4,6:1; apoio 11,1:1; número 18,4:1). Título girado só com 2 palavras curtas (lê-se de baixo para cima; não usar em frase longa).
 Não verificado: as fontes são de design/branding web, sem dados de Stories nem de alcance; o G2 quase não trata de legibilidade; as cores intermediárias e o título girado são escolha minha (leitura do título girado no celular não testada). Perfis @consorciosincero e @wesley.ajo NÃO vistos (sem o navegador do computador nesta rotina; ligar "Require this computer"; Instagram bloqueia WebFetch). Nada deles registrado.
 - D14 adotado pelo Matheus em 28/12/2026 (ver ESTILOS.md).
+
+## Estudo de 29/12/2026: camadas e sobreposição (profundidade)
+Fontes: https://www.canva.com/learn/how-to-create-depth-in-design/ e https://opentextbc.ca/graphicdesign/chapter/3-3-compositional-principles-strategies-for-arranging-things-better/
+- Profundidade vem de CAMADAS: fundo liso, foto, palavra na frente. Quadro/janela sobre a cena lê como "olhar por uma janela" (Canva).
+- Sobreposição cria profundidade e movimento, mas "destrói a legibilidade" em texto corrido: só em palavra de display (1 palavra gigante), nunca no apoio.
+- Planos mais claros/maiores na frente e mais escuros atrás: palavra branca na frente, foto escurecida na base do arco, contorno vermelho FINO atrás (sem preenchimento).
+- Depois de sobrepor, medir o contraste no pior pixel: a palavra cruza a foto, então a base da foto leva degradê marinho (palavra 5,4:1; kicker vermelho 4,5:1).
+- Estrutura nova (D15): foto em JANELA EM ARCO sobre marinho liso, palavra de 300px cruzando a borda inferior do arco, tudo no eixo de 96px; contato só texto embaixo à esquerda.
+- Modelo: ferramentas/gen120-D15-janela-camadas.py (medido: @ 16:1, apoio 10,7:1, número 16:1).
+Não verificado: as fontes são de design geral, sem dados de Stories nem de alcance; o Canva não trata de legibilidade (a medição é minha); o tamanho do arco e o deslocamento do contorno são escolha minha. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; ligar "Require this computer" na rotina; Instagram bloqueia WebFetch). Nada deles registrado.
