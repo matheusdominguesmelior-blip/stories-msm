@@ -1800,7 +1800,7 @@
       "hora": "06:30",
       "arquivo": "fila/2027-01-11/01.jpg",
       "tema": "Pagar a si mesmo primeiro 1/5 (so texto): separar antes de gastar, o que sobra no fim do mes costuma ser pouco",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -1808,7 +1808,7 @@
       "hora": "06:30",
       "arquivo": "fila/2027-01-11/02.jpg",
       "tema": "Pagar a si mesmo primeiro 2/5 (so texto): o dinheiro separado no comeco do mes fica, o que fica a vista vai embora",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -1816,7 +1816,7 @@
       "hora": "06:30",
       "arquivo": "fila/2027-01-11/03.jpg",
       "tema": "Pagar a si mesmo primeiro 3/5 (so texto): o teu futuro e uma conta importante do mes; parcela com vencimento dia 10",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -1824,7 +1824,7 @@
       "hora": "12:30",
       "arquivo": "fila/2027-01-11/04.jpg",
       "tema": "Pagar a si mesmo primeiro 4/5 (so texto): separar pouco todo mes, o que conta e a constancia",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     },
     {
@@ -1832,7 +1832,7 @@
       "hora": "19:30",
       "arquivo": "fila/2027-01-11/05.jpg",
       "tema": "Pagar a si mesmo primeiro 5/5 (so texto): o teu futuro merece ser a primeira conta do mes (WhatsApp em texto)",
-      "status": "aguardando_aprovacao",
+      "status": "aprovado",
       "estilo": "D"
     }
   ]
