@@ -1895,6 +1895,46 @@
       "tema": "Habito 5/5 (so texto): cria o habito do teu plano esta semana (WhatsApp em texto)",
       "status": "aguardando_aprovacao",
       "estilo": "D"
+    },
+    {
+      "data": "2027-01-13",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-13/01.jpg",
+      "tema": "Placas solares tambem entram no consorcio: garantia e um veiculo de ate 10 anos de uso (D12 eixo a direita)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-13",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-13/02.jpg",
+      "tema": "Consorcio nao tem taxa de adesao: a parcela tem fundo comum, taxa de administracao e fundo de reserva (cartao creme)",
+      "status": "aguardando_aprovacao",
+      "estilo": "A"
+    },
+    {
+      "data": "2027-01-13",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-13/03.jpg",
+      "tema": "Carro de R$ 250 mil: meia parcela de R$ 1.208,33 ate a contemplacao, 120 meses (cheia R$ 2.416,67)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-13",
+      "hora": "12:30",
+      "arquivo": "fila/2027-01-13/04.jpg",
+      "tema": "Contemplacao vem por sorteio ou por lance: nenhum grupo garante a data, o plano comeca antes (foto + sombra, serifa e dourado)",
+      "status": "aguardando_aprovacao",
+      "estilo": "C"
+    },
+    {
+      "data": "2027-01-13",
+      "hora": "19:30",
+      "arquivo": "fila/2027-01-13/05.jpg",
+      "tema": "O primeiro mes do plano da casa e o mais dificil, o segundo ja e habito (texto preto, WhatsApp em texto)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
     }
   ]
 }
