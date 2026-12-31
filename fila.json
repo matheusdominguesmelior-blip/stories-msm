@@ -1940,6 +1940,46 @@
       "tema": "O primeiro mes do plano da casa e o mais dificil, o segundo ja e habito (texto preto, WhatsApp em texto)",
       "status": "aguardando_aprovacao",
       "estilo": "D"
+    },
+    {
+      "data": "2027-01-14",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-14/01.jpg",
+      "tema": "Renda sobe 1/5 (so texto): quando a renda sobe, o gasto costuma subir junto e o patrimonio fica parado",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-14",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-14/02.jpg",
+      "tema": "Renda sobe 2/5 (so texto): dar destino ao aumento antes de gastar, a parte do plano primeiro",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-14",
+      "hora": "06:30",
+      "arquivo": "fila/2027-01-14/03.jpg",
+      "tema": "Renda sobe 3/5 (so texto): consorcio de imovel da destino ao aumento da renda, parcela mensal com vencimento dia 10, sem juros",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-14",
+      "hora": "12:30",
+      "arquivo": "fila/2027-01-14/04.jpg",
+      "tema": "Renda sobe 4/5 (so texto): o aumento de hoje pode virar a casa de amanha, a carta de credito compra a vista",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
+    },
+    {
+      "data": "2027-01-14",
+      "hora": "19:30",
+      "arquivo": "fila/2027-01-14/05.jpg",
+      "tema": "Renda sobe 5/5 (so texto): destino da proxima renda extra, o tempo nao volta (WhatsApp em texto)",
+      "status": "aguardando_aprovacao",
+      "estilo": "D"
     }
   ]
 }
