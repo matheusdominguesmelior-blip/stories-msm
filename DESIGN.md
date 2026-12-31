@@ -111,3 +111,13 @@ Fontes: https://www.canva.com/learn/how-to-create-depth-in-design/ e https://ope
 - Estrutura nova (D15): foto em JANELA EM ARCO sobre marinho liso, palavra de 300px cruzando a borda inferior do arco, tudo no eixo de 96px; contato só texto embaixo à esquerda.
 - Modelo: ferramentas/gen120-D15-janela-camadas.py (medido: @ 16:1, apoio 10,7:1, número 16:1).
 Não verificado: as fontes são de design geral, sem dados de Stories nem de alcance; o Canva não trata de legibilidade (a medição é minha); o tamanho do arco e o deslocamento do contorno são escolha minha. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; ligar "Require this computer" na rotina; Instagram bloqueia WebFetch). Nada deles registrado.
+
+## Estudo de 31/12/2026: chamada para ação (CTA) em texto
+Fontes: https://www.orbitmedia.com/blog/how-to-design-button/ (cópia em cache) e https://blush.design/blog/post/design-instagram-stories (cópia em cache)
+- 5 jeitos de destacar a chamada: posição alta, tamanho maior, contraste forte, espaço em volta e repetição. No D16 uso tamanho (número de 86px, o maior depois do título), contraste (branco sobre marinho 16:1) e espaço vazio embaixo.
+- O rótulo diz a ação exata e baixa o compromisso ("É só mandar uma mensagem. Sem pressa." + "CHAMA NO WHATSAPP"); teste: a frase funciona depois de "Quero…".
+- Cor de ação reservada: o vermelho só marca foco/ação (palavra do título, rótulo, seta); uma seta fina apontando para o número guia o olho (sem animação, sem botão).
+- Título em forma de PERGUNTA que o público já tem ("Dúvida sobre consórcio?") liga o assunto à ação sem prometer nada.
+- Estrutura nova (D16): foto em CÍRCULO que sangra pela borda direita, anel vermelho fino deslocado, sem texto sobre a foto; a chamada é o bloco final no eixo de 96px, dentro de y=250 a 1670. Safe zone de 250px confere com a fonte.
+- Modelo: ferramentas/gen130-D16-cta-protagonista.py (medido: título e número 16:1, apoio 10,7:1, rótulo vermelho 4,5:1).
+Não verificado: as fontes são de web/botões, sem dados de Stories nem de cliques; o "24% mais cliques" da Orbit é de página web e não testei; tamanhos (86px, círculo de 800px) são escolha minha; a Blush não dá medidas de texto. Perfis @consorciosincero e @wesley.ajo NÃO vistos (rotina sem o navegador do computador; ligar "Require this computer" na rotina; Instagram bloqueia WebFetch). Nada deles registrado.
