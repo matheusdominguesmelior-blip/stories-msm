@@ -1451,7 +1451,8 @@
       "arquivo": "fila/2026-12-31/01.jpg",
       "tema": "Conscientizacao 31/12 (1/5, so texto): Meta vaga não vira plano",
       "estilo": "D",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18183404554405678"
     },
     {
       "data": "2026-12-31",
@@ -1459,7 +1460,8 @@
       "arquivo": "fila/2026-12-31/02.jpg",
       "tema": "Conscientizacao 31/12 (2/5, so texto): Meta boa responde: o quê, quanto, até quando",
       "estilo": "D",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18121769381150409"
     },
     {
       "data": "2026-12-31",
@@ -1467,7 +1469,8 @@
       "arquivo": "fila/2026-12-31/03.jpg",
       "tema": "Conscientizacao 31/12 (3/5, so texto): Meta grande se divide em etapas pequenas",
       "estilo": "D",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "17925810138244175"
     },
     {
       "data": "2026-12-31",
@@ -1475,7 +1478,8 @@
       "arquivo": "fila/2026-12-31/04.jpg",
       "tema": "Conscientizacao 31/12 (4/5, so texto): Escrever a meta a deixa visível",
       "estilo": "D",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "17889460560527337"
     },
     {
       "data": "2026-12-31",
@@ -1483,7 +1487,8 @@
       "arquivo": "fila/2026-12-31/05.jpg",
       "tema": "Conscientizacao 31/12 (5/5, so texto): Último dia do ano: escolhe uma meta com nome, valor e prazo",
       "estilo": "D",
-      "status": "aprovado"
+      "status": "publicado",
+      "media_id": "18113546150458961"
     },
     {
       "data": "2027-01-02",
